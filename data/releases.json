@@ -3937,30 +3937,30 @@
     "source": "winget"
   },
   "pdf24": {
-    "version": "11.36.0",
+    "version": "11.36.1",
     "released": "",
     "verified": "2026-11-28",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/geeksoftwareGmbH/PDF24Creator/11.36.0",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/geeksoftwareGmbH/PDF24Creator/11.36.1",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "pdf24-creator-11.36.0-x64.exe",
+        "file": "pdf24-creator-11.36.1-x64.exe",
         "size": null,
-        "sha256": "c6f05b58732ef1c676b16c0bc0f3a6be31f024045a0ba0f4581abffca6d1b87b",
-        "official": "https://download.pdf24.org/pdf24-creator-11.36.0-x64.exe",
+        "sha256": "c48920497e28f076db43bb40f1f6029fb10c59faf8c7403a210aaf67e69f826a",
+        "official": "https://download.pdf24.org/pdf24-creator-11.36.1-x64.exe",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 企业部署 MSI",
         "platform": "Windows",
         "portable": false,
-        "file": "pdf24-creator-11.36.0-x64.msi",
+        "file": "pdf24-creator-11.36.1-x64.msi",
         "size": null,
-        "sha256": "dda88091641ffad60048caeb1f7582bbd63b6233064b95d390de1e99d9f56056",
-        "official": "https://download.pdf24.org/pdf24-creator-11.36.0-x64.msi",
+        "sha256": "1ac000e030e8a2dcd56e3f23a905c3b3ffdee18d1a0187472013e3d6eecb5622",
+        "official": "https://download.pdf24.org/pdf24-creator-11.36.1-x64.msi",
         "mirrors": []
       }
     ],
@@ -8168,20 +8168,20 @@
     "mirrored": false
   },
   "super-productivity": {
-    "version": "20.1.0",
-    "released": "2026-11-21",
+    "version": "20.2.0",
+    "released": "2026-11-28",
     "verified": "2026-11-28",
-    "release_url": "https://github.com/super-productivity/super-productivity/releases/tag/v20.1.0",
-    "changelog": "For all current downloads, package links, and platform-specific notes: [see the docs](https://super-productivity.com/docs/how-to/downloads-and-install/).\r\n\r\n### Planning and tasks\r\n\r\n- Drag selected tasks together in Today, tag views and the planner.\r\n- Set recurring deadlines or turn a future repeating occurrence into a normal task.\r\n- Use the schedule's new tray mode for tasks without a time, and see overdue tasks in the day panel.\r\n- See deadlines on board cards and open tasks from planner deadline cards.\r\n- Add tasks from section and group headers, and search by attached link URLs.\r\n- Hide sidebar task counts with a new option. Boards is now called Views.\r\n- Fixed drops into empty sections, multi-select shortcuts, Markdown checklist pasting and Escape to cancel dragging.\r\n\r\n### Time tracking and focus\r\n\r\n- Optionally bring the window forward when a focus session or break ends.\r\n- See an indicator on the play button when another device is tracking time.\r\n- View time per project in the worklog export dialog.\r\n- Fixed tracked-time saving when hiding the page, quitting the desktop app or choosing “finish day and close.”\r\n- Fixed lost time around sleep and backward clock changes; desktop sleep now counts as a break for break reminders.\r\n- Improved duration parsing for spaces, spelled-out units and decimal commas.\r\n\r\n### Sync and integrations\r\n\r\n- See local changes in the sync import conflict dialog, a distinct syncing icon and clearer error guidance.\r\n- Fixed cases where concurrent edits, task completion, notes or tracked time could be lost during sync.\r\n- Manual-only sync no longer runs on desktop quit, while tracked time is still saved.\r\n- Added a Microsoft To Do importer and support for importing Todoist repeats.\r\n- Added a bundled invoicing plugin, disabled by default, and listed Cat Court, Desk Pet and Gamify community plugins.\r\n- New CalDAV providers import todos automatically by default. Fixed polling intervals and handling of deleted todos.\r\n- Fixed calendar updates overwriting task notes and issue refreshes deleting tasks when an issue is not found.\r\n\r\n### Mobile\r\n\r\n- Open the navigation drawer with a swipe from the right edge.\r\n- Android repeating reminders stay visible after firing, and reminders are skipped for the task currently being tracked.\r\n- Fixed Android focus breaks automatically starting work when they finish.\r\n- Added iOS background focus-session notifications and prioritized the soonest reminders within the notification limit.\r\n- Fixed mobile SuperSync sign-in and request timeouts.\r\n\r\n### Other improvements\r\n\r\n- In-app help now opens the website documentation.\r\n- Updated Dutch and Simplified Chinese translations and fixed missing plural forms.\r\n- Reduced the initial app bundle by 197 kB and unnecessary planner processing.\r\n\r\n### Contributors\r\n\r\nThanks to everyone who contributed to this release: @ahanel13 @akiledal @aryasetiap @bellussi1 @davidvornholt @dionzz @Drewlius @dschodits @evangeliontkn @florianaltendorfer @georgekhananaev @GiovanH @hector2394 @hskl18 @inverteum @IshanKale @JehandadK @johannesjo @Jojoussef @Murat65536 @PloneMraz @ptrckmgl @suitably @tiliakoos @Xnadir @yuki-uix @ZainnQureshii @zenoprax @Zoriot\r\n\r\n### New Contributors\r\n* @georgekhananaev made their first contribution in https://github.com/super-productivity/super-productivity/pull/11725\r\n* @hector2394 made their first contribution in https://github.com/super-productivity/super-productivity/pull/11557\r\n* @ptrckmgl made their first contribution in https://github.com/super-productivity/super-productivity/pull/11680\r\n* @ZainnQureshii made their first contribution in https://github.com/super-productivity/super-productivity/pull/11581\r\n* @evangeliontkn made their first contribution in https://github.com/super-productivity/super-productivity/pull/11647\r\n* @Murat65536 made their first contribution in https://github.com/super-productivity/super-productivity/pull/11593\r\n* @florianaltendorfer made their first contribution in https://github.com/super-productivity/super-productivity/pull/11059\r\n* @Drewlius made their first contribution in https://github.com/super-productivity/super-productivity/pull/11803\r\n* @PloneMraz made their first contribution in https://github.com/super-productivity/super-productivity/pull/10168\r\n* @Xnadir made their first contribution in https://github.com/super-productivity/super-productivity/pull/11757\r\n* @akiledal made their first contribution in https://github.com/super-productivity/super-productivity/pull/11635\r\n* @aryasetiap made their first contribution in https://github.com/super-productivity/super-productivity/pull/11822\r\n* @hskl18 made their first contribution in https://github.com/super-productivity/super-productivity/pull/11434\r\n* @yuki-uix made their first contribution in https://github.com/super-productivity/super-productivity/pull/11844\r\n* @bellussi1 made their first contribution in https://github.com/super-productivity/super-productivity/pull/11849\r\n* @dionzz made their first contribution in https://github.com/super-productivity/super-productivity/pull/11804\r\n* @IshanKale made their first contribution in https://github.com/super-productivity/super-productivity/pull/11813\r\n* @GiovanH made their first contribution in https://github.com/super-productivity/super-productivity/pull/11870\r\n* @Jojoussef made their first contribution in https://github.com/super-productivity/super-productivity/pull/11794\r\n* @inverteum made their first contribution in https://github.com/super-productivity/super-productivity/pull/11858\r\n\r\n**Full Changelog**: https://github.com/super-productivity/super-productivity/compare/v20.0.0...v20.1.0\r\n",
+    "release_url": "https://github.com/super-productivity/super-productivity/releases/tag/v20.2.0",
+    "changelog": "For all current downloads, package links, and platform-specific notes: [see the docs](https://super-productivity.com/docs/how-to/downloads-and-install/).\r\n\r\n### Tasks and planning\r\n\r\n- Restore an archived task from its details, with its edits intact.\r\n- Search now tells you when only completed tasks match. In the schedule, you can open the full task list from the day panel.\r\n- Future repeats keep moved subtasks and leave out removed ones. Reminders make clear which occurrence they apply to, and dismissing a reminder keeps your task draft.\r\n- The add bar, calendar and time estimate dialog respect your custom day start. Editing a different day in the estimate dialog preserves time tracked while the dialog is open.\r\n\r\n### Android widgets\r\n\r\n- Choose a project for each widget. Tasks you add from a project widget go straight to that project. You can also show Inbox in a widget or use it as your start page.\r\n- The Today widget opens Today and updates when the day changes. Widget checkboxes have larger touch targets and screen reader labels, and taps to complete tasks are more reliable.\r\n\r\n### Import and help\r\n\r\n- Start an import from the first onboarding tip, then open the imported project from the summary. Import and export settings are now grouped by purpose.\r\n- Show or hide help text, follow links to the docs, or explore example setups in the new first-week guide.\r\n\r\n### Sync, privacy and integrations\r\n\r\n- When a task is marked done on one device and added to Today on another, sync keeps both changes.\r\n- Anonymized exports mask GitHub and CalDAV server URLs. Exported logs redact home folder paths under `/var/home`.\r\n- Azure DevOps issues now show acceptance criteria and system info. You can also add tags when creating tasks through MCP.\r\n\r\n### Contributors\r\n\r\nThanks to everyone who contributed to this release: @akysil @andretorresdg @darshpatel1052 @davidvornholt @dschodits @Fianko-codes @GabeSilvaDev @GiovanH @hector2394 @johannesjo @juran-w @nanocm @pcbeingused333 @tiliakoos @Xnadir @yztutu @Zhong-fan @Zoriot\r\n\r\n### New Contributors\r\n* @juran-w made their first contribution in https://github.com/super-productivity/super-productivity/pull/11382\r\n* @yztutu made their first contribution in https://github.com/super-productivity/super-productivity/pull/11996\r\n* @andretorresdg made their first contribution in https://github.com/super-productivity/super-productivity/pull/11971\r\n* @darshpatel1052 made their first contribution in https://github.com/super-productivity/super-productivity/pull/11609\r\n* @akysil made their first contribution in https://github.com/super-productivity/super-productivity/pull/11995\r\n* @pcbeingused333 made their first contribution in https://github.com/super-productivity/super-productivity/pull/11991\r\n* @Fianko-codes made their first contribution in https://github.com/super-productivity/super-productivity/pull/11788\r\n* @nanocm made their first contribution in https://github.com/super-productivity/super-productivity/pull/11988\r\n\r\n**Full Changelog**: https://github.com/super-productivity/super-productivity/compare/v20.1.0...v20.2.0\r\n",
     "downloads": [
       {
         "label": "Windows x64 · 安装版",
         "platform": "Windows",
         "portable": false,
         "file": "Super-Productivity-Setup-x64.exe",
-        "size": 261870992,
-        "sha256": "0996fb9696c5180c6e48be422ebdd19431de5e8778a2a0e0888ec922eeec5bbd",
-        "official": "https://github.com/super-productivity/super-productivity/releases/download/v20.1.0/Super-Productivity-Setup-x64.exe",
+        "size": 261884016,
+        "sha256": "bc6e4dda0aa10be93ad7014f49beb5673a29a2b42ad25e2341ec6c08e6c2b123",
+        "official": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/Super-Productivity-Setup-x64.exe",
         "mirrors": []
       },
       {
@@ -8189,9 +8189,9 @@
         "platform": "Windows",
         "portable": false,
         "file": "Super-Productivity-Setup-arm64.exe",
-        "size": 261870992,
-        "sha256": "0996fb9696c5180c6e48be422ebdd19431de5e8778a2a0e0888ec922eeec5bbd",
-        "official": "https://github.com/super-productivity/super-productivity/releases/download/v20.1.0/Super-Productivity-Setup-arm64.exe",
+        "size": 261884016,
+        "sha256": "bc6e4dda0aa10be93ad7014f49beb5673a29a2b42ad25e2341ec6c08e6c2b123",
+        "official": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/Super-Productivity-Setup-arm64.exe",
         "mirrors": []
       },
       {
@@ -8199,9 +8199,9 @@
         "platform": "macOS",
         "portable": false,
         "file": "superProductivity-universal.dmg",
-        "size": 250660105,
-        "sha256": "48abec764449b579d7ef9e86f53c87de792cf737c03e270dce7cfcd257d7000e",
-        "official": "https://github.com/super-productivity/super-productivity/releases/download/v20.1.0/superProductivity-universal.dmg",
+        "size": 250670000,
+        "sha256": "8d7a5280a06db1fbb1539b628635b49500616841620b92473bfb215100333db9",
+        "official": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-universal.dmg",
         "mirrors": []
       },
       {
@@ -8209,9 +8209,9 @@
         "platform": "Linux",
         "portable": true,
         "file": "superProductivity-x86_64.AppImage",
-        "size": 142976893,
-        "sha256": "bdb372be0ac0fe4b8822d6e4803473ab67677ace18674ae6c2e1e9223eecc3cb",
-        "official": "https://github.com/super-productivity/super-productivity/releases/download/v20.1.0/superProductivity-x86_64.AppImage",
+        "size": 143001308,
+        "sha256": "f7132ee68c7d265a84e674afe976e356b09d403795ef4d5e4a5aedd48207360b",
+        "official": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-x86_64.AppImage",
         "mirrors": []
       },
       {
@@ -8219,9 +8219,9 @@
         "platform": "Android",
         "portable": false,
         "file": "app-play-release.apk",
-        "size": 24463831,
-        "sha256": "cc509b8d8db6587aa4f90bf9f293bdb7b9afeb4456a7865e4dff887ba5f496a3",
-        "official": "https://github.com/super-productivity/super-productivity/releases/download/v20.1.0/app-play-release.apk",
+        "size": 24497645,
+        "sha256": "fd914f59dab83b3ddb872d9421cf6f8f3982749648eb8b45fa73f94cda0130ab",
+        "official": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/app-play-release.apk",
         "mirrors": []
       }
     ],
