@@ -1488,20 +1488,20 @@
     "mirrored": false
   },
   "optimizer": {
-    "version": "17.1",
-    "released": "2026-11-24",
+    "version": "17.2",
+    "released": "2026-11-29",
     "verified": "2026-11-29",
-    "release_url": "https://github.com/hellzerg/optimizer/releases/tag/17.1",
-    "changelog": "## [17.1] - 2026-11-24\r\n- Improved: Various bug fixes and reliability improvements\r\n- Removed: Completely removed the ability to disable Defender and Security on all Windows versions",
+    "release_url": "https://github.com/hellzerg/optimizer/releases/tag/17.2",
+    "changelog": "## [17.2] - 2026-11-29\r\n- Improved: Use modern folder pickup dialog\r\n- Improved: Bugs in Apps downloader tool",
     "downloads": [
       {
         "label": "Windows · 单文件 EXE",
         "platform": "Windows",
         "portable": true,
-        "file": "Optimizer-17.1.exe",
-        "size": 2954752,
-        "sha256": "0d003dcab6d347ec5cf1b90e8b37796e83452d49354594fe3e11d74c259b4ab7",
-        "official": "https://github.com/hellzerg/optimizer/releases/download/17.1/Optimizer-17.1.exe",
+        "file": "Optimizer-17.2.exe",
+        "size": 2959872,
+        "sha256": "83ebcbb82f719cc9b8ac66eccd33a0f56ca44a59275d9269b1500f52dbf0c924",
+        "official": "https://github.com/hellzerg/optimizer/releases/download/17.2/Optimizer-17.2.exe",
         "mirrors": []
       }
     ],
@@ -2494,20 +2494,20 @@
     "source": "winget"
   },
   "playnite": {
-    "version": "10.65",
-    "released": "2026-11-19",
+    "version": "10.66",
+    "released": "2026-11-29",
     "verified": "2026-11-29",
-    "release_url": "https://github.com/JosefNemec/Playnite/releases/tag/10.65",
-    "changelog": "Fixed:\r\n\r\n* Updated web view dependency \r\n* Import exclusion item removal not working when removing using Del key \r\n* Scrolling not working properly in tray menu \r\n* Scrolling not working well on some settings views \r\n* Updated emulator profiles \r\n\r\nSDK:\r\n\r\n* Added StartGameAction method to run specific game actions \r\n",
+    "release_url": "https://github.com/JosefNemec/Playnite/releases/tag/10.66",
+    "changelog": "Fixed:\r\n\r\n* Fixed UI not scaling properly on secondary displays in some cases \r\n* Random selection dialog doesn't show correct install status \r\n\r\n**NOTE: This update will reset all saved window positions and sizes in Desktop mode.**",
     "downloads": [
       {
         "label": "Windows · 绿色版 7z",
         "platform": "Windows",
         "portable": true,
-        "file": "10.65.7z",
-        "size": 145660077,
-        "sha256": "e92528a8af95d61eaa75a5cfd1845e519f529ae397738e6cac241c7b3370a823",
-        "official": "https://github.com/JosefNemec/Playnite/releases/download/10.65/10.65.7z",
+        "file": "10.66.7z",
+        "size": 138731682,
+        "sha256": "07688c99a85e145e3397421f6d55facad675036b2a35b91242c3d7f7f1f26024",
+        "official": "https://github.com/JosefNemec/Playnite/releases/download/10.66/10.66.7z",
         "mirrors": []
       }
     ],
@@ -3617,30 +3617,30 @@
     "mirrored": false
   },
   "trilium": {
-    "version": "0.107.0",
-    "released": "2026-11-08",
+    "version": "0.108.0",
+    "released": "2026-11-29",
     "verified": "2026-11-29",
-    "release_url": "https://github.com/TriliumNext/Trilium/releases/tag/v0.107.0",
-    "changelog": "# v0.107.0\n> [!NOTE]\n> If you enjoyed this release, consider showing a token of appreciation by:\n> \n> *   Pressing the “Star” button on [GitHub](https://github.com/TriliumNext/Trilium) (top-right).\n> *   Considering a one-time or recurrent donation to the [lead developer](https://github.com/eliandoran) via [GitHub Sponsors](https://github.com/sponsors/eliandoran) or [PayPal](https://paypal.me/eliandoran).\n\n> [!TIP]\n> For Linux users: Trilium is now available on [Flathub](https://flathub.org/en/apps/org.triliumnotes.Trilium)!\n\nThis is the release where a text note stops being a single document. Notes can be embedded, quoted and referenced inside other notes and edited where they appear, laid out in columns and tabs, and mixed with drawings, attached files and video. Tables in text notes get the tools they had been missing, from merged cells to sorting, and the old layout is gone, a year after the new one replaced it.\n\nAround the editor, the parts of the app that everyone touches were rebuilt: the context menus and the note autocomplete, the full search and the jump dialog, the launch bar and the tree. Shared pages look like the app again and render collections with their own views, and the calendar and geo map collections get the properties dialogs the board already had.\n\nThe AI integration becomes something to trust with a real database: every tool call asks before it reads or changes a note, a ChatGPT Codex subscription can stand in for an API key, and local models get web search through a search engine of your choice. On phones, iOS has a new layout and both apps navigate without a sidebar.\n\n## 💡 Key highlights\n\n### The text editor became a block editor\n\nA text note used to be a document: one body of rich text, with other notes reachable only through links. It is now a composition. A note can embed another note and let you edit it where it sits, quote a few of its blocks and keep the quote current, or point at one paragraph of it instead of at the whole note.\n\n*   [Editable transclusion](https://github.com/TriliumNext/Trilium/pull/11926): an included text or code note is edited inside the host note with the full editor, and one undo history covers both.\n*   [Live excerpts](https://github.com/TriliumNext/Trilium/pull/11925) quote blocks of another note. They stay in sync, and an edit made in the excerpt is saved back to the source.\n*   [Block references](https://github.com/TriliumNext/Trilium/pull/12069) link to a paragraph, heading, table or range of blocks. The target opens scrolled to the block and highlighted, and on a shared page every block has a public link of its own.\n\nLayout caught up with content. [Multicolumn layouts](https://github.com/TriliumNext/Trilium/pull/11958) put two to four columns side by side and stack them on narrow screens. [Drawing canvases](https://github.com/TriliumNext/Trilium/pull/11829) are sketched in place with Excalidraw and saved with the note. Files are [attached](https://github.com/TriliumNext/Trilium/pull/11795) in one step, as inline embeds for PDFs and spreadsheets or as links, and YouTube videos and web audio or video play inside the note. A block handle moves blocks, images and tables, a \"+\" on an empty line opens the slash commands, and one [link dialog](https://github.com/TriliumNext/Trilium/pull/12358) serves web links, note links and anchors from a popover at the cursor.\n\nThe include box itself was [reworked](https://github.com/TriliumNext/Trilium/pull/11798): a compact title row with a caption, fullscreen, a link from the embed to its note and back, Markdown included as source, split or preview, code with folding and line numbers, and resizing by dragging a corner or an edge.\n\nContributed by @adoriandoran.\n\n### Tables in text notes\n\nTables were the editor's weak spot: no merged cells, no sorting, and anything past a few rows meant switching to a spreadsheet note. The [table context menu](https://github.com/TriliumNext/Trilium/pull/11774) now merges and unmerges cells, distributes columns, and inserts or deletes many rows and columns at once. A column sorts by its values, with dates, times, numbers and text detected and ordered per the note's language, and Alt+arrows move rows and columns while keeping merged cells and header rows intact.\n\nWide tables scroll sideways under a sticky header, and on touch screens a column bar resizes and selects columns while corner handles select cell ranges. The insert form takes any size up to 1000 × 100, with header rows and columns.\n\nContributed by @adoriandoran.\n\n### AI that asks before it acts\n\nTwo things kept many users away from the AI integration: paying per token, and handing a model write access to their notes. Both change in this release.\n\nChatGPT Codex subscriptions, including the free plan, and OpenRouter join Claude Code, GitHub Copilot and Antigravity as providers, so an existing subscription can drive Trilium's chat. [Custom search engines](https://github.com/TriliumNext/Trilium/pull/11878) (Brave Search, Tavily, Exa, Serper, Perplexity, or a self-hosted SearXNG) give web search to local models and to providers that have none of their own, such as DeepSeek.\n\n[Before a tool runs](https://github.com/TriliumNext/Trilium/pull/12116), the chat shows what the AI is about to read or change and waits for you to allow or deny it, for that call or for the rest of the conversation. The Tools menu sets the default: always ask, ask only before changes, or never ask. It works the same with API keys and with subscription providers.\n\n### Shared pages look like the app\n\nA note shared to the web rendered in a theme of its own, and a shared collection appeared as a plain list of its children. Shared pages now use a [theme built from the app's own look](https://github.com/TriliumNext/Trilium/pull/11979), in light and dark, and a shared board, table, calendar or other collection renders with the same view it has inside Trilium.\n\nDrawings appear as theme-aware SVG pictures instead of a download link, and every bloc",
+    "release_url": "https://github.com/TriliumNext/Trilium/releases/tag/v0.108.0",
+    "changelog": "# v0.108.0\n> [!NOTE]\n> If you enjoyed this release, consider showing a token of appreciation by:\n> \n> *   Pressing the “Star” button on [GitHub](https://github.com/TriliumNext/Trilium) (top-right).\n> *   Considering a one-time or recurrent donation to the [lead developer](https://github.com/eliandoran) via [GitHub Sponsors](https://github.com/sponsors/eliandoran) or [PayPal](https://paypal.me/eliandoran).\n\nTrilium can now be written in by hand. Handwriting notes, in beta, take a pen on a tablet or a drawing tablet, on ruled, grid or dotted paper, and can hold photos and PDFs to write over. OneNote pages with ink, RNote and Xournal++ documents are imported as handwriting notes.\n\nTablets get a new layout, with the note tree docked beside the note, the desktop's tabs and the right sidebar.\n\nLinks can now point at a heading or an anchor instead of a whole note, in text and Markdown notes as well as in PDF, EPUB, Word and OpenDocument files. The Outline tab lists the headings of those files too, with a filter and a way to copy a reference to any of them. Text notes gain collapsible headings, aside blocks and a scrollbar that marks search results and colored text.\n\nVim users can now bring their habits to text notes, with a Vim mode that understands paragraphs, lists, tables and embedded content. Trilium also starts noticeably faster, on desktop and on phones.\n\nAndroid gets its first stable release, with its APK on the GitHub release. It syncs with a server of the same version and installs beside the nightly build, so moving from the nightly means syncing again or restoring a backup.\n\n## 💡 Key highlights\n\n### Handwriting notes (beta)\n\n<figure class=\"image image-style-align-center\"><img style=\"aspect-ratio:2304/1440;\" src=\"https://raw.githubusercontent.com/TriliumNext/Trilium/refs/tags/v0.108.0/docs/Release%20Notes/Release%20Notes/v0.108.0_handwriting.webp\" width=\"2304\" height=\"1440\"></figure>\n\nThe new [Handwriting](https://docs.triliumnotes.org/user-guide/note-types/handwriting) note type is made for writing by hand with a pen, on a tablet or a drawing tablet. It stays responsive in notes holding a great deal of ink. It is in beta.\n\n*   Write on pages of ruled, grid or dotted paper, or on a canvas without bounds, with a pressure-sensitive pen, a highlighter and an eraser.\n*   Fingers pan and zoom while the pen writes, and a palm resting on the screen is ignored.\n*   Draw a line, a rectangle, a triangle, a circle or an arrow and hold the pen still at the end, and it becomes a clean shape.\n*   Add a photo or a screenshot, such as the exercise being worked on, and write over it.\n*   Add a PDF, such as the slides of a lecture, and write over its pages. A PDF note or attachment already in Trilium has _Annotate by hand_ in its menu.\n*   Drag a note from the note tree onto the paper to show it in a box.\n*   Collections and text notes show a picture of the note's first page.\n*   A Canvas note used for writing by hand can be converted into a handwriting note, which keeps its freehand strokes, its text, its images and its shapes.\n*   Documents of RNote (`.rnote`) and Xournal++ (`.xopp`), on their own or in a ZIP archive, are imported as handwriting notes, with their pen strokes, images and typed text.\n\n### Collapsible headings\n\nA heading in a text note can now be collapsed to hide the content under it, up to the next heading of the same or a higher level, which makes a long note easier to work through one section at a time. Click the arrow at the end of the heading, or press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Enter</kbd> with the cursor in it.\n\nThe collapsed state is saved with the note, and dragging a collapsed heading moves its section with it. Search in note, the table of contents and links to a heading still find the hidden content. See [Collapsible headings](https://docs.triliumnotes.org/user-guide/note-types/text/collapsible-headings) for the details.\n\n### Vim mode in text notes\n\nCode notes have had Vim key bindings for years, but text notes, where most of the writing in Trilium happens, had none. For anyone used to Vim, every text note meant putting that habit aside and going back to the mouse and the arrow keys. Vim users have asked for this since 2021, and now the time has finally come to make it real: text notes have a Vim mode of their own. It runs on the same Vim engine as code notes, so the commands work as they do there, and it understands the structure of rich text: a paragraph, a heading, a list item, a table cell and a line of code are each a line; an image, a diagram or an included note is one line that `j` and `k` stop on and `dd` deletes; and yanked text keeps its bold, links and colors when it is put back. Insert mode is the editor as it was, with its formatting shortcuts, slash commands and Markdown autoformatting.\n\nMotions, operators, text objects, counts, repeating with `.`, registers, marks, macros, search and `:s` all work, inside included notes too. Trilium commands join them: `:w` saves the note, `:q` closes it, `gf` follows the link under the cursor, `za` folds a heading, list item or collapsible block, `:sort` sorts lines, `:ck` runs any editor command, and `\"+y` copies to the system clipboard with the formatting. The status bar shows the mode, the keys of a pending command and macro recording, and `:`, `/` and `?` open the command line in place of the breadcrumb. Zen mode keeps both.\n\nKey hints help while you learn and stay quiet otherwise. Normal and Visual mode show their keys in the status bar, and a pause in the middle of a command shows the keys that can follow it. The command line completes command names with `Tab`, the search prompt tells how the pattern is read, and `Alt+F1` or a click on the mode lists every key. `Esc` in Normal mode switches between the keys and the breadcrumb, and the Key hints option turns them off.\n\nTurn it on in Options → Text Notes → Features → Vim mode, on each device where you want it. The Vim badge in the status bar, or a `#vimMode` label",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "TriliumNotes-v0.107.0-windows-x64.zip",
-        "size": 225672170,
-        "sha256": "f79d9e063a68c783206132e7845d9b2801c9e1da7c9fba78ea9cdcf57477613c",
-        "official": "https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-windows-x64.zip",
+        "file": "TriliumNotes-v0.108.0-windows-x64.zip",
+        "size": 228838752,
+        "sha256": "81bd42b3413f6a5c54fd1a39aa12af72e73d6ca08cdd8826c43ac5cc6a3b87ea",
+        "official": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-windows-x64.zip",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "TriliumNotes-v0.107.0-windows-x64.exe",
-        "size": 221531296,
-        "sha256": "218b444138b52b212f914daa1f032221ecb30f83b579f43c19bc2de55e231129",
-        "official": "https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-windows-x64.exe",
+        "file": "TriliumNotes-v0.108.0-windows-x64.exe",
+        "size": 224531104,
+        "sha256": "8e1ee029ca97b5f9ed411429282a54eae8e4fe496201e9222ebc954264186979",
+        "official": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-windows-x64.exe",
         "mirrors": []
       }
     ],
@@ -7518,20 +7518,20 @@
     "mirrored": false
   },
   "stats": {
-    "version": "3.1.1",
-    "released": "2026-11-22",
+    "version": "3.1.2",
+    "released": "2026-11-29",
     "verified": "2026-11-29",
-    "release_url": "https://github.com/exelban/stats/releases/tag/v3.1.1",
-    "changelog": "## Bug fixes\r\n- fix: fixed popup staying open after clicking the button/link that should close popup after\r\n- fix: fixed fan helper removal when the helper fails to respond\r\n- fix: fixed zero memory formatting to show 0 KB (#3750)\r\n\r\n## New features\r\n- feat: added SwiftLint rules and fixed the resulting warnings\r\n- feat: shared Remote snapshots and reduced sensor payload size\r\n- feat: added a gradient fill option to the Network chart widget (#3755)\r\n- feat: optimized widget previews and database operations\r\n- feat: loaded module previews on demand while preserving readings and chart history\r\n- feat: reduced memory usage by loading windows on demand and releasing hidden popup content\r\n\r\n## Localization\r\n- lang: added missing translations",
+    "release_url": "https://github.com/exelban/stats/releases/tag/v3.1.2",
+    "changelog": "## Bug fixes\r\n- fix: fixed not locking popup view when moving\r\n- fix: added pie chart line width support\r\n\r\n## New features\r\n- feat: redesigned Clock popup view\r\n- feat: redesigned Network popup view\r\n- feat: redesigned Sensors popup view\r\n- feat: redesigned Battery popup view\r\n- feat: redesigned Disk popup view\r\n- feat: redesigned RAM popup view\r\n- feat: redesigned GPU popup view\r\n- feat: redesigned CPU popup view\r\n\r\n## Localization\r\n- lang: fixed translations",
     "downloads": [
       {
         "label": "macOS · DMG",
         "platform": "macOS",
         "portable": false,
         "file": "Stats.dmg",
-        "size": 8386915,
-        "sha256": "2fbe64690251e5c92102a2091052c76f440561397fcb7e0246821c331386bdd9",
-        "official": "https://github.com/exelban/stats/releases/download/v3.1.1/Stats.dmg",
+        "size": 8762918,
+        "sha256": "9fb5b95bc5dbe28767e88aff3c54e033cb25d5ca14332ac40e24f03a82f2bc44",
+        "official": "https://github.com/exelban/stats/releases/download/v3.1.2/Stats.dmg",
         "mirrors": []
       }
     ],
