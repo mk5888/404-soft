@@ -1,13 +1,23 @@
 {
   "home-top": null,
-  "featured": {
-    "pos": 2,
-    "href": "https://my.racknerd.com/aff.php?aff=4338",
-    "icon": "/static/icons/racknerd.png",
-    "name": "RackNerd",
-    "title": "RackNerd 美国 KVM VPS",
-    "desc": "1核1G 年付 $15.98 起，续费同价，适合建站、跑 Docker 与个人服务。"
-  },
+  "featured": [
+    {
+      "pos": 2,
+      "href": "https://my.racknerd.com/aff.php?aff=4338",
+      "icon": "/static/icons/racknerd.png",
+      "name": "RackNerd",
+      "title": "RackNerd 美国 KVM VPS",
+      "desc": "1核1G 年付 $15.98 起，续费同价，适合建站、跑 Docker 与个人服务。"
+    },
+    {
+      "pos": 5,
+      "href": "https://www.vultr.com/?ref=7433006",
+      "icon": "/static/icons/vultr.png",
+      "name": "Vultr",
+      "title": "Vultr 云服务器",
+      "desc": "新用户经此链接注册送 $300 试用额度，全球多机房按小时计费，适合测试与跨区部署。"
+    }
+  ],
   "feed": null,
   "sidebar": {
     "type": "image",
