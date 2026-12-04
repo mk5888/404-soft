@@ -260,20 +260,20 @@
     "mirrored": false
   },
   "ventoy": {
-    "version": "1.1.18",
-    "released": "2026-10-09",
+    "version": "1.1.19",
+    "released": "2026-12-04",
     "verified": "2026-12-04",
-    "release_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.18",
-    "changelog": "**Changelog**\r\n1. Experimental support for SteamOS recovery images. (#3712 #2875 #1815)\r\n2. Improve the Linux remount feature to make the ISO partition mountable out of the box on mainstream desktop distros. ([Notes](https://www.ventoy.net/en/doc_linux_remount.html))\r\n3. Suppress the duplicate disk icons in the sidebar on some Linux desktop distros.\r\n4. Change the ISO partition dm name to stable /dev/mapper/VentoyPart, please refer [Notes](https://www.ventoy.net/en/doc_linux_remount.html)\r\n5. Make the ISO partition mountable for CloneZilla. (#3274)\r\n6. Fix Fedora 45 beta boot issue.\r\n7. Fix the Windows/WinPE secure boot version check failed issue.\r\n8. Fix Persistence intermittently fails on Ubuntu desktop. (#3718)\r\n9. Fix the boot issue for Grml 2026.09. (#3751)\r\n10. Add support for custom Syslinux-based ISO. (#3760)\r\n11. Improvement for latest LinuxConsole release. (#3745)\r\n12. Add check for Boot Conf Replace entries in VentoyPlugson. (#3727 #3593)\r\n       \r\n\r\n**SHA256**\r\n```\r\nd86ff9de63d94c8b8f1f6b14d23c55af4b88e8207bf2893890892a6a97b1ad54  ventoy-1.1.18-linux.tar.gz\r\nee3917bd5a9973c0b2f8f3ef85048bf68ae089ec88f5561ad78b6ad308b51ab5  ventoy-1.1.18-livecd.iso\r\n082c478e8c432e1ac653899fcf50e3a4077a2851bc6112b5ddd30545962164a9  ventoy-1.1.18-windows.zip\r\n```\r\n\r\n<br><br><br><br>\r\n------------------------------------------------------------------------------------------------------------------------\r\nWana boot and install OS through network (PXE/HTTPBoot)? Welcome to my new project iVentoy.\r\n\r\nAbout iVentoy https://www.iventoy.com/\r\niVentoy is an enhanced version of the PXE/HTTPBoot server with .\r\nExtremely easy to use, Many advanced features.\r\nx86 Legacy BIOS, IA32 UEFI, x86_64 UEFI (Secure Boot), ARM64 UEFI and LoongArch64 UEFI mode supported\r\n110+ common types of OS supported (Windows/WinPE/Linux/Unix/VMware)\r\nTurn any PC, laptop, server, NAS, or Raspberry Pi into a PXE/HTTPBoot server instantly!\r\n......\r\n\r\n\n\n[![Download Ventoy](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/ventoy/files/v1.1.18/)",
+    "release_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.19",
+    "changelog": "**Changelog**\r\n1. Fix the grub2 mode regression introduced in 1.1.18. (#3772 #3817)\r\n2. Fix the storage probe issue for Ubuntu Server 2204/2404/2604 (#3810)\r\n3. Fix the data sync issue in Ventoy2Disk.sh (#3806)\r\n4. Add a cleanup service for VentoyPart udev rules files.\r\n5. Fix the boot issue for nixos 2605+. (#3813)\r\n6. Fix the boot issue for latest coreos. (#3797)\r\n7. Fix the plugson check for conf replace setting. (#3793)\r\n\r\n\r\n\r\n\r\n\r\n**SHA256**\r\n```\r\n7eaa775fc5ecaef75ee81b5f0e98c976560db8e1d4032190ea8d70144da1e4a9  ventoy-1.1.19-linux.tar.gz\r\n3ef9d79c62c266f1eaadcd992b7c60fd77f2ec317e47a1fe1ad5359eb8685cc3  ventoy-1.1.19-livecd.iso\r\n08c5b2ffabcb81da89eb24fc3607842cb58ada3ee67579f16682208aef685b00  ventoy-1.1.19-windows.zip\r\n```\r\n\r\n\r\n<br><br>\r\n------------------------------------------------------------------------------------------------------------------------\r\nWana boot and install OS through network? Welcome to my new project iVentoy.\r\n\r\nAbout iVentoy https://www.iventoy.com/\r\niVentoy is an enhanced PXE/HTTP(s) Boot server software with **IPv4/IPv6 dual-stack** support.\r\nExtremely easy to use, Many advanced features.\r\nx86 Legacy BIOS, IA32 UEFI, x86_64 UEFI (Secure Boot), ARM64 UEFI (Secure Boot) and LoongArch64 UEFI mode supported.\r\n120+ common types of OS supported (Windows/WinPE/Linux/Unix/VMware)\r\nTurn any PC, laptop, server, NAS, or Raspberry Pi into a IPv4/IPv6 PXE/HTTP(s) Boot server instantly!\r\n......\r\n\n\n[![Download Ventoy](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/ventoy/files/v1.1.19/)",
     "downloads": [
       {
         "label": "Windows · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "ventoy-1.1.18-windows.zip",
-        "size": 16680699,
-        "sha256": "082c478e8c432e1ac653899fcf50e3a4077a2851bc6112b5ddd30545962164a9",
-        "official": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-windows.zip",
+        "file": "ventoy-1.1.19-windows.zip",
+        "size": 16644654,
+        "sha256": "08c5b2ffabcb81da89eb24fc3607842cb58ada3ee67579f16682208aef685b00",
+        "official": "https://github.com/ventoy/Ventoy/releases/download/v1.1.19/ventoy-1.1.19-windows.zip",
         "mirrors": []
       }
     ],
@@ -652,30 +652,30 @@
     "source": "winget"
   },
   "telegram": {
-    "version": "7.4.7",
-    "released": "2026-11-26",
+    "version": "7.5.1",
+    "released": "2026-12-04",
     "verified": "2026-12-04",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Telegram/TelegramDesktop/7.4.7",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Telegram/TelegramDesktop/7.5.1",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "td-portable-win-x64-7.4.7.zip",
+        "file": "td-portable-win-x64-7.5.1.zip",
         "size": null,
-        "sha256": "4e3b268ed94305106cdb41c021674c1ea978ae5e69546047d0fd01ade79c2230",
-        "official": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.7/td-portable-win-x64-7.4.7.zip",
+        "sha256": "2d8ff4aa4f798beec6999daf41e1220b4fee3e824ac18b767dc5401cdb5d820e",
+        "official": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.1/td-portable-win-x64-7.5.1.zip",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "td-setup-win-x64-7.4.7.exe",
+        "file": "td-setup-win-x64-7.5.1.exe",
         "size": null,
-        "sha256": "8a58bbbfc1eb6497e5c1fd62d1b7c9e6856de1533aba6f72790a5b057612a378",
-        "official": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.7/td-setup-win-x64-7.4.7.exe",
+        "sha256": "11e4df4e5efbaa05808f755be15717d22c8c09551bb270ed31d8a87dd2982336",
+        "official": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.1/td-setup-win-x64-7.5.1.exe",
         "mirrors": []
       }
     ],
@@ -2024,20 +2024,20 @@
     "mirrored": false
   },
   "logseq": {
-    "version": "2.0.3",
-    "released": "2026-12-03",
+    "version": "2.0.4",
+    "released": "2026-12-04",
     "verified": "2026-12-04",
-    "release_url": "https://github.com/logseq/logseq/releases/tag/2.0.3",
-    "changelog": "Logseq 2.0.3 Beta adds import previews for DB graphs, graph-scoped REST API tokens, and support for larger synced attachments.\r\n\r\n## Features\r\n\r\n- **Preview a DB graph import.** Import a Logseq file graph or a plain Markdown folder. Check the expected page, journal, and block counts before confirming, then download a report of skipped items.\r\n- **Create graph-scoped personal access tokens.** Manage tokens for the Logseq REST API in Settings, including for end-to-end encrypted graphs.\r\n- **Sync larger attachments.** DB graph sync now supports assets up to 200 MiB.\r\n\r\n## Enhancements\r\n\r\n- **Find pages and slash commands faster.** Search ranks page-title prefix matches more reliably. Slash-command search also matches command groups, and Tab completes the selected command.\r\n- **Write the desktop Markdown mirror more efficiently.** Editing a block updates the affected parts of the mirrored page.\r\n\r\n## Fixes\r\n\r\n- **Open local graphs, links, and files.** Add an existing local DB graph from desktop, open graph links at startup, and open or preview local file links. PDF annotation references open the PDF at the highlight.\r\n- **Preserve edits and block structure.** Fix rapid paste and Backspace cases, retain the order of selected blocks through EDN export and import, and keep descendants attached when converting a page to a block.\r\n- **Keep repeating tasks and journal links consistent.** Clearing a task date with the trash button preserves its repeat rule. Custom journal date formats preserve journal identity.\r\n- **Keep tables and queries usable.** Table search stays open as data refreshes, grouped and query tables scroll horizontally again, and a query error no longer prevents other blocks from rendering.\r\n- **Improve graph and asset sync.** Download snapshots from the configured self-hosted server, show graph download failures, and preserve recovered references when replaying sync changes.\r\n- **Fix publishing.** Render LaTeX on published pages, exclude private blocks when exporting with all pages set to public, and use the stored URL when unpublishing.\r\n\r\n## Thanks\r\n\r\nThanks to [@btw04](https://github.com/btw04), [@DandelionSprout](https://github.com/DandelionSprout), [@Durbatuluk1701](https://github.com/Durbatuluk1701), [@ivan-danilov](https://github.com/ivan-danilov), [@LZong-tw](https://github.com/LZong-tw), [@pimarti](https://github.com/pimarti), [@PlunderStruck](https://github.com/PlunderStruck), [@RaphaelFakhri](https://github.com/RaphaelFakhri), [@Sanilas-ai](https://github.com/Sanilas-ai), [@SiddheshP2709](https://github.com/SiddheshP2709), [@VictorVow](https://github.com/VictorVow), [@YusufBeratZengin](https://github.com/YusufBeratZengin), and [@yuxi-liu-wired](https://github.com/yuxi-liu-wired) for their fixes, translations, and reviews. Thanks also to everyone testing the DB beta and reporting issues, sharing reproduction steps, and retesting fixes.\r\n\r\n[Full changelog](https://github.com/logseq/logseq/compare/2.0.2...2.0.3)",
+    "release_url": "https://github.com/logseq/logseq/releases/tag/2.0.4",
+    "changelog": "Logseq 2.0.4 Beta speeds up large DB graph downloads and lets self-hosted graph owners create access tokens for the Logseq REST API.\r\n\r\n## Features\r\n\r\n- **Create access tokens for self-hosted graphs.** Graph owners can create, list, and revoke graph-scoped personal access tokens in Settings.\r\n\r\n## Enhancements\r\n\r\n- **Open downloaded graphs sooner.** Logseq opens the graph while up to four attachments download at a time in the background. It rebuilds the search index after switching. Temporary download graphs stay out of the graph switcher. If you switch away, Logseq fetches any remaining attachments when you reopen the graph.\r\n- **Reuse the password for encrypted graphs.** Electron saves the password in its Keychain entry and reuses it for other downloads on the same account. Press Enter or click Submit to unlock a graph.\r\n- **Fill gaps in Japanese translations.** More editor, graph, and publishing controls are now available in Japanese.\r\n\r\n## Fixes\r\n\r\n- **Preserve block structure during sync.** Keep child blocks moved by a merge and retain the graph snapshots needed for incremental checksum validation.\r\n- **Apply the preferred date format to all journal headings.** Changing the date format updates existing journal headings and preserves journal links.\r\n- **Open pages that contain Markdown links to `#`.** Bare-anchor links now keep their labels and no longer crash the page.\r\n- **Fix responsive images on published pages.** Pages use successfully uploaded image variants and report their actual widths so browsers can choose an appropriate size.\r\n- **Improve password-protected publishing.** Keep the unlock dialog open when a password submission is rejected.\r\n- **Sync upgraded journals.** Recover missing creation timestamps from existing modification timestamps and keep journal migrations in sync across devices.\r\n- **Stop repeating rejected block-order repairs.** Logseq rolls back the rejected repair and keeps later edits.\r\n- **Preserve references in encrypted graphs.** Deleting content through the API checks what will actually be removed, including comment replies.\r\n- **Fix CLI output and shell completion.** Block and property creation return the correct IDs, and zsh completion escapes text correctly. Inserting a sibling after an untitled block preserves the original block.\r\n\r\n## Thanks\r\n\r\nThanks to [@prithvihv](https://github.com/prithvihv), [@VictorVow](https://github.com/VictorVow), and [@yuk1-kondo](https://github.com/yuk1-kondo) for their fixes and translations. Thanks to everyone who reported issues and tested this beta.\r\n\r\n[Full changelog](https://github.com/logseq/logseq/compare/2.0.3...2.0.4)\r\n",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "Logseq-darwin-x64-2.0.3.zip",
-        "size": 167748067,
-        "sha256": "9a61d7c682750f6f436a38a0efbc4734bf779f3ca3584d98e1e7922654c34304",
-        "official": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-x64-2.0.3.zip",
+        "file": "Logseq-darwin-x64-2.0.4.zip",
+        "size": 167869591,
+        "sha256": "72c3cf2b97f53dd629c8e6b58898e75691057d2e29beb47d507cdfd31e3ec7b4",
+        "official": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-darwin-x64-2.0.4.zip",
         "mirrors": []
       }
     ],
@@ -4400,10 +4400,10 @@
     "mirrored": false
   },
   "github-desktop": {
-    "version": "3.7.1",
-    "released": "2026-11-26",
+    "version": "3.7.2",
+    "released": "2026-12-04",
     "verified": "2026-12-04",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GitHub/GitHubDesktop/3.7.1",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GitHub/GitHubDesktop/3.7.2",
     "changelog": "",
     "downloads": [
       {
@@ -4412,8 +4412,8 @@
         "portable": false,
         "file": "GitHubDesktopSetup-x64.exe",
         "size": null,
-        "sha256": "4d11c290f8d29c87849f48edd06e233254e924273b21c44829cfd9a05af9668f",
-        "official": "https://desktop.githubusercontent.com/releases/3.7.1-534cde99/GitHubDesktopSetup-x64.exe",
+        "sha256": "2517a08167bc44b7965a82be6a78592523004b2a7e34d8a4e326fa24fe0abd3d",
+        "official": "https://desktop.githubusercontent.com/releases/3.7.2-c8f8c5f2/GitHubDesktopSetup-x64.exe",
         "mirrors": []
       },
       {
@@ -4422,8 +4422,8 @@
         "portable": false,
         "file": "GitHubDesktopSetup-x64.msi",
         "size": null,
-        "sha256": "75aa838ab0956a5c28e4f34a3bfee26d5e7eed115000146513766c2d1a2f06a1",
-        "official": "https://desktop.githubusercontent.com/releases/3.7.1-534cde99/GitHubDesktopSetup-x64.msi",
+        "sha256": "0eff41bcee2223b921731dfccb3ab40ddfbcf3237976c40b9bc08c3081c72539",
+        "official": "https://desktop.githubusercontent.com/releases/3.7.2-c8f8c5f2/GitHubDesktopSetup-x64.msi",
         "mirrors": []
       }
     ],
@@ -4562,20 +4562,20 @@
     "mirrored": false
   },
   "wetype": {
-    "version": "3.0.3.11",
-    "released": "2026-11-24",
+    "version": "3.0.4.12",
+    "released": "2026-12-03",
     "verified": "2026-12-04",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/WeType/3.0.3.11",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/WeType/3.0.4.12",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "WeTypeSetup_3.0.3.11_3.exe",
+        "file": "WeTypeSetup_3.0.4.12_3.exe",
         "size": null,
-        "sha256": "bcee3ec93fc6751fc08a2a73bf4b4aa20d78b6cae7de14c84f45db61e4bf0c86",
-        "official": "https://download.z.weixin.qq.com/app/win/WeTypeSetup_3.0.3.11_3.exe",
+        "sha256": "e58de8c7bb645486303da687ec2701f781a082584e6f4c40f31c364ab2c8c614",
+        "official": "https://download.z.weixin.qq.com/app/win/WeTypeSetup_3.0.4.12_3.exe",
         "mirrors": []
       }
     ],
@@ -6694,20 +6694,20 @@
     "mirrored": false
   },
   "qownnotes": {
-    "version": "26.12.1",
-    "released": "2026-12-03",
+    "version": "26.12.2",
+    "released": "2026-12-04",
     "verified": "2026-12-04",
-    "release_url": "https://github.com/pbek/QOwnNotes/releases/tag/v26.12.1",
-    "changelog": "## 26.12.1\n\n- Added **Note → Navigation → Switch to note tab** for tabs 1–8 and the last\n  open tab. You can assign shortcuts in **Settings → Shortcuts**; no default\n  shortcuts are assigned, so bookmark bindings are unchanged\n  (for [#1877](https://github.com/pbek/QOwnNotes/issues/1877))\n- Fixed Vim commands modifying read-only notes. Vim handling is suspended while\n  the editor is read-only and resumes when editing is enabled\n  (for [#2442](https://github.com/pbek/QOwnNotes/issues/2442))\n- On Windows, QOwnNotes checks only the subfolder that reported a change instead of\n  scanning notes in its child folders, avoiding unnecessary rebuilds in large note trees\n  (for [#3847](https://github.com/pbek/QOwnNotes/issues/3847))\n- Fixed Rust lifetimes being highlighted as strings in the editor and note preview\n  (for [#1798](https://github.com/pbek/QOwnNotes/issues/1798))\n- Fixed a missing filename in a French log message, standardized Russian scripting\n  terminology, corrected plural forms in note dialogs, and improved several\n  translated labels and messages.\n- Clarified the date and time insertion settings and the portable mode description.\n- Rewrote the German **Getting involved** page and corrected website wording\n  and outdated links.\n\n## Released files\n\n- QOwnNotes-x86_64.AppImage: Portable Linux AppImage build with Qt 6\n- QOwnNotes-x86_64.AppImage.zsync: Metadata for AppImage delta updates\n- QOwnNotes-x86_64.AppImage.sha256sum: SHA-256 checksum for the AppImage\n- QOwnNotes-amd64.snap: Linux Snap build with Qt 6\n- QOwnNotes-amd64.snap.sha256sum: SHA-256 checksum for the Qt 6 Snap package\n- QOwnNotes.zip: Windows ZIP package built with Qt 6\n- QOwnNotes.zip.sha256: SHA-256 checksum for the Qt 6 Windows ZIP package\n- QOwnNotes.zip.sha256sum: Alternative SHA-256 checksum file for the Qt 6 Windows ZIP package\n- QOwnNotes.msi: Windows installer built with Qt 6\n- QOwnNotes.msi.sha256sum: SHA-256 checksum for the Qt 6 Windows installer\n- QOwnNotes.dmg: macOS disk image built with Qt 6\n- QOwnNotesQt5.dmg: macOS disk image built with Qt 5 for older systems",
+    "release_url": "https://github.com/pbek/QOwnNotes/releases/tag/v26.12.2",
+    "changelog": "## 26.12.2\n\n- Added offline LaTeX math rendering in the note preview, enabled by default.\n  Inline `$...$` and display `$$...$$` formulas render without a script or an\n  external tool. To turn it off, uncheck **Render LaTeX math in the preview**\n  in **Settings → Preview** (for [#529](https://github.com/pbek/QOwnNotes/issues/529)).\n- Added editor syntax highlighting for inline and display LaTeX formulas\n  (for [#529](https://github.com/pbek/QOwnNotes/issues/529)).\n\n## Released files\n\n- QOwnNotes-x86_64.AppImage: Portable Linux AppImage build with Qt 6\n- QOwnNotes-x86_64.AppImage.zsync: Metadata for AppImage delta updates\n- QOwnNotes-x86_64.AppImage.sha256sum: SHA-256 checksum for the AppImage\n- QOwnNotes-amd64.snap: Linux Snap build with Qt 6\n- QOwnNotes-amd64.snap.sha256sum: SHA-256 checksum for the Qt 6 Snap package\n- QOwnNotes.zip: Windows ZIP package built with Qt 6\n- QOwnNotes.zip.sha256: SHA-256 checksum for the Qt 6 Windows ZIP package\n- QOwnNotes.zip.sha256sum: Alternative SHA-256 checksum file for the Qt 6 Windows ZIP package\n- QOwnNotes.msi: Windows installer built with Qt 6\n- QOwnNotes.msi.sha256sum: SHA-256 checksum for the Qt 6 Windows installer\n- QOwnNotes.dmg: macOS disk image built with Qt 6\n- QOwnNotesQt5.dmg: macOS disk image built with Qt 5 for older systems",
     "downloads": [
       {
         "label": "Windows · 安裝包 MSI",
         "platform": "Windows",
         "portable": false,
         "file": "QOwnNotes.msi",
-        "size": 39370752,
-        "sha256": "9ee17b44705824872ff259977b46e558f6f6ce6c2c51f2187536686a0ebfb1c4",
-        "official": "https://github.com/pbek/QOwnNotes/releases/download/v26.12.1/QOwnNotes.msi",
+        "size": 40177664,
+        "sha256": "3e43c7de6ec954e1c7800b00068d68cfa7208bbc1d44b75734252c119aebf2a4",
+        "official": "https://github.com/pbek/QOwnNotes/releases/download/v26.12.2/QOwnNotes.msi",
         "mirrors": []
       },
       {
@@ -6715,9 +6715,9 @@
         "platform": "Windows",
         "portable": true,
         "file": "QOwnNotes.zip",
-        "size": 56350933,
-        "sha256": "1054ec577167be3a8fbd99e8df368f40cc4d8d340ae16561cd237f54fb101503",
-        "official": "https://github.com/pbek/QOwnNotes/releases/download/v26.12.1/QOwnNotes.zip",
+        "size": 57617032,
+        "sha256": "3d5ee0e9d3232950ed8dc7c7da6fe209bbfab348b0a2be5fe099520bafdc80f4",
+        "official": "https://github.com/pbek/QOwnNotes/releases/download/v26.12.2/QOwnNotes.zip",
         "mirrors": []
       }
     ],
@@ -7478,30 +7478,30 @@
     "source": "winget"
   },
   "tungbox": {
-    "version": "0.4.1",
-    "released": "2026-10-31",
+    "version": "0.5.0",
+    "released": "2026-12-04",
     "verified": "2026-12-04",
-    "release_url": "https://github.com/tongfei11/TungBox/releases/tag/v0.4.1",
-    "changelog": "# TungBox 0.4.1\n\n编译版本：0307\n\n## 更新内容\n\n- 改进无 IPv6 出口网络下的 DNS 与 FakeIP 兼容性，修复部分场景中微信文章和朋友圈图片加载缓慢的问题。\n- 修复 macOS 27 普通代理的进程识别问题，继续兼容官方 sing-box Core，无需修改内核。\n- 优化状态栏测速结果配色，点击延迟测试后保持菜单展开，并弱化自动选择的勾选标记。\n- 简化节点卡片，移除选中圆点和国旗图标，调整延迟标签位置，突出手动代理组、弱化自动测试组。\n- 优化日志级别配色与明细排版，补齐应用事件时间，以节点名称显示连接关联信息，保留手动选择和一键复制。\n- 调整连接表格列宽，将末尾列顺序改为“出站、流量、规则”，修复序号重复和显示省略号的问题。\n\n## 安装提示\n\n首次打开可能需要在系统设置的“隐私与安全性”中允许。\n\n## 升级说明\n\n- 安装包内置官方 sing-box 1.14.2 Core，支持 macOS 13 及以上版本，提供 Apple Silicon 和 Intel 安装包。\n- 保留已安装或导入的本地 Core；升级后重新启动 TungBox 生效。\n",
+    "release_url": "https://github.com/tongfei11/TungBox/releases/tag/v0.5.0",
+    "changelog": "# TungBox 0.5.0\n\n编译版本：0323\n\n## 更新内容\n\n### 订阅解析与节点参数完整度\n- **修复 Clash YAML 订阅参数丢失**：\n  - 修复 Trojan 节点省略 `tls: true` 时丢失全部 TLS 参数（SNI、uTLS、ALPN、insecure、Reality、ECH）的问题；同时对携带 `reality-opts` 的节点自动开启 TLS。\n  - 完善 uTLS 支持：读取 Clash 顶层 `global-client-fingerprint` 作为全局兜底；区分证书 SHA256 Pinning（`fingerprint`）与 uTLS 指纹；Reality 节点缺省 uTLS 时自动补齐 `chrome`。\n  - 修复自研 YAML 解析器无法解析块序列标量项（如多行 `alpn:` / `path:`）的问题，并支持 Base64 编码的 Clash YAML 订阅。\n  - 补齐传输层与协议参数：Shadowsocks `plugin` / `plugin-opts`（`obfs`、`v2ray-plugin`）与 `udp-over-tcp`、WS `v2ray-http-upgrade` 自动转 `httpupgrade` 与自定义 Headers、HTTP 数组 `path` / `method` / `headers`、gRPC 超时与保活参数、Hysteria2/1 端口跳跃（`ports` / `hop-interval`）与 `Gbps` 带宽解析、TUIC / AnyTLS / Naive / ShadowTLS / VMess 可选参数，以及通用 `udp: false`、`dialer-proxy`（`detour`）、`tfo`、`mptcp`、`smux`（含 VLESS Vision 冲突防护）。\n  - 显式跳过 `xhttp` / `splithttp` 等 sing-box 不支持的传输类型，不再静默退化为不可用的裸 TCP 节点。\n- **sing-box JSON 订阅边界修复**：节点因重名被自动重命名时，同步更新其他节点的 `detour` 引用。\n- **订阅管理体验**：添加订阅前先校验可用节点；分离订阅选中与生效切换，明确展示当前生效订阅，并紧凑化订阅卡片布局。\n\n### 内存占用与后台性能优化\n- 显著降低控制台窗口及后台驻留时的内存占用：采用按需延迟挂载页面、关窗后释放视图并主动归还空闲堆页。\n- 精简后台托盘刷新与无窗状态下的逐连接计算开销，减少定时器与对象分配抖动。\n- 优化 TUN 物理网络变化监听与 IPv4 直连出口刷新逻辑，网络切换更稳。\n- 移除状态栏图标的粘滞版本提示，修复交互细节。\n\n---\n\n## 安装注意事项\n\n1. **选择对应芯片的安装包**：\n   - Apple Silicon（M1 / M2 / M3 / M4 等）请下载 **`TungBox-0.5.0-macos-arm64.dmg`**\n   - Intel Mac 请下载 **`TungBox-0.5.0-macos-x86_64.dmg`**\n   - 系统要求：**macOS 13.0 及以上**\n2. **首次打开出现“无法验证开发者”或“已损坏”提示**（应用为本地 Ad-hoc 签名，未经 Apple 公证）：\n   - 先将 `TungBox.app` 拖入 `/Applications`（应用程序）文件夹。\n   - **方法一（推荐）**：尝试打开一次后，前往 **系统设置 → 隐私与安全性**，在底部找到 TungBox 提示并点击 **“仍要打开”**。\n   - **方法二（终端放行）**：如系统提示“已损坏，无法打开”，在终端执行以下命令移除隔离属性后重新打开：\n     ```bash\n     xattr -cr /Applications/TungBox.app\n     ```\n3. **验证安装包完整性（可选）**：\n   - 可下载对应的 `.dmg.sha256` 文件，在终端运行 `shasum -a 256 TungBox-0.5.0-macos-*.dmg` 比对校验和。\n4. **覆盖升级与 TUN 模式说明**：\n   - 覆盖安装前请先完全退出旧版 TungBox（菜单栏图标 → 退出）。\n   - 升级会保留原有订阅、规则集、自定义规则及本地 Core；内置官方 **sing-box 1.14.2** Core。\n   - 如此前启用了 TUN 模式，升级后首次开启 TUN 若系统提示更新后台服务或输入管理员密码，请按提示授权。\n",
     "downloads": [
       {
         "label": "macOS Apple 芯片 · DMG",
         "platform": "macOS",
         "portable": false,
-        "file": "TungBox-0.4.1-macos-arm64.dmg",
-        "size": 36288915,
-        "sha256": "a4ccc2ad73ce3c1da969d790c26d1e837c1094b76e9bd66b5676efa3d5c08994",
-        "official": "https://github.com/tongfei11/TungBox/releases/download/v0.4.1/TungBox-0.4.1-macos-arm64.dmg",
+        "file": "TungBox-0.5.0-macos-arm64.dmg",
+        "size": 36412336,
+        "sha256": "8148052fa1b71e8047ed2b695888b9447732f5c6bb1c4d8dcd522f8d27446ef9",
+        "official": "https://github.com/tongfei11/TungBox/releases/download/v0.5.0/TungBox-0.5.0-macos-arm64.dmg",
         "mirrors": []
       },
       {
         "label": "macOS Intel · DMG",
         "platform": "macOS",
         "portable": false,
-        "file": "TungBox-0.4.1-macos-x86_64.dmg",
-        "size": 38725358,
-        "sha256": "235caa1ca5dba9bfa0f08bff948d3ee8f03f42530a3397b0f1d09a5f9ae9c86b",
-        "official": "https://github.com/tongfei11/TungBox/releases/download/v0.4.1/TungBox-0.4.1-macos-x86_64.dmg",
+        "file": "TungBox-0.5.0-macos-x86_64.dmg",
+        "size": 38827152,
+        "sha256": "1b809984413ea30928d4c2fd5922304d88e2c7f21e28e0f074c489951e34093f",
+        "official": "https://github.com/tongfei11/TungBox/releases/download/v0.5.0/TungBox-0.5.0-macos-x86_64.dmg",
         "mirrors": []
       }
     ],
