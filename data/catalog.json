@@ -14994,5 +14994,166 @@
       ]
     },
     "icon": "/static/icons/cinny.png"
+  },
+  {
+    "slug": "nextcloud",
+    "name": "Nextcloud Desktop",
+    "abbr": "NC",
+    "category": "netdisk",
+    "tags": [
+      "自建网盘",
+      "文件同步",
+      "Dropbox 替代",
+      "隐私"
+    ],
+    "summary": "Nextcloud 官方桌面同步客户端，连接自建或托管的私有云盘，可替代 Dropbox。",
+    "intro": "Nextcloud Desktop 是开源私有云平台 Nextcloud 的桌面同步客户端，可把本地文件夹与自建或托管的 Nextcloud 服务器双向同步，数据掌握在自己手里，采用 GPL-2.0 许可。",
+    "features": [
+      "本地文件夹与 Nextcloud 服务器双向自动同步",
+      "可选择性同步，节省本地磁盘空间",
+      "支持分享链接、文件锁定与服务端加密",
+      "同步状态在资源管理器中以图标显示",
+      "Windows、macOS、Linux 全平台"
+    ],
+    "tips": [
+      "需要一个可用的 Nextcloud 服务器地址和账号才能登录，可自建或选用第三方托管服务。"
+    ],
+    "license": "GPL-2.0",
+    "mirror_allowed": true,
+    "homepage": "https://nextcloud.com/install/#install-clients",
+    "source": {
+      "type": "github",
+      "repo": "nextcloud-releases/desktop",
+      "assets": [
+        {
+          "match": "^Nextcloud-[0-9.]+-x64\\.msi$",
+          "label": "Windows x64 · MSI",
+          "platform": "Windows",
+          "portable": false
+        },
+        {
+          "match": "^Nextcloud-[0-9.]+\\.pkg$",
+          "label": "macOS · PKG",
+          "platform": "macOS",
+          "portable": false
+        },
+        {
+          "match": "-x86_64\\.AppImage$",
+          "label": "Linux x64 · AppImage",
+          "platform": "Linux",
+          "portable": true
+        }
+      ]
+    },
+    "icon": "/static/icons/nextcloud.png"
+  },
+  {
+    "slug": "jitsi-meet",
+    "name": "Jitsi Meet",
+    "abbr": "JM",
+    "category": "chat",
+    "tags": [
+      "视频会议",
+      "Zoom 替代",
+      "免注册"
+    ],
+    "summary": "开源视频会议桌面端，无需注册即可开会，可替代 Zoom。",
+    "intro": "Jitsi Meet 桌面应用是开源视频会议系统 Jitsi 的 Electron 客户端，可连接官方 meet.jit.si 或自建服务器，免账号加入会议，采用 Apache-2.0 许可。",
+    "features": [
+      "输入房间名即可开会，无需注册账号",
+      "支持屏幕共享、聊天、举手与会议录制",
+      "可连接自建的 Jitsi 服务器",
+      "会议默认端到端加密选项",
+      "Windows、macOS、Linux 桌面版"
+    ],
+    "tips": [
+      "首次使用可保持默认服务器地址，如需连接公司自建服务可在设置中修改。"
+    ],
+    "license": "Apache-2.0",
+    "mirror_allowed": true,
+    "homepage": "https://jitsi.org/downloads/",
+    "source": {
+      "type": "github",
+      "repo": "jitsi/jitsi-meet-electron",
+      "assets": [
+        {
+          "match": "^jitsi-meet\\.exe$",
+          "label": "Windows · 安装版",
+          "platform": "Windows",
+          "portable": false
+        },
+        {
+          "match": "^jitsi-meet\\.dmg$",
+          "label": "macOS · DMG",
+          "platform": "macOS",
+          "portable": false
+        },
+        {
+          "match": "^jitsi-meet-x86_64\\.AppImage$",
+          "label": "Linux x64 · AppImage",
+          "platform": "Linux",
+          "portable": true
+        }
+      ]
+    },
+    "icon": "/static/icons/jitsi-meet.png"
+  },
+  {
+    "slug": "session",
+    "name": "Session",
+    "abbr": "SS",
+    "category": "chat",
+    "tags": [
+      "隐私",
+      "匿名",
+      "加密聊天",
+      "Signal 替代"
+    ],
+    "summary": "无需手机号的匿名加密聊天，可替代 Signal、Telegram 私聊。",
+    "intro": "Session 是开源的端到端加密即时通讯软件，注册无需手机号或邮箱，消息经洋葱路由网络转发以隐藏 IP 和元数据，采用 GPL-3.0 许可。",
+    "features": [
+      "无需手机号或邮箱，生成随机 Session ID 即可使用",
+      "消息经洋葱路由转发，减少元数据泄露",
+      "端到端加密私聊与群聊",
+      "支持语音消息、文件与图片发送",
+      "Windows、macOS、Linux 桌面版"
+    ],
+    "tips": [
+      "账号由恢复短语决定，请离线备份，丢失后无法找回账号。"
+    ],
+    "license": "GPL-3.0",
+    "mirror_allowed": true,
+    "homepage": "https://getsession.org/",
+    "source": {
+      "type": "github",
+      "repo": "session-foundation/session-desktop",
+      "assets": [
+        {
+          "match": "^session-desktop-win-x64-[0-9.]+\\.exe$",
+          "label": "Windows x64 · 安装版",
+          "platform": "Windows",
+          "portable": false
+        },
+        {
+          "match": "^session-desktop-mac-arm64-[0-9.]+\\.dmg$",
+          "label": "macOS Apple 芯片 · DMG",
+          "platform": "macOS",
+          "portable": false
+        },
+        {
+          "match": "^session-desktop-mac-x64-[0-9.]+\\.dmg$",
+          "label": "macOS Intel · DMG",
+          "platform": "macOS",
+          "portable": false
+        },
+        {
+          "match": "^session-desktop-linux-x86_64-[0-9.]+\\.AppImage$",
+          "label": "Linux x64 · AppImage",
+          "platform": "Linux",
+          "portable": true
+        }
+      ]
+    },
+    "icon": "/static/icons/session.png"
   }
 ]
