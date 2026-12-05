@@ -8636,5 +8636,135 @@
       }
     ],
     "mirrored": false
+  },
+  "nextcloud": {
+    "version": "35.0.5",
+    "released": "2026-11-30",
+    "verified": "2026-12-05",
+    "release_url": "https://github.com/nextcloud-releases/desktop/releases/tag/v35.0.5",
+    "changelog": "## What's Changed\r\n* [stable-35.0] feat: add selective sync default configuration by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11210\r\n* [stable-35.0] Skip redundant metadata writes on paginated ingestion by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11241\r\n* [stable-35.0] fix(gui): only list kept read-only items in activities, not every ign… by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11244\r\n* [stable-35.0] fix(file-provider): Implement timeouts for XPC requests by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11206\r\n* [stable-35.0] fix(sharing): generate internal links from Global Scale capabilities by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11196\r\n* [stable-35.0] fix(tray): show the classic context menu on Linux by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11250\r\n* [stable-35.0] fix(network): do not forward request body on cross-origin redirects by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11252\r\n* [stable-35.0] fix(network): encode the user agent as UTF-8 by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11273\r\n* fix(file-provider): Fix \"stable-35.0\" Branch by @i2h3 in https://github.com/nextcloud/desktop/pull/11261\r\n* [stable-35.0] Drop broken sandbox check when choosing a client certificate by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11284\r\n* [stable-35.0] fix(file-provider): stop the container update-item retry loop by @juliusvaart in https://github.com/nextcloud/desktop/pull/11242\r\n* [stable-35.0] Skip the bundle warning for packages on the ignore list by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11286\r\n* [stable-35.0] feat: Add Keka extraction temporaries to exclude list by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11251\r\n* [stable-35.0] Allow adding items to a folder only when the server permits it by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11255\r\n* [stable-35.0] fix(macOS): pass macdeployqt paths safely when the app name contains a space by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11337\r\n* [stable-35.0] Use title case for context menu entries on macOS and Linux by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11339\r\n* [stable-35.0] Guard empty ocId items crashing File Provider  by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11343\r\n* [stable-35.0] fix: set content-type application on chunked uploads by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11366\r\n* [stable-35.0] fix(file-provider): Reject DAV reads outside the active account by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11365\r\n* [stable-35.0] fix: prevent overflow on progress ETA by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11367\r\n* [stable-35.0] Fix Sandboxed File Panels on macOS by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11379\r\n* [stable-35.0] Use ASCII hostname for File Provider by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11381\r\n* [stable-35.0] revert(macOS): remove extension local network usage descriptions by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11380\r\n* [stable-35.0] fix(e2ee): Avoid filename clash for incoming item during filedrop migration by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11395\r\n* [stable-35.0] fix: notify push handling for instances with numeric prefixes in names by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11405\r\n* [stable-35.0] Reconcile observed materialised items provided by system after final enumeration page by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11409\r\n* [stable-35.0] Suppress problem report about intentionally ignored items by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11413\r\n* chore: update craft commit in stable-35.0 by @mgallien in https://github.com/nextcloud/desktop/pull/11415\r\n* [stable-35.0] fix(macOS): Normalize sync folder paths during reauthorization by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11417\r\n* [stable-35.0] Keep local items whose stat fails instead of deleting them.  by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11416\r\n* [stable-35.0] Remove legacy client after installing new versioned files. by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11420\r\n* [stable-35.0] fix(propagator): fall back to direct removal when move to trash fails using windows vfs by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11422\r\n* [stable-35.0] fix(file-provider): report WebDAV MOVE destination collisions by @claucambra in https://github.com/nextcloud/desktop/pull/11424\r\n* [stable-35.0] fix(file-provider): keep cached DAV roots out of item reports by @claucambra in https://github.com/nextcloud/desktop/pull/11445\r\n* [stable-35.0] Re-authenticate file provider extension again after fileproviderd restart by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11459\r\n* [stable-35.0] Remove stale file explorer sidebar entry of legacy clients on upgrade. by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11464\r\n\r\n\r\n**Full Changelog**: https://github.com/nextcloud/desktop/compare/v35.0.3...v35.0.5",
+    "downloads": [
+      {
+        "label": "Windows x64 · MSI",
+        "platform": "Windows",
+        "portable": false,
+        "file": "Nextcloud-35.0.5-x64.msi",
+        "size": 62865408,
+        "sha256": "e9e5d62e902ac5f713d919c4f7d2615de6e38b9c763603427e11e5a524242879",
+        "official": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.5/Nextcloud-35.0.5-x64.msi",
+        "mirrors": []
+      },
+      {
+        "label": "macOS · PKG",
+        "platform": "macOS",
+        "portable": false,
+        "file": "Nextcloud-35.0.5.pkg",
+        "size": 157078404,
+        "sha256": "d4ac56294b8ff1a47cd3e3a35ccef22e37da58da9d1a994bf3297206ce83bff3",
+        "official": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.5/Nextcloud-35.0.5.pkg",
+        "mirrors": []
+      },
+      {
+        "label": "Linux x64 · AppImage",
+        "platform": "Linux",
+        "portable": true,
+        "file": "Nextcloud-35.0.5-x86_64.AppImage",
+        "size": 63298040,
+        "sha256": "067f022e6aa5308b2bcea5711ed2f291c85e8a218f6fa73d566d590c934d66cf",
+        "official": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.5/Nextcloud-35.0.5-x86_64.AppImage",
+        "mirrors": []
+      }
+    ],
+    "mirrored": false
+  },
+  "jitsi-meet": {
+    "version": "2026.10.0",
+    "released": "2026-10-21",
+    "verified": "2026-12-05",
+    "release_url": "https://github.com/jitsi/jitsi-meet-electron/releases/tag/v2026.10.0",
+    "changelog": "This release updates Electron to 43.8.3, which removes trust for the certificate hierarchy involved in the October 2026 eMudhra intermediate CA key compromise (see https://blog.google/security/protecting-chrome-and-android-users-from-compromised-emudhra-intermediate-ca-certificates/). The desktop app ships its own root store, so updating is the only way to pick this up.\n\n## What's Changed\n* chore(deps-dev): bump js-yaml from 4.2.0 to 4.3.1 by @dependabot[bot] in https://github.com/jitsi/jitsi-meet-electron/pull/1161\n* chore(deps): bump brace-expansion by @dependabot[bot] in https://github.com/jitsi/jitsi-meet-electron/pull/1163\n* feat/default-server-cli by @osiktech in https://github.com/jitsi/jitsi-meet-electron/pull/1164\n* fix: preserve jwt when opening meeting window by @Leevle in https://github.com/jitsi/jitsi-meet-electron/pull/1162\n* chore(deps-dev): bump fast-uri from 3.1.5 to 3.1.7 by @dependabot[bot] in https://github.com/jitsi/jitsi-meet-electron/pull/1165\n* chore(deps-dev): bump @xmldom/xmldom from 0.8.13 to 0.8.15 by @dependabot[bot] in https://github.com/jitsi/jitsi-meet-electron/pull/1167\n* chore(deps-dev): bump browserslist from 4.28.1 to 4.28.8 by @dependabot[bot] in https://github.com/jitsi/jitsi-meet-electron/pull/1166\n* chore(deps-dev): bump js-yaml from 4.3.1 to 4.3.2 by @dependabot[bot] in https://github.com/jitsi/jitsi-meet-electron/pull/1168\n* chore: update electron-builder to work on current macOS by @csett86 in https://github.com/jitsi/jitsi-meet-electron/pull/1169\n* chore(deps-dev): bump electron from 43.3.0 to 43.5.0 by @dependabot[bot] in https://github.com/jitsi/jitsi-meet-electron/pull/1171\n* chore(deps): bump undici from 7.29.0 to 7.30.0 by @dependabot[bot] in https://github.com/jitsi/jitsi-meet-electron/pull/1172\n* chore(deps): bump brace-expansion by @dependabot[bot] in https://github.com/jitsi/jitsi-meet-electron/pull/1173\n* README: Make flathub official by @csett86 in https://github.com/jitsi/jitsi-meet-electron/pull/1179\n* chore: update electron to 43.8.3 by @JonathanLennox in https://github.com/jitsi/jitsi-meet-electron/pull/1180\n\n## New Contributors\n* @osiktech made their first contribution in https://github.com/jitsi/jitsi-meet-electron/pull/1164\n* @Leevle made their first contribution in https://github.com/jitsi/jitsi-meet-electron/pull/1162\n* @JonathanLennox made their first contribution in https://github.com/jitsi/jitsi-meet-electron/pull/1180\n\n**Full Changelog**: https://github.com/jitsi/jitsi-meet-electron/compare/v2026.8.0...v2026.10.0\n",
+    "downloads": [
+      {
+        "label": "Windows · 安装版",
+        "platform": "Windows",
+        "portable": false,
+        "file": "jitsi-meet.exe",
+        "size": 323096616,
+        "sha256": "30e56ea530efd1eeee44ef9ef9f8db9e3d2890f1543024574de5d56bffe5d9dc",
+        "official": "https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.10.0/jitsi-meet.exe",
+        "mirrors": []
+      },
+      {
+        "label": "macOS · DMG",
+        "platform": "macOS",
+        "portable": false,
+        "file": "jitsi-meet.dmg",
+        "size": 227227387,
+        "sha256": "6e45229b85b82ec5461636f5720e1283bda094d1677cb5b753e1c024eba62d4f",
+        "official": "https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.10.0/jitsi-meet.dmg",
+        "mirrors": []
+      },
+      {
+        "label": "Linux x64 · AppImage",
+        "platform": "Linux",
+        "portable": true,
+        "file": "jitsi-meet-x86_64.AppImage",
+        "size": 122248893,
+        "sha256": "e0fcac6c8a560ade5ae13d518a9efe17115e5375c4a5cb02fcbf6313bfd8a4e4",
+        "official": "https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.10.0/jitsi-meet-x86_64.AppImage",
+        "mirrors": []
+      }
+    ],
+    "mirrored": false
+  },
+  "session": {
+    "version": "1.18.5",
+    "released": "2026-11-19",
+    "verified": "2026-12-05",
+    "release_url": "https://github.com/session-foundation/session-desktop/releases/tag/v1.18.5",
+    "changelog": "<h1 id=\"release-notes\">Session</h1>\r\n\r\nSession uses the Session encryption protocol and the Oxen blockchain’s decentralised Service Node network to provide anonymous, end-to-end encrypted messaging without relying on central servers.\r\n\r\n<h1 id=\"overview\">Release Overview</h1>\r\n\r\n* Patch release fixing the layout of the reaction list modal\r\n\r\n<h1 id=\"bug-fixes\">Bug Fixes</h1>\r\n\r\n* Align content in the reaction list modal https://github.com/session-foundation/session-desktop/pull/2062\r\n\r\n<h1 id=\"supported-platforms\">Supported Platforms</h1>\r\n\r\n<!-- NOTE Make sure to verify the supported platforms have not changed before making a release. Mac minimumSystemVersion in package.json and the Windows version in build/installer.nsh may need to be updated too -->\r\n\r\nSession requires Windows 10 or later, macOS Ventura (13) or later, or a Linux distribution with glibc 2.35 or later like Debian 12 or Ubuntu 22.04.\r\n\r\n<h1 id=\"verify-signatures\">Verify Signatures</h1>\r\n\r\nFollow the instructions [here](https://github.com/session-foundation/session-desktop/tree/master#verifying-signatures) using the signature below.\r\n\r\n<!-- NOTE The signature is added below using the signing script. Do not write below here. -->\r\n\r\n\r\n\r\n<details><summary><h2>Signature of release files</h2></summary>\r\n\r\n```\r\n-----BEGIN PGP SIGNED MESSAGE-----\r\nHash: SHA512\r\n\r\nSigned SHA256 hashes of release files. These are signed using Jason's GPG\r\nkey available at:\r\n - the oxen-io/oxen-core repository, at /utils/gpg_keys/Jason.asc\r\n - OpenPGP key servers (Jason Rhinelander <jason@session.foundation>, C4992CE7A88D4262)\r\n - https://deb.session.foundation/public.gpg\r\n - https://imaginary.ca/public.gpg\r\n - https://github.com/jagerman.gpg\r\n\r\n138c2134f3a2c49bf4eae945fa10de4b70c7c536dde47f13525d91b13a9ca51d  latest-linux.yml\r\nca696b403edffa4d3e98065e0621ff3bb5f9ea73c047b642c49f32b24b0786fd  latest-mac.yml\r\nd3bec568f6cd38b5808b25d68d7304f5028e2a4fdfae1404791a0ffe7269b350  latest.yml\r\nff2aec788ba0b02dfcb630448d7b15fcf98e6f224bc23765bc83a2c819fd13d3  session-desktop-linux-amd64-1.18.5.deb\r\n76a2605ff58f6044da003a4a7bd057629da320f32c651e764064e8e47f86c2fb  session-desktop-linux-x64-1.18.5.freebsd\r\nda808e2ccd122e5051831d2c73b0a7dce0ad312f2119b3612a1347c1d74eaeb8  session-desktop-linux-x86_64-1.18.5.AppImage\r\n2f8b1f334fdabd1bc599f8a56a744c802a8f38e30cdfbd64ac0f58c3c666046e  session-desktop-linux-x86_64-1.18.5.rpm\r\n2b24557c2b63d61ff446da1061da8481c6816dd24496df0d45ef765374f7bb05  session-desktop-mac-arm64-1.18.5.dmg\r\nf0dde7b9c8f3c1eed07957f6d329de90870797e552d3e661487d2e20c5c6e1ae  session-desktop-mac-arm64-1.18.5.dmg.blockmap\r\nd16839a2b174a88c351ee5b12dd8539b143458ce1937ceca2281f3428ace09ba  session-desktop-mac-arm64-1.18.5.zip\r\n501e110329044c29b62c31a99e9fc583dfc4a4069d9a6d1f0b826d4ccc7daafc  session-desktop-mac-arm64-1.18.5.zip.blockmap\r\na5291ab480a20c13cd3ec4372da196027dbb93b180b8dac193a684d634e4b741  session-desktop-mac-x64-1.18.5.dmg\r\n1f475853202a30b6bbc9c18f052ee6b273bc2985e5f36023bd30ed17e0950877  session-desktop-mac-x64-1.18.5.dmg.blockmap\r\n49a626bd4ef4f23f1ed7fc26a611673e93718ccfb2e62223b5e4dbcb60449244  session-desktop-mac-x64-1.18.5.zip\r\ncf25451f041d217cd3bae0fcfd9861d12167b41ed127186c6e5e7d8395a8c92a  session-desktop-mac-x64-1.18.5.zip.blockmap\r\n60ed125a4a35ed5b3ea0a33304b97f3dd070cabc4d038e1a870ba3c65329deb1  session-desktop-win-x64-1.18.5.exe\r\n05c41d9f59f6e3faffbc69cf89fa211bd8fae311c68e64b681d794289d8679aa  session-desktop-win-x64-1.18.5.exe.blockmap\r\n-----BEGIN PGP SIGNATURE-----\r\n\r\niQIzBAEBCgAdFiEEMCXxeJf0bLVTgXjKQB55DgYLsA4FAmr+Nq4ACgkQQB55DgYL\r\nsA4IDxAAgdgD9KBQpKg/ChfGVD8ZG0fFYvtZMTSQpCfeal+05EDAdb+uSOzYjMGd\r\nvVWDoffu0aS21UcUzEHuqcORlrUBvTo6CfWjTv/T+YeuGQf2TI0iIQIr1fk2Fe/T\r\nP+DWlkLkbL1+FR6grqVcKJ//1BtA0M+B0Kf8fRTXDj0DwEkC0IYic/uFNoRNS3I9\r\nZQKlaRB162ppXTKxlQu0d6JsJSdB14ts/LPsOyBPe667f7UmeClng+Frk34jysBQ\r\nz4wMD22rDvbYFVyeIn+eAuuO1+B1asRDTQ0Pm6JiVFS2v0cbc7upFUDs9jiMO8/o\r\nFA6ghYZThNnd+R7Jev9lHVIKku6OTX+1OVMQpTVL3NJ+r4PF5wuRF4BUcCt0DJFM\r\nTsBu5K2uw6sgK6Yg3CWxMLY2lcG0F0+8/0zTxJqWqjKnZfZY57eeRwsD6zI6xg1P\r\n7IFo8booqbmz/xcrA+k4OeD+bSuNr41pOwCnFEW2Z5a2Ox8GlfekNdJemmY7AMix\r\ngLyc6/1e9oNf2X29g9guJi4KedgNUxuhPD6qDBEYv6CrEGK8oCWVk2L1qMDzBgzI\r\nu3qd5N2MoWrZSfrWJhgWbVMR6JAMW9lyzpY16/tpnmlZjOhcdk4ZSMXBF466kEyX\r\nj/Keevedg6fTnQ50KIiojKOksq03dtVU8h0OCLVXhfepo3i2/qk=\r\n=TYRm\r\n-----END PGP SIGNATURE-----\r\n\r\n```\r\n",
+    "downloads": [
+      {
+        "label": "Windows x64 · 安装版",
+        "platform": "Windows",
+        "portable": false,
+        "file": "session-desktop-win-x64-1.18.5.exe",
+        "size": 128025944,
+        "sha256": "60ed125a4a35ed5b3ea0a33304b97f3dd070cabc4d038e1a870ba3c65329deb1",
+        "official": "https://github.com/session-foundation/session-desktop/releases/download/v1.18.5/session-desktop-win-x64-1.18.5.exe",
+        "mirrors": []
+      },
+      {
+        "label": "macOS Apple 芯片 · DMG",
+        "platform": "macOS",
+        "portable": false,
+        "file": "session-desktop-mac-arm64-1.18.5.dmg",
+        "size": 160544681,
+        "sha256": "2b24557c2b63d61ff446da1061da8481c6816dd24496df0d45ef765374f7bb05",
+        "official": "https://github.com/session-foundation/session-desktop/releases/download/v1.18.5/session-desktop-mac-arm64-1.18.5.dmg",
+        "mirrors": []
+      },
+      {
+        "label": "macOS Intel · DMG",
+        "platform": "macOS",
+        "portable": false,
+        "file": "session-desktop-mac-x64-1.18.5.dmg",
+        "size": 168136247,
+        "sha256": "a5291ab480a20c13cd3ec4372da196027dbb93b180b8dac193a684d634e4b741",
+        "official": "https://github.com/session-foundation/session-desktop/releases/download/v1.18.5/session-desktop-mac-x64-1.18.5.dmg",
+        "mirrors": []
+      },
+      {
+        "label": "Linux x64 · AppImage",
+        "platform": "Linux",
+        "portable": true,
+        "file": "session-desktop-linux-x86_64-1.18.5.AppImage",
+        "size": 175281898,
+        "sha256": "da808e2ccd122e5051831d2c73b0a7dce0ad312f2119b3612a1347c1d74eaeb8",
+        "official": "https://github.com/session-foundation/session-desktop/releases/download/v1.18.5/session-desktop-linux-x86_64-1.18.5.AppImage",
+        "mirrors": []
+      }
+    ],
+    "mirrored": false
   }
 }
