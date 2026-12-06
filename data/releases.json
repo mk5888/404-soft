@@ -4280,20 +4280,20 @@
     "source": "winget"
   },
   "starship": {
-    "version": "1.27.0",
-    "released": "2026-10-17",
+    "version": "1.28.0",
+    "released": "2026-12-06",
     "verified": "2026-12-06",
-    "release_url": "https://github.com/starship/starship/releases/tag/v1.27.0",
-    "changelog": "## [1.27.0](https://github.com/starship/starship/compare/v1.26.0...v1.27.0) (2026-10-17)\r\n\r\n### Security\r\nThis release contains fixes for GHSA-x486-6jjc-phfp and GHSA-679r-jwc5-r5m3.\r\n\r\n### Features\r\n\r\n* Add `jj_bookmark` module ([#7643](https://github.com/starship/starship/issues/7643)) ([6f33dce](https://github.com/starship/starship/commit/6f33dcec91b758ccbae4ed850eaa6feabff798f9))\r\n* add `jj_change` module ([#7691](https://github.com/starship/starship/issues/7691)) ([70c705e](https://github.com/starship/starship/commit/70c705ed20c0cadfaf1ae14824ebc85f0d5cdda7))\r\n* add `jj_metrics` module ([#7720](https://github.com/starship/starship/issues/7720)) ([471858d](https://github.com/starship/starship/commit/471858d98097fff4e35c113582e52458b29a440e))\r\n* add `jj_status` module ([#7729](https://github.com/starship/starship/issues/7729)) ([3ead2a0](https://github.com/starship/starship/commit/3ead2a0cbffd31cb778b3d595027b1e5e2c50be4))\r\n* Add Jujutsu support to the `vcs` module ([#7612](https://github.com/starship/starship/issues/7612)) ([131bf95](https://github.com/starship/starship/commit/131bf9552d7e927607e155ea3a9b8c8a170a0356))\r\n* **bash:** Support right prompt in Bash via Flyline ([#7673](https://github.com/starship/starship/issues/7673)) ([85b8a61](https://github.com/starship/starship/commit/85b8a61bbbe38a2725baebfc80d9e459f5d2a94f))\r\n* **claude_model:** add effort variable ([#7614](https://github.com/starship/starship/issues/7614)) ([ea4098c](https://github.com/starship/starship/commit/ea4098cbc2ce0cdb2bd44e259aa8125496ab7839))\r\n* **git_branch:** add `ignore_remotes` option ([#7671](https://github.com/starship/starship/issues/7671)) ([0f9da35](https://github.com/starship/starship/commit/0f9da35ea379c4bb0e66c5a1b3d1ab3e8c297a9c))\r\n* **jj:** Better bookmark discovery and improving JJ output parsing ([#7761](https://github.com/starship/starship/issues/7761)) ([013bef4](https://github.com/starship/starship/commit/013bef47ef3b156b1e61471bd63321bd6b05f0c6))\r\n* **package:** detect zig package version from build.zig.zon ([#7753](https://github.com/starship/starship/issues/7753)) ([0584026](https://github.com/starship/starship/commit/0584026a5898575693cb8ef43b9879bb4248ae26))\r\n* **terraform:** detect OpenTofu's `.tofu` files ([#7783](https://github.com/starship/starship/issues/7783)) ([d77931d](https://github.com/starship/starship/commit/d77931d6e5310dcd440a4c4701fb0065e7ccaace))\r\n\r\n\r\n### Bug Fixes\r\n\r\n* **bash:** avoid duplicating PS0 preexec hook ([#7587](https://github.com/starship/starship/issues/7587)) ([8f28dfc](https://github.com/starship/starship/commit/8f28dfcb1ca3242fba00a3cf98c10ee24605c3ed))\r\n* **directory:** render symlinks pointing into a repo subdirectory ([#7715](https://github.com/starship/starship/issues/7715)) ([2bc6acf](https://github.com/starship/starship/commit/2bc6acf64085a1bf6ee54af8f8d1770bc56263f0))\r\n* **git:** avoid running sensitive git commands in untrusted environments (fixes GHSA-679r-jwc5-r5m3) ([db847dd](https://github.com/starship/starship/commit/db847dd5915bd8804eee96af30c2fd851a238ca8))\r\n* **hostname:** check SSH_CLIENT and SSH_TTY in addition to SSH_CONNECTION ([#7611](https://github.com/starship/starship/issues/7611)) ([d1f5271](https://github.com/starship/starship/commit/d1f5271d619b95f10d8c8fe335b273c3d859b745))\r\n* **jj_status:** count file changes across the whole repository ([#7780](https://github.com/starship/starship/issues/7780)) ([2d8741e](https://github.com/starship/starship/commit/2d8741e4830273ff2bec1fe45e1e7fe6aa979cf4))\r\n* **nim:** use detect_folders for folder detection ([#7757](https://github.com/starship/starship/issues/7757)) ([ba04cfb](https://github.com/starship/starship/commit/ba04cfb6a425ea42826cb32804df8e88fa06d3db))\r\n* **openstack:** resolve clouds.yaml from context current directory ([#7655](https://github.com/starship/starship/issues/7655)) ([6d88346](https://github.com/starship/starship/commit/6d883464cd06c9c5b2bafd6a47f09f738f5745d0))\r\n* **package:** support build.gradle.kts in gradle version detection ([#7627](https://github.com/starship/starship/issues/7627)) ([0461483](https://github.com/starship/starship/commit/04614837ddab699783211627a7d7929bffaed82c))\r\n* **preset:** Pad OS icon instead of username so it is not clipped when hidden ([#7598](https://github.com/starship/starship/issues/7598)) ([91086e8](https://github.com/starship/starship/commit/91086e827b7ca977aeae54deaceb4d0724e023f6))\r\n* **pulumi:** read the per-backend stack selection ([#7724](https://github.com/starship/starship/issues/7724)) ([69c1a57](https://github.com/starship/starship/commit/69c1a5714abeb0ee8acf29e95a34de6ef5a5cc27))\r\n* **sudo:** Avoid creating system error logs on every unsuccessful invocation ([#7530](https://github.com/starship/starship/issues/7530)) ([564a471](https://github.com/starship/starship/commit/564a471b5af63da3fec5f914b6d0e325f8787fad))\r\n* **sudo:** sudo module pollutes journalctl with error logs ([564a471](https://github.com/starship/starship/commit/564a471b5af63da3fec5f914b6d0e325f8787fad))\r\n* **utils:** Avoid unbounded file reads (fixes GHSA-x486-6jjc-phfp) ([187e183](https://github.com/starship/starship/commit/187e183ab6441abfb88f46349f03a504b7f64ee6))\r\n* **utils:** fix humanize_int rounding across unit boundaries ([#7770](https://github.com/starship/starship/issues/7770)) ([084cdf2](https://github.com/starship/starship/commit/084cdf2b9366adc4df8c2217cbe5f6371e882ece))\r\n\r\n\r\n### Performance Improvements\r\n\r\n* **swift:** prefer swift-frontend for version detection ([#7775](https://github.com/starship/starship/issues/7775)) ([bbde871](https://github.com/starship/starship/commit/bbde871aff4b4e42bb14f71119664e7e52369838))",
+    "release_url": "https://github.com/starship/starship/releases/tag/v1.28.0",
+    "changelog": "## [1.28.0](https://github.com/starship/starship/compare/v1.27.0...v1.28.0) (2026-12-06)\r\n\r\n**Security**: This release contains fixes for GHSA-pm3v-fg6w-qmc6, GHSA-r2hw-7cvg-2mf3, and GHSA-xx2g-fvcw-25r5.\r\n\r\n### Features\r\n\r\n* add support for Scaleway ([#7877](https://github.com/starship/starship/issues/7877)) ([1bd5ed4](https://github.com/starship/starship/commit/1bd5ed4ab48c0804c53140789a4386b058447ff1))\r\n* **aws:** display module when a credential server is in use ([#7874](https://github.com/starship/starship/issues/7874)) ([7dccf39](https://github.com/starship/starship/commit/7dccf39932da719ed3eea50b3c9e7a44777f9f04))\r\n* **battery:** add `paused_symbol` for paused charging state ([#7852](https://github.com/starship/starship/issues/7852)) ([122e31e](https://github.com/starship/starship/commit/122e31e3cfe1a21b96ae537cc22ffdac8c59767d))\r\n* improve rust version detection ([#7769](https://github.com/starship/starship/issues/7769)) ([cd5e597](https://github.com/starship/starship/commit/cd5e59797665e41b650be3fa66cea15dcda9c3d0))\r\n\r\n\r\n### Bug Fixes\r\n\r\n* **cli:** accept negative status code arguments ([#7823](https://github.com/starship/starship/issues/7823)) ([c7d513c](https://github.com/starship/starship/commit/c7d513ce6ae6838249100f246e0d48be45a78294))\r\n* **directory:** apply before_repo_root_style without repo_root_style ([#7928](https://github.com/starship/starship/issues/7928)) ([7a6426e](https://github.com/starship/starship/commit/7a6426ea6a097983dce2c91670f23c598d2fa176))\r\n* **fish:** correct helix keymap name in right prompt ([#7910](https://github.com/starship/starship/issues/7910)) ([#7911](https://github.com/starship/starship/issues/7911)) ([58421c9](https://github.com/starship/starship/commit/58421c94e45ea331f13f9dbd0c721d825199db68))\r\n* **git_commit:** return None on unborn HEAD when repo has no commits ([#7807](https://github.com/starship/starship/issues/7807)) ([a94a596](https://github.com/starship/starship/commit/a94a596c905ffcd55df7e2d043efd25bd1bbfc0c))\r\n* **golang:** trim experiment suffix from Go version ([#7842](https://github.com/starship/starship/issues/7842)) ([a1c7d97](https://github.com/starship/starship/commit/a1c7d9743b29ea7ab15dc0c9b6a39e57ceb5a343))\r\n* improve conditional-formatting across several modules ([#7895](https://github.com/starship/starship/issues/7895)) ([96f5516](https://github.com/starship/starship/commit/96f55161354af8ba03f2fb4e9917c906bb06551d))\r\n* **java:** Capture full Java version ([#7686](https://github.com/starship/starship/issues/7686)) ([950b14d](https://github.com/starship/starship/commit/950b14dbe409ecd3a44a27592b8a5e96a645a3ec))\r\n* **jujutsu:** Support bookmark names JJ surrounds with `\"` on printing ([#7824](https://github.com/starship/starship/issues/7824)) ([be4597d](https://github.com/starship/starship/commit/be4597d0bfac61091b97eabc699814af51490d8f))\r\n* **kubernetes:** show module when detect_env_vars matches alongside a scan config ([#7844](https://github.com/starship/starship/issues/7844)) ([18f5c6a](https://github.com/starship/starship/commit/18f5c6a3450198c2a81228bdb81df4620bc20c47))\r\n* **maven:** detect a project by its .mvn directory again ([#7859](https://github.com/starship/starship/issues/7859)) ([b21ea00](https://github.com/starship/starship/commit/b21ea00de16010a43c5a4843fa866354708ae741))\r\n* **php:** show the version when php is a batch file shim ([#7858](https://github.com/starship/starship/issues/7858)) ([279008f](https://github.com/starship/starship/commit/279008f5eb23e83249e829dbd316df7722c35513))\r\n* preserve queued entries when directory scans time out ([#7925](https://github.com/starship/starship/issues/7925)) ([eb6aed4](https://github.com/starship/starship/commit/eb6aed46bd964c012981cab5d7e4e76b5a235d6d))\r\n* remove terminal control characters from untrusted prompt text ([34258e4](https://github.com/starship/starship/commit/34258e45f7e76d4080ddda0fbf7d393918fea67e))\r\n* **zsh:** avoid glob grouping in ZSH_VERSION check for sh_glob compatibility ([#7806](https://github.com/starship/starship/issues/7806)) ([8cc4307](https://github.com/starship/starship/commit/8cc43075a23b9743055d1b07e98cc22d701ba90b))",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
         "file": "starship-x86_64-pc-windows-msvc.zip",
-        "size": 4818893,
-        "sha256": "7764f861805376af2812dd78c84fadc16b714cf3f346baed9b597bfda8484403",
-        "official": "https://github.com/starship/starship/releases/download/v1.27.0/starship-x86_64-pc-windows-msvc.zip",
+        "size": 4918289,
+        "sha256": "072c2829e53d009b32bfa11a176900c2e7ee8348245bcc5b48e4f283519be227",
+        "official": "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-pc-windows-msvc.zip",
         "mirrors": []
       },
       {
@@ -4301,9 +4301,9 @@
         "platform": "Windows",
         "portable": false,
         "file": "starship-x86_64-pc-windows-msvc.msi",
-        "size": 6025216,
-        "sha256": "b3b2e17e318d2d96f62d2213830d42587b6c4d35933a8e506b6e83a52151937e",
-        "official": "https://github.com/starship/starship/releases/download/v1.27.0/starship-x86_64-pc-windows-msvc.msi",
+        "size": 6127616,
+        "sha256": "6b88a3f6fdc9950b9cb38a074bc45da8dbb799f24727596a02ac83faef2d0250",
+        "official": "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-pc-windows-msvc.msi",
         "mirrors": []
       }
     ],
@@ -7508,20 +7508,20 @@
     "mirrored": false
   },
   "stats": {
-    "version": "3.1.2",
-    "released": "2026-11-29",
+    "version": "3.1.3",
+    "released": "2026-12-06",
     "verified": "2026-12-06",
-    "release_url": "https://github.com/exelban/stats/releases/tag/v3.1.2",
-    "changelog": "## Bug fixes\r\n- fix: fixed not locking popup view when moving\r\n- fix: added pie chart line width support\r\n\r\n## New features\r\n- feat: redesigned Clock popup view\r\n- feat: redesigned Network popup view\r\n- feat: redesigned Sensors popup view\r\n- feat: redesigned Battery popup view\r\n- feat: redesigned Disk popup view\r\n- feat: redesigned RAM popup view\r\n- feat: redesigned GPU popup view\r\n- feat: redesigned CPU popup view\r\n\r\n## Localization\r\n- lang: fixed translations",
+    "release_url": "https://github.com/exelban/stats/releases/tag/v3.1.3",
+    "changelog": "## Bug fixes\r\n- fix: prevented MQTT connections and device registration when all Remote features are disabled\r\n- fix: fixed overlapping Disk capacity and SMART reads\r\n- fix: fixed low charging power readings in the Battery module (#3776)\r\n- fix: fixed missing CPU temperature readings on M6 (#3785)\r\n- fix: fixed the Sensors popup opening too narrow and clipping readings (#3767)\r\n- fix: fixed zero download speed during fast iPhone USB tethering (#3733)\r\n- fix: fixed incorrect names in Disk top processes when arguments contain slashes (#3748)\r\n- fix: fixed beta version comparison\r\n- fix: fixed speed spikes in Network top processes on first refresh and after reopening the popup (#3763)\r\n\r\n## New features\r\n- feat: adjusted modules previews\r\n- feat: added expandable details in the Disk popup (#3780)\r\n- feat: added additional control type for System Stats\r\n- feat: added GPU and disk usage to the Remote popup and colored the bars (#3762)",
     "downloads": [
       {
         "label": "macOS · DMG",
         "platform": "macOS",
         "portable": false,
         "file": "Stats.dmg",
-        "size": 8762918,
-        "sha256": "9fb5b95bc5dbe28767e88aff3c54e033cb25d5ca14332ac40e24f03a82f2bc44",
-        "official": "https://github.com/exelban/stats/releases/download/v3.1.2/Stats.dmg",
+        "size": 8828221,
+        "sha256": "d281e65442b73df7fede2a23e9e181ac13a24e10f75063ebc7d02363b2ca4658",
+        "official": "https://github.com/exelban/stats/releases/download/v3.1.3/Stats.dmg",
         "mirrors": []
       }
     ],
@@ -8158,20 +8158,20 @@
     "mirrored": false
   },
   "super-productivity": {
-    "version": "20.2.0",
-    "released": "2026-11-28",
+    "version": "20.3.2",
+    "released": "2026-12-06",
     "verified": "2026-12-06",
-    "release_url": "https://github.com/super-productivity/super-productivity/releases/tag/v20.2.0",
-    "changelog": "For all current downloads, package links, and platform-specific notes: [see the docs](https://super-productivity.com/docs/how-to/downloads-and-install/).\r\n\r\n### Tasks and planning\r\n\r\n- Restore an archived task from its details, with its edits intact.\r\n- Search now tells you when only completed tasks match. In the schedule, you can open the full task list from the day panel.\r\n- Future repeats keep moved subtasks and leave out removed ones. Reminders make clear which occurrence they apply to, and dismissing a reminder keeps your task draft.\r\n- The add bar, calendar and time estimate dialog respect your custom day start. Editing a different day in the estimate dialog preserves time tracked while the dialog is open.\r\n\r\n### Android widgets\r\n\r\n- Choose a project for each widget. Tasks you add from a project widget go straight to that project. You can also show Inbox in a widget or use it as your start page.\r\n- The Today widget opens Today and updates when the day changes. Widget checkboxes have larger touch targets and screen reader labels, and taps to complete tasks are more reliable.\r\n\r\n### Import and help\r\n\r\n- Start an import from the first onboarding tip, then open the imported project from the summary. Import and export settings are now grouped by purpose.\r\n- Show or hide help text, follow links to the docs, or explore example setups in the new first-week guide.\r\n\r\n### Sync, privacy and integrations\r\n\r\n- When a task is marked done on one device and added to Today on another, sync keeps both changes.\r\n- Anonymized exports mask GitHub and CalDAV server URLs. Exported logs redact home folder paths under `/var/home`.\r\n- Azure DevOps issues now show acceptance criteria and system info. You can also add tags when creating tasks through MCP.\r\n\r\n### Contributors\r\n\r\nThanks to everyone who contributed to this release: @akysil @andretorresdg @darshpatel1052 @davidvornholt @dschodits @Fianko-codes @GabeSilvaDev @GiovanH @hector2394 @johannesjo @juran-w @nanocm @pcbeingused333 @tiliakoos @Xnadir @yztutu @Zhong-fan @Zoriot\r\n\r\n### New Contributors\r\n* @juran-w made their first contribution in https://github.com/super-productivity/super-productivity/pull/11382\r\n* @yztutu made their first contribution in https://github.com/super-productivity/super-productivity/pull/11996\r\n* @andretorresdg made their first contribution in https://github.com/super-productivity/super-productivity/pull/11971\r\n* @darshpatel1052 made their first contribution in https://github.com/super-productivity/super-productivity/pull/11609\r\n* @akysil made their first contribution in https://github.com/super-productivity/super-productivity/pull/11995\r\n* @pcbeingused333 made their first contribution in https://github.com/super-productivity/super-productivity/pull/11991\r\n* @Fianko-codes made their first contribution in https://github.com/super-productivity/super-productivity/pull/11788\r\n* @nanocm made their first contribution in https://github.com/super-productivity/super-productivity/pull/11988\r\n\r\n**Full Changelog**: https://github.com/super-productivity/super-productivity/compare/v20.1.0...v20.2.0\r\n",
+    "release_url": "https://github.com/super-productivity/super-productivity/releases/tag/v20.3.2",
+    "changelog": "For all current downloads, package links, and platform-specific notes: [see the docs](https://super-productivity.com/docs/how-to/downloads-and-install/).\r\n\r\n## Highlights\r\n\r\n- New **Task Dependencies & Gantt** plugin (#12239)\r\n- **iOS home screen widget**, ported from Android (#12212)\r\n- Paste images as attachments when creating tasks (#11546)\r\n- Group tasks by priority in the view customizer (#11008, #12204)\r\n- New devices sync a long history faster the first time (#12098)\r\n- Desktop: new setting to start on system startup (#5572, #10780)\r\n\r\n### Tasks\r\n\r\n- Set priority inline in the task context menu (#12289) or from the add task bar (#12278)\r\n- Turn tags on and off with chips in the task context menu (#12294); the menu's quick rows are now aligned (#12298)\r\n- Task detail shows empty links and tags as chips (#12288)\r\n- Copy a task link and open tasks through a protocol link (#9941, #11887)\r\n- Repeating tasks: after you change the tags or time of one occurrence, the app offers to apply the change to the whole series (#12274)\r\n- Starting the timer now prefers tasks already in progress (#11826)\r\n\r\n### Schedule & UI\r\n\r\n- Refreshed schedule: filled event blocks, a calmer header and view toggle, fewer icons, and the time badge no longer covers event titles (#12287, #12302, #12303, #12305)\r\n- Mobile: the bottom-bar icons have labels (#12286), and the nav drawer no longer has a close button (#12279)\r\n- Tap the status numbers on a phone to see what they mean\r\n- Shorter side nav rows for mouse users (#12284)\r\n- Settings tabs always show labels and fit at every width\r\n- Clearer empty states for Inbox, Worklog and Metrics (#12273, #12277)\r\n\r\n### Integrations & Plugins\r\n\r\n- Jira: the task deadline syncs to the Jira due date (#10197); story points are read from select and text fields (#12115)\r\n- Nicknames for iCal calendars (#11517)\r\n- Plugins can add blocks to task details (#11894); the plugin lists show as compact rows (#10942)\r\n- New community plugins: Liquid Glass UI (#11812), Dynamic Time Board (#11152), Joplin Notes Sync (#11716)\r\n- Local REST API: set task priority (#11922) and place tasks in a project's backlog (#12168)\r\n- MCP: get, set and stop time tracking (#11860); `create_task` can file a task into a named project (#11280)\r\n- Plainspace: manage shared tasks from the project context menu (#12108), see team ownership and claim tasks (#12100)\r\n\r\n### Fixes\r\n\r\n**Sync**\r\n\r\n- \"Done\" and \"add to Today\" are no longer lost when combined with time tracking, a rename or a reminder (#12222, #12281)\r\n- CORS and TLS sync failures show their real cause (#12272)\r\n- The storage-full notice offers to free up space (#12178)\r\n- Sync now asks before skipping a repair over missing data (#12249); a repaired archive is saved (#12198); plus more sync robustness fixes (#12192)\r\n- Sync.md: a task whose row can't be parsed is no longer dropped (#12199)\r\n\r\n**Reminders & repeating tasks**\r\n\r\n- \"Done\" in a notification works for overdue and not-yet-created repeat instances (#12224, #12275)\r\n- The next alarm is set for repeats that wait for completion (#12229)\r\n- Reminders for future scheduled tasks lead with Dismiss (#12154, #12169)\r\n- Across a daylight-saving change, only the real repeat instance shows (#12166)\r\n- CalDAV: recurring VTODO series are never completed or deleted (#12240); backslashes in event text are kept (#12114)\r\n\r\n**Android & iOS**\r\n\r\n- Fixed a splash-screen crash on Android 12–13, a crash from saved WebView state (#12225) and a background service issue (#12271)\r\n- iOS builds made with Xcode 27 launch correctly (#12301)\r\n\r\n**Tasks & planning**\r\n\r\n- The custom day start applies to timed deadlines (#12095), and the deadline calendar opens on that day (#12016)\r\n- Planner fixes: week range (#12270), placement of timed tasks (#11522, #12266), the date and time shortcut (#12188)\r\n- Booked end times are kept while tracking time (#11862, #11865)\r\n- Tag fixes for #words in titles (#12129, #12217); pasted subtasks get their total time (#12226); a typed subtask draft is added (#12146)\r\n- You can drop tasks into collapsed sections (#11085); a searched task stays on screen in sorted lists (#11482, #12276)\r\n- The bulk tag menu works in touch selection mode (#11957); Escape keeps the task selection (#12101)\r\n- Focus mode shows remaining time in the task widget and tray (#11966)\r\n- Global shortcuts register reliably at startup (#12227); disabled issue providers stop polling (#11953)\r\n- The Jira issue panel no longer freezes on crafted links (#12119)\r\n\r\n**Privacy & security**\r\n\r\n- Anonymized exports mask leftover Jira, image and wallpaper keys (#12116); exported logs leave out the sync folder (#12121); plugin HTTP errors leave out request URLs (#12118)\r\n- Updated `ws` for GHSA-37g9-w4hg-h9qr (#12228); SuperSync passkey links use a match code (#9032, #11612)\r\n\r\n### Performance\r\n\r\n- No more per-second recalculation and re-rendering while tracking time (#12269)\r\n- Desktop: lighter backups (#12265) and a capped tray menu (#11106)\r\n\r\n### Contributors\r\n\r\nThanks to everyone who contributed to this release: @akysil @arminus @BigWebstas @cassiocouto @D0ktay @davidvornholt @dschodits @DT-2017 @geoff604 @GertDE @Gorkem-Taha @graphicalx @hector2394 @IshanKale @johannesjo @LeonardSchwier @MannXo @nkte-X @pcbeingused33 @PloneMraz @saudademjj @scoutlanvy @steindvart @symonbaikov @tiliakoos @Vedant817 @zhiwuyazhe-fjr @Zombiehamser @Zoriot\r\n\r\n### New Contributors\r\n* @DT-2017 made their first contribution in https://github.com/super-productivity/super-productivity/pull/11152\r\n* @D0ktay made their first contribution in https://github.com/super-productivity/super-productivity/pull/12149\r\n* @nkte-X made their first contribution in https://github.com/super-productivity/super-productivity/pull/11812\r\n* @GertDE made their first contribution in https://github.com/super-productivity/super-productivity/pull/11280\r\n* @LeonardSchwier made their first contribution in https://github.com/super-productivity/super-productivity/pull/12111\r\n* @Gorkem-Ta",
     "downloads": [
       {
         "label": "Windows x64 · 安装版",
         "platform": "Windows",
         "portable": false,
         "file": "Super-Productivity-Setup-x64.exe",
-        "size": 261884016,
-        "sha256": "bc6e4dda0aa10be93ad7014f49beb5673a29a2b42ad25e2341ec6c08e6c2b123",
-        "official": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/Super-Productivity-Setup-x64.exe",
+        "size": 262305432,
+        "sha256": "e79cef55e563a16479b5c38b92e5e61d1a354b083ef5d4d8407567cdb63d0fc9",
+        "official": "https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/Super-Productivity-Setup-x64.exe",
         "mirrors": []
       },
       {
@@ -8179,9 +8179,9 @@
         "platform": "Windows",
         "portable": false,
         "file": "Super-Productivity-Setup-arm64.exe",
-        "size": 261884016,
-        "sha256": "bc6e4dda0aa10be93ad7014f49beb5673a29a2b42ad25e2341ec6c08e6c2b123",
-        "official": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/Super-Productivity-Setup-arm64.exe",
+        "size": 262305432,
+        "sha256": "e79cef55e563a16479b5c38b92e5e61d1a354b083ef5d4d8407567cdb63d0fc9",
+        "official": "https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/Super-Productivity-Setup-arm64.exe",
         "mirrors": []
       },
       {
@@ -8189,9 +8189,9 @@
         "platform": "macOS",
         "portable": false,
         "file": "superProductivity-universal.dmg",
-        "size": 250670000,
-        "sha256": "8d7a5280a06db1fbb1539b628635b49500616841620b92473bfb215100333db9",
-        "official": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-universal.dmg",
+        "size": 250982748,
+        "sha256": "3968fc56eeb1618568e4d838fdb0e7ec37ab329e955ddd713b1f2e774586416a",
+        "official": "https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-universal.dmg",
         "mirrors": []
       },
       {
@@ -8199,9 +8199,9 @@
         "platform": "Linux",
         "portable": true,
         "file": "superProductivity-x86_64.AppImage",
-        "size": 143001308,
-        "sha256": "f7132ee68c7d265a84e674afe976e356b09d403795ef4d5e4a5aedd48207360b",
-        "official": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-x86_64.AppImage",
+        "size": 143329399,
+        "sha256": "22d4ff4cbf3e82d1e859f5adb938c952c251870ad08625105bed2f7d83aba0b4",
+        "official": "https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-x86_64.AppImage",
         "mirrors": []
       },
       {
@@ -8209,9 +8209,9 @@
         "platform": "Android",
         "portable": false,
         "file": "app-play-release.apk",
-        "size": 24497645,
-        "sha256": "fd914f59dab83b3ddb872d9421cf6f8f3982749648eb8b45fa73f94cda0130ab",
-        "official": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/app-play-release.apk",
+        "size": 24760254,
+        "sha256": "fbd96e612c876730ab6bdfa001fc5963a8f9530a8c0357236ac0aca0ef40c48d",
+        "official": "https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/app-play-release.apk",
         "mirrors": []
       }
     ],
