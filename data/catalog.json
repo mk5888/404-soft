@@ -15155,5 +15155,166 @@
       ]
     },
     "icon": "/static/icons/session.png"
+  },
+  {
+    "slug": "stirling-pdf",
+    "name": "Stirling-PDF",
+    "abbr": "SP",
+    "category": "office",
+    "tags": [
+      "PDF",
+      "Acrobat 替代",
+      "合并拆分",
+      "OCR"
+    ],
+    "summary": "本地运行的 PDF 全能工具箱，可替代 Adobe Acrobat 的常用编辑功能。",
+    "intro": "Stirling-PDF 是开源的 PDF 处理工具，桌面版在本机完成合并、拆分、压缩、转换、OCR、签名等操作，文件不会上传到第三方服务器，核心部分采用 MIT 许可。",
+    "features": [
+      "合并、拆分、旋转、重排与删除 PDF 页面",
+      "压缩、加水印、加密与解密、添加签名",
+      "PDF 与图片、Word 等格式互转",
+      "OCR 识别扫描件文字",
+      "全部在本机处理，保护文件隐私"
+    ],
+    "tips": [
+      "仓库中 app/proprietary 目录属于企业版功能，不影响桌面版日常使用。"
+    ],
+    "license": "MIT",
+    "mirror_allowed": true,
+    "homepage": "https://stirling.com",
+    "source": {
+      "type": "github",
+      "repo": "Stirling-Tools/Stirling-PDF",
+      "assets": [
+        {
+          "match": "^Stirling-PDF-windows-x86_64\\.msi$",
+          "label": "Windows x64 · MSI",
+          "platform": "Windows",
+          "portable": false
+        },
+        {
+          "match": "^Stirling-PDF-macos-universal\\.dmg$",
+          "label": "macOS · DMG",
+          "platform": "macOS",
+          "portable": false
+        },
+        {
+          "match": "^Stirling-PDF-linux-x86_64\\.AppImage$",
+          "label": "Linux x64 · AppImage",
+          "platform": "Linux",
+          "portable": true
+        }
+      ]
+    },
+    "icon": "/static/icons/stirling-pdf.png"
+  },
+  {
+    "slug": "handy",
+    "name": "Handy",
+    "abbr": "HD",
+    "category": "ai",
+    "tags": [
+      "语音输入",
+      "离线",
+      "语音转文字",
+      "听写"
+    ],
+    "summary": "按快捷键即可离线语音输入的开源听写工具，可替代云端语音输入服务。",
+    "intro": "Handy 是基于 Tauri 的开源语音转文字应用：按下快捷键说话，识别结果会直接输入到当前光标所在的任意程序，语音识别在本机离线完成，采用 MIT 许可。",
+    "features": [
+      "全局快捷键触发，说完自动把文字输入到当前应用",
+      "语音识别在本机运行，无需联网上传录音",
+      "支持下载并切换多种 Whisper 等识别模型",
+      "Windows、macOS、Linux 均可使用"
+    ],
+    "tips": [
+      "首次使用需要在应用内下载识别模型，模型越大越准但占用资源越多。"
+    ],
+    "license": "MIT",
+    "mirror_allowed": true,
+    "homepage": "https://handy.computer",
+    "source": {
+      "type": "github",
+      "repo": "cjpais/Handy",
+      "assets": [
+        {
+          "match": "^Handy_[0-9.]+_x64-setup\\.exe$",
+          "label": "Windows x64 · 安装版",
+          "platform": "Windows",
+          "portable": false
+        },
+        {
+          "match": "^Handy_[0-9.]+_aarch64\\.dmg$",
+          "label": "macOS Apple 芯片 · DMG",
+          "platform": "macOS",
+          "portable": false
+        },
+        {
+          "match": "^Handy_[0-9.]+_x64\\.dmg$",
+          "label": "macOS Intel · DMG",
+          "platform": "macOS",
+          "portable": false
+        },
+        {
+          "match": "^Handy_[0-9.]+_amd64\\.AppImage$",
+          "label": "Linux x64 · AppImage",
+          "platform": "Linux",
+          "portable": true
+        }
+      ]
+    },
+    "icon": "/static/icons/handy.png"
+  },
+  {
+    "slug": "tiled",
+    "name": "Tiled",
+    "abbr": "TD",
+    "category": "graphics",
+    "tags": [
+      "地图编辑器",
+      "游戏开发",
+      "2D",
+      "瓦片"
+    ],
+    "summary": "通用的 2D 瓦片地图编辑器，游戏开发者设计关卡的常用工具。",
+    "intro": "Tiled 是开源的通用瓦片地图编辑器，可用图块拼出游戏关卡与场景，支持正交、等距、六边形等地图，并可导出为 JSON、TMX 等格式供多种游戏引擎使用，采用 GPL 许可。",
+    "features": [
+      "支持正交、等距、六边形等多种地图类型",
+      "图层、对象层、自动铺图规则与地形刷",
+      "导出 JSON、TMX 等格式，适配 Godot、Unity 等引擎",
+      "支持脚本与插件扩展",
+      "Windows、macOS、Linux 均有版本"
+    ],
+    "tips": [
+      "Windows 提供 MSI 安装包，Win10 及以上请选 Windows-10+ 版本。"
+    ],
+    "license": "GPL-2.0",
+    "mirror_allowed": true,
+    "homepage": "https://www.mapeditor.org/",
+    "source": {
+      "type": "github",
+      "repo": "mapeditor/tiled",
+      "assets": [
+        {
+          "match": "^Tiled-[0-9.]+_Windows-10\\+_x86_64\\.msi$",
+          "label": "Windows 10+ x64 · MSI",
+          "platform": "Windows",
+          "portable": false
+        },
+        {
+          "match": "^Tiled-[0-9.]+_macOS-13\\+\\.zip$",
+          "label": "macOS 13+ · ZIP",
+          "platform": "macOS",
+          "portable": true
+        },
+        {
+          "match": "_Linux_x86_64\\.AppImage$",
+          "label": "Linux x64 · AppImage",
+          "platform": "Linux",
+          "portable": true
+        }
+      ]
+    },
+    "icon": "/static/icons/tiled.png"
   }
 ]
