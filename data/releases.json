@@ -8766,5 +8766,135 @@
       }
     ],
     "mirrored": false
+  },
+  "stirling-pdf": {
+    "version": "3.5.0",
+    "released": "2026-11-22",
+    "verified": "2026-12-12",
+    "release_url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.5.0",
+    "changelog": "Stirling Office Convert has now replaced Libreoffice in our docker containers! \r\nAlong with speed increases and better quality conversions it also means our docker going forward in 3.5.1 will be half the size!  Thank you to everyone who sent us example files, and please keep reporting any conversions that don't look right! We are hoping to get this perfect!\r\n\r\nWe have also made a big fix for desktop users whose documents were reloading a few seconds after upload, Thank you to everyone who reported this and great to see people using the new feedback button! (In bottom right) \r\n\r\nWith the Office Convert change (outside of the tools getting the toggle removed)\r\n- Compress now uses Office Convert\r\n- HTML to PDF supports zoom again\r\n- New admin setting to cap how many Office conversions run at once and queue\r\n- Damaged Office, ebook and HTML files now give a clear \"could not be read\" message instead of an error\r\n\r\nOther changes are:\r\n- Faster desktop PDF operations, with the PDF engine now pre-installed in the app\r\n- Performance improvements across the viewer, file list etc\r\n- JPDFium and other dependency updates causing various bug fixes and improvements \r\n\r\nWe also fixed some bugs including:\r\n- Desktop documents reloading themselves and losing progress shortly after being opened\r\n- Filled form fields showing their value twice in the viewer\r\n- Form values being invisible in dark mode\r\n- Thumbnail sidebar getting stuck on \"Loading...\" after applying changes\r\n\r\nNote (breaking changes):\r\n- PDF to .doc (Word 97-2003) output has been removed. Use docx or odt instead; API calls, pipelines and automations asking for `doc` will now return an error\r\n- .wpd, .wps, .lwp, .abw, .hwp and .xps files are no longer accepted for conversion\r\n- `groupsToRemove` entries for removed tools (LibreOffice, Calibre, Weasyprint, OpenCV, etc.) no longer disable anything. \r\n\r\n<!-- Release notes generated using configuration in .github/release.yml at main -->\r\n\r\n## What's Changed\r\n### Bug Fixes\r\n* fix(frontend): silence dev proxy ECONNREFUSED spam by @balazs-szucs in https://github.com/Stirling-Tools/Stirling-PDF/pull/8853\r\n* fix(ui): align add-password advanced dropdown to be more consistent with the rest of the UI by @balazs-szucs in https://github.com/Stirling-Tools/Stirling-PDF/pull/8760\r\n### Enhancements\r\n* Support accessibility tagging of formulas in Text Editor by @EthanHealy01 in https://github.com/Stirling-Tools/Stirling-PDF/pull/8945\r\n* Send self-hosted Enterprise buyers to the hosted Enterprise page by @reecebrowne in https://github.com/Stirling-Tools/Stirling-PDF/pull/8940\r\n* Ask signed-out desktop users to sign in for tools that need an account by @Frooodle in https://github.com/Stirling-Tools/Stirling-PDF/pull/8952\r\n* perf(analytics): start the PostHog client lazily and cut its queue thread wakeups by @balazs-szucs in https://github.com/Stirling-Tools/Stirling-PDF/pull/8562\r\n* perf(viewer): decouple toolbar notifier subscriptions from state variables by @balazs-szucs in https://github.com/Stirling-Tools/Stirling-PDF/pull/8438\r\n* perf(files): consolidate filtering and reduce temporary allocations by @balazs-szucs in https://github.com/Stirling-Tools/Stirling-PDF/pull/8557\r\n* perf(policies): fetch the policy list once per session state by @balazs-szucs in https://github.com/Stirling-Tools/Stirling-PDF/pull/8357\r\n* refactor(settings): improve accessibility and styling for settings navigation by @balazs-szucs in https://github.com/Stirling-Tools/Stirling-PDF/pull/8701\r\n* Update and improve zh-TW Traditional Chinese translations by @PeterDaveHello in https://github.com/Stirling-Tools/Stirling-PDF/pull/8657\r\n* Never reload an open document from disk; only track its original going missing by @Frooodle in https://github.com/Stirling-Tools/Stirling-PDF/pull/8980\r\n* Fix viewer drawing filled form values twice by @Frooodle in https://github.com/Stirling-Tools/Stirling-PDF/pull/9007\r\n* Ship JPDFium natives pre-installed in the desktop bundle by @Frooodle in https://github.com/Stirling-Tools/Stirling-PDF/pull/8843\r\n### Other Changes\r\n* build(deps): bump JPDFium to 1.3.1 by @balazs-szucs in https://github.com/Stirling-Tools/Stirling-PDF/pull/8807\r\n* Replace LibreOffice, Calibre, WeasyPrint and OpenCV with Stirling Office Convert by @Frooodle in https://github.com/Stirling-Tools/Stirling-PDF/pull/8939\r\n* build(deps): bump JPDFium to 1.3.2 by @Frooodle in https://github.com/Stirling-Tools/Stirling-PDF/pull/9006\r\n\r\n\r\n**Full Changelog**: https://github.com/Stirling-Tools/Stirling-PDF/compare/v3.4.0...v3.5.0",
+    "downloads": [
+      {
+        "label": "Windows x64 · MSI",
+        "platform": "Windows",
+        "portable": false,
+        "file": "Stirling-PDF-windows-x86_64.msi",
+        "size": 234663936,
+        "sha256": "632e07902c3aef8167dcc9038f712e8aa5ee382396d803caa7c8029812281856",
+        "official": "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF-windows-x86_64.msi",
+        "mirrors": []
+      },
+      {
+        "label": "macOS · DMG",
+        "platform": "macOS",
+        "portable": false,
+        "file": "Stirling-PDF-macos-universal.dmg",
+        "size": 292738647,
+        "sha256": "6bed1eb2c3282e83ed790f1d49d977b7d3a6f79d8df53e80cf1dedebcdf48ae1",
+        "official": "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF-macos-universal.dmg",
+        "mirrors": []
+      },
+      {
+        "label": "Linux x64 · AppImage",
+        "platform": "Linux",
+        "portable": true,
+        "file": "Stirling-PDF-linux-x86_64.AppImage",
+        "size": 320809464,
+        "sha256": "c51ec24e64d0cf0acb3b6eff6bf40a2c4363bfb04151693a211a1e46868e7d45",
+        "official": "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF-linux-x86_64.AppImage",
+        "mirrors": []
+      }
+    ],
+    "mirrored": false
+  },
+  "handy": {
+    "version": "0.10.3",
+    "released": "2026-12-07",
+    "verified": "2026-12-12",
+    "release_url": "https://github.com/cjpais/Handy/releases/tag/v0.10.3",
+    "changelog": "bugfixes and Cohere 2.0 is out, give it a go!!\r\n\r\n## What's Changed\r\n* fix: honor remote-control flags on a cold start by @nemofq in https://github.com/cjpais/Handy/pull/2557\r\n* fix: stable tray icon ID so Linux desktops remember tray settings by @cjpais in https://github.com/cjpais/Handy/pull/2563\r\n* build(linux): drop the OpenBLAS dependency by @cjpais in https://github.com/cjpais/Handy/pull/2565\r\n* Update dev docs to reflect cmake being required on macOS by @pdavies in https://github.com/cjpais/Handy/pull/2567\r\n* chore: update transcribe-cpp to 0.5.0 by @cjpais in https://github.com/cjpais/Handy/pull/2573\r\n* fix(linux): bump pulseaudio to 0.3.2 so streams carry application.process.id by @cjpais in https://github.com/cjpais/Handy/pull/2579\r\n* fix: connect directly to loopback post-processing providers by @cjpais in https://github.com/cjpais/Handy/pull/2580\r\n* fix: localize the recording overlay cancel button label by @johnjheejin in https://github.com/cjpais/Handy/pull/2591\r\n* fix(macos): mute faster through CoreAudio instead of osascript by @thatlev in https://github.com/cjpais/Handy/pull/2443\r\n* fix(overlay): fall back when color-mix() is unsupported (macOS 10.15-12) by @profgustavoreis in https://github.com/cjpais/Handy/pull/2608\r\n* fix: fall back to the default WASAPI buffer when 500 ms is rejected by @cjpais in https://github.com/cjpais/Handy/pull/2613\r\n* concrete decisions over tray icon and open at startup by @cjpais in https://github.com/cjpais/Handy/pull/2614\r\n* chore: bump transcribe-cpp to 0.5.2 by @cjpais in https://github.com/cjpais/Handy/pull/2619\r\n* fix: treat granite_speech5_ctc GGUFs as compatible by @hyuraku in https://github.com/cjpais/Handy/pull/2633\r\n* chore: bump transcribe-cpp to 0.6.0 and @handy-computer/models to 0.5.0 by @cjpais in https://github.com/cjpais/Handy/pull/2635\r\n\r\n## New Contributors\r\n* @nemofq made their first contribution in https://github.com/cjpais/Handy/pull/2557\r\n* @pdavies made their first contribution in https://github.com/cjpais/Handy/pull/2567\r\n* @thatlev made their first contribution in https://github.com/cjpais/Handy/pull/2443\r\n* @profgustavoreis made their first contribution in https://github.com/cjpais/Handy/pull/2608\r\n* @hyuraku made their first contribution in https://github.com/cjpais/Handy/pull/2633\r\n\r\n**Full Changelog**: https://github.com/cjpais/Handy/compare/v0.10.2...v0.10.3",
+    "downloads": [
+      {
+        "label": "Windows x64 · 安装版",
+        "platform": "Windows",
+        "portable": false,
+        "file": "Handy_0.10.3_x64-setup.exe",
+        "size": 17215632,
+        "sha256": "aefe94ed92b2caa89813827fbc08e230b2809edda9c381a0f7e576353d7d437a",
+        "official": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_x64-setup.exe",
+        "mirrors": []
+      },
+      {
+        "label": "macOS Apple 芯片 · DMG",
+        "platform": "macOS",
+        "portable": false,
+        "file": "Handy_0.10.3_aarch64.dmg",
+        "size": 15363329,
+        "sha256": "b3309a06ff4ed8b9347761051207827a430181038ba9d2f6f589b09032a25a83",
+        "official": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_aarch64.dmg",
+        "mirrors": []
+      },
+      {
+        "label": "macOS Intel · DMG",
+        "platform": "macOS",
+        "portable": false,
+        "file": "Handy_0.10.3_x64.dmg",
+        "size": 15609035,
+        "sha256": "db423c517001da10947bfebd3ed67e67c5ebc2a23a4f6b90f9081a3eadbb33c6",
+        "official": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_x64.dmg",
+        "mirrors": []
+      },
+      {
+        "label": "Linux x64 · AppImage",
+        "platform": "Linux",
+        "portable": true,
+        "file": "Handy_0.10.3_amd64.AppImage",
+        "size": 113187320,
+        "sha256": "4ae28542186adc8e8c2a2cbbc48db6b0b25fce61391a24e44d80a0dac85a7891",
+        "official": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_amd64.AppImage",
+        "mirrors": []
+      }
+    ],
+    "mirrored": false
+  },
+  "tiled": {
+    "version": "1.12.2",
+    "released": "2026-05-27",
+    "verified": "2026-12-12",
+    "release_url": "https://github.com/mapeditor/tiled/releases/tag/v1.12.2",
+    "changelog": "[Release Announcement](https://www.mapeditor.org/2026/05/27/tiled-1-12-2-released.html)\r\n\r\n## Changelog\r\n\r\n* Added whitespace trimming for custom property names (with @Praagya26, #4486)\r\n* Reduced animated tile marker opacity during terrain editing (by @wheevu, #4449)\r\n* Fixed ability to change properties after deselecting the current object (#4440)\r\n* Fixed Properties view getting stuck with updates disabled (#4506)\r\n* Fixed copy/paste of list properties losing item types (#4514)\r\n* Fixed resolving of class members values in lists on export (#4525)\r\n* Fixed locale-aware parsing of numbers in expression-capable spin boxes (#4507)\r\n* Fixed Tile Animation Editor update after tileset image reload (#3923)\r\n* Fixed runtime language switching in many editor widgets and models (by @SIDDHAARTHAA, #4411)\r\n* Fixed multi-object selection bounding box for point objects (by @MollahHamza, #4401)\r\n* Fixed non-tile locations in wrapping Tilesets view being selectable (#3498)\r\n\r\n\r\n**Full Changelog**: https://github.com/mapeditor/tiled/compare/v1.12.1...v1.12.2",
+    "downloads": [
+      {
+        "label": "Windows 10+ x64 · MSI",
+        "platform": "Windows",
+        "portable": false,
+        "file": "Tiled-1.12.2_Windows-10+_x86_64.msi",
+        "size": 23425024,
+        "sha256": "11a0e6c97cc105e07a57ea9995f2704617986722de4ab699d286dab0d2becc3f",
+        "official": "https://github.com/mapeditor/tiled/releases/download/v1.12.2/Tiled-1.12.2_Windows-10%2B_x86_64.msi",
+        "mirrors": []
+      },
+      {
+        "label": "macOS 13+ · ZIP",
+        "platform": "macOS",
+        "portable": true,
+        "file": "Tiled-1.12.2_macOS-13+.zip",
+        "size": 37795686,
+        "sha256": "75712ec3a892701a9b2b7a12e44d636a1dbbe4caa6bb8bba729e697bd8a80433",
+        "official": "https://github.com/mapeditor/tiled/releases/download/v1.12.2/Tiled-1.12.2_macOS-13%2B.zip",
+        "mirrors": []
+      },
+      {
+        "label": "Linux x64 · AppImage",
+        "platform": "Linux",
+        "portable": true,
+        "file": "Tiled-1.12.2_Linux_x86_64.AppImage",
+        "size": 47286776,
+        "sha256": "5e0edbff61314f41af3c72c21ec006b363cf12047cc9cfb5bbd63a98bca3721c",
+        "official": "https://github.com/mapeditor/tiled/releases/download/v1.12.2/Tiled-1.12.2_Linux_x86_64.AppImage",
+        "mirrors": []
+      }
+    ],
+    "mirrored": false
   }
 }
