@@ -746,10 +746,10 @@
     "source": "winget"
   },
   "chrome": {
-    "version": "159.0.8154.59",
-    "released": "2026-12-08",
+    "version": "159.0.8154.108",
+    "released": "2026-12-15",
     "verified": "2026-12-16",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/Chrome/159.0.8154.59",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/Chrome/159.0.8154.108",
     "changelog": "",
     "downloads": [
       {
@@ -758,7 +758,7 @@
         "portable": false,
         "file": "googlechromestandaloneenterprise64.msi",
         "size": null,
-        "sha256": "c91b7ae1978271471c109e5e6b7ca76780b2e61d2e2da1620f4bb45b5a1aad1a",
+        "sha256": "d5659ce5fff6c59a2a74a5e7c3c8ae5d0d353a1fb8700240b9a01090ba17e701",
         "official": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi",
         "mirrors": []
       }
@@ -2125,20 +2125,20 @@
     "mirrored": false
   },
   "vscode": {
-    "version": "1.149.1",
-    "released": "2026-12-04",
+    "version": "1.151.0",
+    "released": "2026-12-15",
     "verified": "2026-12-16",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/VisualStudioCode/1.149.1",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/VisualStudioCode/1.151.0",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 用户安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "VSCodeUserSetup-x64-1.149.1.exe",
+        "file": "VSCodeUserSetup-x64-1.151.0.exe",
         "size": null,
-        "sha256": "b79b0a2c05ec3a32b1eaf6b94a8f0ba993570bf1549a856b36b8eb913f559f0b",
-        "official": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/b26542a094470aaf60ce086474e7ff20588b3d0f/VSCodeUserSetup-x64-1.149.1.exe",
+        "sha256": "591833abd37e16767e97630dcd8a3d4695736b0ab813813864553e3c988ecc45",
+        "official": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/VSCodeUserSetup-x64-1.151.0.exe",
         "mirrors": []
       }
     ],
@@ -4319,20 +4319,20 @@
     "mirrored": false
   },
   "zed": {
-    "version": "1.32.0",
-    "released": "2026-12-09",
+    "version": "1.33.0",
+    "released": "2026-12-16",
     "verified": "2026-12-16",
-    "release_url": "https://github.com/zed-industries/zed/releases/tag/v1.32.0",
-    "changelog": "This week's release includes a quick way to compare new themes with your current one as you browse the theme picker, a way to switch between staged and unstaged changes in a single-file Git diff, and performance improvements across the app, from more responsive editing and rendering to lower memory use in large projects.\r\n\r\n## Features\r\n\r\n### Git\r\n\r\n- Improved single-file diffs opened from the Git Panel to show staged or unstaged changes based on the selected section. The diff toolbar now has a picker for switching between uncommitted, unstaged, and staged changes without opening a new tab. ([#61507](https://github.com/zed-industries/zed/pull/61507), [#67661](https://github.com/zed-industries/zed/pull/67661); thanks [ApplY3D](https://github.com/ApplY3D))\r\n- Improved scrolling performance with the Git blame gutter visible. ([#67574](https://github.com/zed-industries/zed/pull/67574); thanks [ptweezy](https://github.com/ptweezy))\r\n\r\n### Collaboration\r\n\r\n- Improved performance when viewing a screen share on macOS. ([#67568](https://github.com/zed-industries/zed/pull/67568); thanks [ptweezy](https://github.com/ptweezy))\r\n\r\n### Remote Development\r\n\r\n- Improved memory usage after closing files in remote projects. ([#67440](https://github.com/zed-industries/zed/pull/67440); thanks [ptweezy](https://github.com/ptweezy))\r\n\r\n### macOS\r\n\r\n- Improved input latency on macOS 14 and later. ([#67486](https://github.com/zed-industries/zed/pull/67486))\r\n\r\n### Windows\r\n\r\n- Improved terminal shell discovery for MSIX PowerShell installations. ([#66687](https://github.com/zed-industries/zed/pull/66687); thanks [bconnell](https://github.com/bconnell))\r\n\r\n### Other\r\n\r\n- Added the ability to hold `alt` or press and hold the Compare button in `theme selector: toggle` and `icon theme selector: toggle` to compare the highlighted theme with your active theme. ([#66930](https://github.com/zed-industries/zed/pull/66930))\r\n- Improved agent and terminal thread alerts to use native system notifications instead of custom popups. ([#66287](https://github.com/zed-industries/zed/pull/66287))\r\n- Improved editor performance with many cursors, including when editing JSX and TSX files. ([#67508](https://github.com/zed-industries/zed/pull/67508), [#67549](https://github.com/zed-industries/zed/pull/67549), [#67559](https://github.com/zed-industries/zed/pull/67559); thanks [RemcoSmitsDev](https://github.com/RemcoSmitsDev))\r\n- Improved rendering performance in views such as the Project Panel and Agent Panel. ([#67446](https://github.com/zed-industries/zed/pull/67446))\r\n- Improved rendering performance for auto-height editors. ([#67224](https://github.com/zed-industries/zed/pull/67224))\r\n- Improved editor rendering performance by reusing display snapshots. ([#67612](https://github.com/zed-industries/zed/pull/67612), [#67673](https://github.com/zed-industries/zed/pull/67673); thanks [RemcoSmitsDev](https://github.com/RemcoSmitsDev))\r\n- Improved responsiveness in large multibuffers such as project search results. ([#67584](https://github.com/zed-industries/zed/pull/67584), [#67593](https://github.com/zed-industries/zed/pull/67593); thanks [RemcoSmitsDev](https://github.com/RemcoSmitsDev))\r\n- Improved responsiveness during heavy filesystem activity. ([#67293](https://github.com/zed-industries/zed/pull/67293); thanks [RemcoSmitsDev](https://github.com/RemcoSmitsDev))\r\n- Improved memory usage in projects with many files. ([#67572](https://github.com/zed-industries/zed/pull/67572); thanks [ptweezy](https://github.com/ptweezy))\r\n- Improved performance when sorting lines case-insensitively or by length. ([#67570](https://github.com/zed-industries/zed/pull/67570); thanks [ptweezy](https://github.com/ptweezy))\r\n\r\n## Bug Fixes\r\n\r\n- Fixed GPU memory leaks when displaying animated GIFs or large images, or when closing image viewer tabs and windows. ([#67659](https://github.com/zed-industries/zed/pull/67659))\r\n- Fixed Zed failing to open a window after a newer version migrated its database. If the database is incompatible, Zed opens with temporary workspace state and prompts you to update. ([#67494](https://github.com/zed-industries/zed/pull/67494); thanks [ptweezy](https://github.com/ptweezy))\r\n- Fixed programs launched from Zed hanging when they crash on macOS. ([#67378](https://github.com/zed-industries/zed/pull/67378); thanks [ptweezy](https://github.com/ptweezy))\r\n- Fixed agent terminal permission prompts hiding Allow and Deny for long commands or output. ([#67514](https://github.com/zed-industries/zed/pull/67514); thanks [Chukwuebuka-2003](https://github.com/Chukwuebuka-2003))\r\n- Fixed replace-next and replace-all doing nothing when the editor retained focus during buffer search. Also fixed search commands in the terminal panel targeting the editor and `enter` not selecting the next terminal match in Vim mode. ([#67470](https://github.com/zed-industries/zed/pull/67470); thanks [ptweezy](https://github.com/ptweezy))\r\n- Fixed Go to Definition jumping to the wrong symbol when a word was selected. ([#67513](https://github.com/zed-industries/zed/pull/67513); thanks [Zhattis4](https://github.com/Zhattis4))\r\n- Fixed Zed opening next to its pinned taskbar icon on Windows instead of grouping under it. ([#67860](https://github.com/zed-industries/zed/pull/67860))\r\n- Fixed certain named pipes in a project stalling agent threads and Git scans. ([#67356](https://github.com/zed-industries/zed/pull/67356))\r\n- Fixed Dev Containers failing to start when a feature option in `devcontainer.json` was an array, number, `null`, or object. ([#64025](https://github.com/zed-industries/zed/pull/64025); thanks [harshaygadekar](https://github.com/harshaygadekar))\r\n- Fixed Dev Containers ignoring `readonly` on bind mounts. Existing containers need to be removed and recreated to pick up the corrected mounts. ([#66071](https://github.com/zed-industries/zed/pull/66071); thanks [masonliiu](https://github.com/masonliiu))\r\n- Fixed Dev Container uploads failing when the remote us",
+    "release_url": "https://github.com/zed-industries/zed/releases/tag/v1.33.0",
+    "changelog": "This week's release adds experimental controls for when Zed can automatically download npm packages and run npm commands. It also includes macOS Quick Look in the Project Panel, a way to open terminal output in an editor tab, support for more Mermaid diagrams in Markdown preview, and faster editing in multibuffers.\n\n## Features\n\n### AI\n\n- Added the `agent.terminal_output_limit_bytes` setting to control how much output the agent's terminal tool returns. ([#62956](https://github.com/zed-industries/zed/pull/62956); thanks [lepalepa](https://github.com/lepalepa))\n- Added the `agents sidebar: import threads` command to open the agent thread import dialog. ([#67781](https://github.com/zed-industries/zed/pull/67781); thanks [seongheum-choi](https://github.com/seongheum-choi))\n- Improved safeguards for prompts imported via `zed://agent`. Zed now collapses consecutive blank lines and requires you to scroll to the end of long prompts before sending them. ([#68235](https://github.com/zed-industries/zed/pull/68235))\n- Improved performance while inline assists stream changes that replace existing lines. ([#67832](https://github.com/zed-industries/zed/pull/67832); thanks [ptweezy](https://github.com/ptweezy))\n\n### Git\n\n- Improved redraw performance in the Git Panel for large, fully expanded flat lists. ([#67822](https://github.com/zed-industries/zed/pull/67822); thanks [Yugveer06](https://github.com/Yugveer06))\n- Improved redraw performance in the Uncommitted Changes view with many changed files. ([#67791](https://github.com/zed-industries/zed/pull/67791))\n\n### Languages\n\n- Added support for C4 and other previously unsupported Mermaid diagrams in Markdown preview. ([#67920](https://github.com/zed-industries/zed/pull/67920); thanks [maruschin](https://github.com/maruschin))\n- Added support for language servers choosing which completion is selected when suggestions appear. ([#67801](https://github.com/zed-industries/zed/pull/67801))\n- Improved performance in Python and other files after Jupyter kernels load. ([#67825](https://github.com/zed-industries/zed/pull/67825); thanks [ptweezy](https://github.com/ptweezy))\n- Improved rendering and refresh performance for run indicators in files with many runnable items, such as large test files. ([#67826](https://github.com/zed-industries/zed/pull/67826), [#67877](https://github.com/zed-industries/zed/pull/67877); thanks [ptweezy](https://github.com/ptweezy))\n- Improved run indicator performance in large Rust files. ([#67882](https://github.com/zed-industries/zed/pull/67882); thanks [ptweezy](https://github.com/ptweezy))\n- Improved syntax highlighting speed when opening the first file of a language. ([#67844](https://github.com/zed-industries/zed/pull/67844))\n\n### Terminal\n\n- Added “Open Output in Editor” and “Open Selection in Editor” to the terminal context menu to open terminal output or selected text in a new editor tab. ([#67744](https://github.com/zed-industries/zed/pull/67744); thanks [joeledwardson](https://github.com/joeledwardson))\n- Improved terminal performance while a large selection is active. ([#67896](https://github.com/zed-industries/zed/pull/67896); thanks [ptweezy](https://github.com/ptweezy))\n\n### macOS\n\n- Added Quick Look previews for local files in the Project Panel, available from the context menu or with `cmd-y`. ([#67202](https://github.com/zed-industries/zed/pull/67202); thanks [nik-makarov](https://github.com/nik-makarov))\n- Improved text layout speed. ([#67600](https://github.com/zed-industries/zed/pull/67600); thanks [mingo023](https://github.com/mingo023))\n\n### Windows\n\n- Improved sandboxed Zed Agent terminal commands to use Git Bash when Git for Windows 2.98 or later is installed. ([#67922](https://github.com/zed-industries/zed/pull/67922))\n\n### Other\n\n- Added experimental controls for automatic npm downloads and command execution. Configure npm rules in `experimental.permissions.resources` with `resource` set to `npm`. ([#66991](https://github.com/zed-industries/zed/pull/66991))\n- Improved editing performance in multibuffers with many excerpts from the same file. ([#67776](https://github.com/zed-industries/zed/pull/67776), [#67876](https://github.com/zed-industries/zed/pull/67876), [#67908](https://github.com/zed-industries/zed/pull/67908); thanks [ptweezy](https://github.com/ptweezy))\n- Improved performance and memory use when joining lines, holding Backspace, or making other edits that move backward through a file. ([#67907](https://github.com/zed-industries/zed/pull/67907); thanks [ptweezy](https://github.com/ptweezy))\n- Improved text rendering performance. ([#67917](https://github.com/zed-industries/zed/pull/67917))\n- Improved editor rendering performance. ([#67796](https://github.com/zed-industries/zed/pull/67796), [#67805](https://github.com/zed-industries/zed/pull/67805); thanks [ptweezy](https://github.com/ptweezy))\n- Improved rendering performance in panes with many tabs. ([#67804](https://github.com/zed-industries/zed/pull/67804); thanks [ptweezy](https://github.com/ptweezy))\n- Improved rendering performance while the buffer search bar is open. ([#67810](https://github.com/zed-industries/zed/pull/67810); thanks [ptweezy](https://github.com/ptweezy))\n\n## Bug Fixes\n\n- Fixed a memory leak after accepting inline assists. ([#67812](https://github.com/zed-industries/zed/pull/67812); thanks [ptweezy](https://github.com/ptweezy))\n- Fixed a memory leak from images in agent threads. ([#67824](https://github.com/zed-industries/zed/pull/67824); thanks [ptweezy](https://github.com/ptweezy))\n- Fixed ChatGPT Subscription model discovery getting stuck after a startup network error. ([#67666](https://github.com/zed-industries/zed/pull/67666); thanks [0x12th](https://github.com/0x12th))\n- Fixed high memory usage in project search when one file has many matches. A file with more than 10,001 matches now shows only the first 10,001. ([#67720](https://github.com/zed-industries/zed/pull/67720); thanks [VectorPointer](https://github.com/VectorPo",
     "downloads": [
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
         "file": "Zed-x86_64.exe",
-        "size": 67214936,
-        "sha256": "d42f86ec6ee91b26a33cceaea2a2ded8c04dd78fa164cc03e1a4ba40c4d3aa51",
-        "official": "https://github.com/zed-industries/zed/releases/download/v1.32.0/Zed-x86_64.exe",
+        "size": 71222488,
+        "sha256": "24dc5959b4b39de3e547176bd09c0fb8a2705e0cc66625f56eff54d775f395d5",
+        "official": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-x86_64.exe",
         "mirrors": []
       }
     ],
@@ -4389,10 +4389,10 @@
     "mirrored": false
   },
   "github-desktop": {
-    "version": "4.0.0",
-    "released": "2026-12-09",
+    "version": "4.0.1",
+    "released": "2026-12-16",
     "verified": "2026-12-16",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GitHub/GitHubDesktop/4.0.0",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GitHub/GitHubDesktop/4.0.1",
     "changelog": "",
     "downloads": [
       {
@@ -4401,8 +4401,8 @@
         "portable": false,
         "file": "GitHubDesktopSetup-x64.exe",
         "size": null,
-        "sha256": "83b52decb7be64eac69e8ed641b320c1f26ad5b4958923411c8744e1f3b7886a",
-        "official": "https://desktop.githubusercontent.com/releases/4.0.0-0f104a18/GitHubDesktopSetup-x64.exe",
+        "sha256": "49f7ea69467dfcdd8e7deb5ef18ad59eada567e70e33f2b63cdca88dc2f36f9f",
+        "official": "https://desktop.githubusercontent.com/releases/4.0.1-53be01da/GitHubDesktopSetup-x64.exe",
         "mirrors": []
       },
       {
@@ -4411,8 +4411,8 @@
         "portable": false,
         "file": "GitHubDesktopSetup-x64.msi",
         "size": null,
-        "sha256": "b382731b1bb897880bf4c09bb6892445a36e0829f8ca6588d2b2f7fd6799b9b5",
-        "official": "https://desktop.githubusercontent.com/releases/4.0.0-0f104a18/GitHubDesktopSetup-x64.msi",
+        "sha256": "9b71b03b029f26265c7f9247bf2e6df0fb2e12d1369aab655708ff7e6901a3d0",
+        "official": "https://desktop.githubusercontent.com/releases/4.0.1-53be01da/GitHubDesktopSetup-x64.msi",
         "mirrors": []
       }
     ],
@@ -4954,20 +4954,20 @@
     "mirrored": false
   },
   "ppsspp": {
-    "version": "2.0",
-    "released": "2026-12-09",
+    "version": "2.0.1",
+    "released": "2026-12-16",
     "verified": "2026-12-16",
-    "release_url": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0",
+    "release_url": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0.1",
     "changelog": "PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/release-2.0/) for what's new, and the [downloads page](https://www.ppsspp.org/download/) for all platforms.\n",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "PPSSPP-v2.0-Windows-x64.zip",
-        "size": 20628181,
-        "sha256": "85f948911ba7533d1fa4dc5aa03cdea137a74bb3311e0794979117181fc2dcf8",
-        "official": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-v2.0-Windows-x64.zip",
+        "file": "PPSSPP-v2.0.1-Windows-x64.zip",
+        "size": 20702743,
+        "sha256": "99cf39eb734f3815cbaa777478f4f72b1c3c689a28dd37af11f77b6b4b010157",
+        "official": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-v2.0.1-Windows-x64.zip",
         "mirrors": []
       }
     ],
@@ -7098,30 +7098,30 @@
     "source": "winget"
   },
   "github-cli": {
-    "version": "2.107.0",
-    "released": "2026-12-10",
+    "version": "2.108.0",
+    "released": "2026-12-16",
     "verified": "2026-12-16",
-    "release_url": "https://github.com/cli/cli/releases/tag/v2.107.0",
-    "changelog": "## Create SHA-256 repositories\n\nGitHub now supports SHA-256 Git repositories in [public preview](https://github.blog/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/) on github.com and GHE.com. Use the new `--hash-algorithm` flag when creating a repository or extension:\n\n```shell\n# Create a repository that uses SHA-256 object IDs\ngh repo create my-project --private --hash-algorithm sha256\n\n# Create an extension repository that uses SHA-256 object IDs\ngh extension create --hash-algorithm sha256 my-extension\n```\n\n`gh repo create --source` now preserves the local repository's object format, and `gh pr create --fill` supports 64-character SHA-256 commit IDs.\n\n## Attach files to pull request reviews\n\n`gh pr review` now accepts `--attach` for images and videos:\n\n```shell\n# Request changes with an attached screenshot\ngh pr review 123 --request-changes --attach './login.png#The login error state'\n```\n\nRepeat `--attach` to upload multiple files.\n\n## What's Changed\n\n### ✨ Features\n\n* Add SHA-256 repository support to `gh repo create`, `gh extension create`, and `gh pr create` by @babakks in [#15235](https://github.com/cli/cli/pull/15235)\n* Add `--attach` to `gh pr review` by @BagToad in [#15238](https://github.com/cli/cli/pull/15238)\n\n### 🐛 Fixes\n\n* fix(pr diff): restore separators between filtered `--exclude` sections by @tidy-dev in [#15288](https://github.com/cli/cli/pull/15288)\n* fix(auth): check credential storage before refreshing a token and add opt-in local refresh logging by @babakks in [#15310](https://github.com/cli/cli/pull/15310)\n\n### 📚 Docs & Chores\n\n* Install lint and `cli-exercise` prerequisites in Copilot setup steps by @tidy-dev in [#15232](https://github.com/cli/cli/pull/15232)\n* Split the `gh` agent skill into on-demand reference files by @BagToad in [#15276](https://github.com/cli/cli/pull/15276)\n* Add the `repo-hillclimb` skill for review-driven guidance updates by @BagToad in [#15296](https://github.com/cli/cli/pull/15296)\n\n### :dependabot: Dependencies\n\n* chore(deps): update transitive npm dependencies in `cli-exercise` and `evals` by @BagToad in [#15239](https://github.com/cli/cli/pull/15239)\n* chore(deps): bump `cross-spawn` from 7.0.6 to 7.1.2 in `cli-exercise` by @niik in [#15279](https://github.com/cli/cli/pull/15279)\n* chore(deps): bump `actions/setup-node` from 7.1.0 to 7.2.0 by @dependabot in [#15281](https://github.com/cli/cli/pull/15281)\n* chore(deps): bump `golang.org/x/crypto` from 0.59.0 to 0.60.0 by @dependabot in [#15294](https://github.com/cli/cli/pull/15294)\n* chore(deps): bump Go from 1.27.4 to 1.27.5 by @github-actions[bot] in [#15306](https://github.com/cli/cli/pull/15306)\n* chore(deps): bump `golang.org/x/sys` from 0.50.0 to 0.51.0 by @dependabot in [#15302](https://github.com/cli/cli/pull/15302)\n\n**Full Changelog**: https://github.com/cli/cli/compare/v2.106.1...v2.107.0\n",
+    "release_url": "https://github.com/cli/cli/releases/tag/v2.108.0",
+    "changelog": "## Security\n\nTwo security vulnerabilities have been identified and fixed in this release. Users are advised to update `gh` to version `v2.108.0` as soon as possible.\n\n`gh codespace cp` could treat a local source filename beginning with `-` as an `scp` option instead of a path.\n\nSee https://github.com/cli/cli/security/advisories/GHSA-jxhj-jfw3-9f2v for more information.\n\nA committed manifest in a script extension could redirect `gh extension upgrade` into a different installed extension.\n\nSee https://github.com/cli/cli/security/advisories/GHSA-pm92-hqc9-6v6p for more information.\n\n## New logins use expiring credentials by default\n\n`gh auth login` now uses expiring credentials by default and refreshes them automatically. Use `--no-expiring` to prefer a non-expiring token, or set `expiring_credentials` to `disabled`. For more information, workarounds, and to give feedback if you opt-out, see [the pinned issue](https://github.com/cli/cli/issues/15361).\n\nWe recommend upgrading, logging out with `gh auth logout`, then logging back in with `gh auth login` to secure your workflows with expiring credentials. `gh auth logout` will safely revoke your never expiring token.\n\n## `gh skill` performance enhancements\n\n`gh skill install` and skill listing are now much faster. Large skills and bulk installs can now complete about **37x faster** on average, and up to **110x faster**.\n\n## Listen for pull request comments\n\nGitHub Event Streams now emits `com.github.pull_request.comment.created.v1` when someone posts a comment on a pull request:\n\n```shell\n# Wait for the next pull request comment\ngh event listen --resource https://github.com/OWNER/REPO/pull/NUMBER --event com.github.pull_request.comment.created.v1\n```\n\nThe event's `data.api_url` points to the new comment. Pull request review comments continue to use `com.github.pull_request.review.submitted.v1`.\n\n> [!NOTE]\n> GitHub Event Streams is in preview on github.com and requires an enabled account. See the [Event Streams documentation and preview waitlist](https://gh.io/event-streams-docs).\n\n## What's Changed\n\n### ✨ Features\n\n* Default `gh auth login` to expiring credentials by @BagToad and @babakks in [#15108](https://github.com/cli/cli/pull/15108)\n* Speed up `gh skill install` with GraphQL batching and tree reuse by @BagToad in [#15365](https://github.com/cli/cli/pull/15365)\n* Add pull request comment-created Event Streams support by @babakks in [#15371](https://github.com/cli/cli/pull/15371)\n\n### 🐛 Fixes\n\n* fix(auth): protect token refresh against hung and interrupted exchanges by @babakks in [#15360](https://github.com/cli/cli/pull/15360)\n\n### 📚 Docs & Chores\n\n* Document not to interrupt `gh` while it may be refreshing a token by @babakks in [#15335](https://github.com/cli/cli/pull/15335)\n* Announce expiring tokens by default by @babakks in [#15363](https://github.com/cli/cli/pull/15363)\n\n### :dependabot: Dependencies\n\n* chore(deps): bump `golang.org/x/net` from 0.63.0 to 0.64.0 by @babakks in [#15336](https://github.com/cli/cli/pull/15336)\n* chore(deps): bump the `codeql-actions` group from 4.39.5 to 4.39.6 by @dependabot in [#15338](https://github.com/cli/cli/pull/15338)\n* chore(deps): bump `golang.org/x/text` from 0.44.0 to 0.45.0 by @dependabot in [#15340](https://github.com/cli/cli/pull/15340)\n* chore(deps): bump `github.com/sigstore/sigstore-go` from 1.4.1 to 1.4.2 by @steiza in [#15362](https://github.com/cli/cli/pull/15362)\n* chore(deps): bump `github.com/zalando/go-keyring` from 0.2.8 to 0.2.9 by @dependabot in [#15356](https://github.com/cli/cli/pull/15356)\n* chore(deps): bump `google.golang.org/grpc` from 1.85.0 to 1.86.0 by @dependabot in [#15337](https://github.com/cli/cli/pull/15337)\n* chore(deps): bump `govulncheck` from 1.8.0 to 1.11.0 by @github-actions[bot] in [#15367](https://github.com/cli/cli/pull/15367)\n* chore(deps): bump `charm.land/bubbletea/v2` from 2.2.0 to 2.3.0 by @dependabot in [#15339](https://github.com/cli/cli/pull/15339)\n* chore(deps): bump `semver` from 7.8.5 to 7.8.6 in `evals` by @dependabot in [#15372](https://github.com/cli/cli/pull/15372)\n\n**Full Changelog**: https://github.com/cli/cli/compare/v2.107.0...v2.108.0\n",
     "downloads": [
       {
         "label": "Windows x64 · 安裝包 MSI",
         "platform": "Windows",
         "portable": false,
-        "file": "gh_2.107.0_windows_amd64.msi",
-        "size": 15630336,
-        "sha256": "39d8cbd398495afdd6bf9308709e5cc0ca5b7d1d6972092b95fb094adfb190ca",
-        "official": "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_windows_amd64.msi",
+        "file": "gh_2.108.0_windows_amd64.msi",
+        "size": 15667200,
+        "sha256": "1b2c948f86d2735862ba60198e206139b8e1ddfe26e88f14d8278da8495dfa5c",
+        "official": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_amd64.msi",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "gh_2.107.0_windows_amd64.zip",
-        "size": 15381716,
-        "sha256": "c3614688f33174151507c695fecdcf6cb66455106a6c6bcd765d6b1ef71c2135",
-        "official": "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_windows_amd64.zip",
+        "file": "gh_2.108.0_windows_amd64.zip",
+        "size": 15420133,
+        "sha256": "fbf16c540c4c167fd0b55da15e52cd62ee47a36bdb54e3092583699eff301ef7",
+        "official": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_amd64.zip",
         "mirrors": []
       }
     ],
