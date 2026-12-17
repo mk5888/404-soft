@@ -809,10 +809,10 @@
     "source": "winget"
   },
   "brave": {
-    "version": "159.1.101.63",
-    "released": "2026-12-08",
+    "version": "159.1.101.66",
+    "released": "2026-12-16",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Brave/Brave/159.1.101.63",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Brave/Brave/159.1.101.66",
     "changelog": "",
     "downloads": [
       {
@@ -821,8 +821,8 @@
         "portable": false,
         "file": "BraveBrowserStandaloneSetup.exe",
         "size": null,
-        "sha256": "446cfec05313fc6467e028c708677159ee615d7264cbdf87d6210bbaa021979c",
-        "official": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveBrowserStandaloneSetup.exe",
+        "sha256": "6c5ce08fb17f78d7470f7da6e767f49fb49d23d94b6d1f8aa8592d30cbb4bb65",
+        "official": "https://github.com/brave/brave-browser/releases/download/v1.101.66/BraveBrowserStandaloneSetup.exe",
         "mirrors": []
       }
     ],
@@ -1343,10 +1343,10 @@
     "mirrored": false
   },
   "bandizip": {
-    "version": "8.01",
-    "released": "2026-12-16",
+    "version": "8.02",
+    "released": "2026-12-17",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Bandisoft/Bandizip/8.01",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Bandisoft/Bandizip/8.02",
     "changelog": "",
     "downloads": [
       {
@@ -1355,7 +1355,7 @@
         "portable": false,
         "file": "BANDIZIP-SETUP-STD-X64.EXE",
         "size": null,
-        "sha256": "ae8956230a4e6e318736a684379c0e7ad94d98cee22a313e8788cc3ddca5c4ee",
+        "sha256": "57dd0361b19f3a3ab15a7339cbdcbd77acc5d5c119afe5ec3fcd36ba4df7f026",
         "official": "https://bandisoft.app/bandizip/BANDIZIP-SETUP-STD-X64.EXE",
         "mirrors": []
       }
@@ -2986,20 +2986,20 @@
     "mirrored": false
   },
   "xpipe": {
-    "version": "25.3",
-    "released": "2026-12-16",
+    "version": "25.4",
+    "released": "2026-12-17",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/xpipe-io/xpipe/releases/tag/25.3",
-    "changelog": "- The integrated Windows RDP client can now open sessions in separate windows, fullscreen, and multimon instead of tabs in the remote desktop window. This can be chosen with a new display mode option in the RDP client settings and in the advanced options of each RDP connection\n- The integrated Windows RDP client now supports the manual options `screen mode id`, `use multimon`, and `selectedmonitors` RDP options as well\n- RDP connections now have an MFA code prompt option, which asks for a one-time code on launch and appends it to either the username or the password\n- RDP connections with Entra ID sign-in enabled via `enablerdsaadauth` no longer ask for a password, as the sign-in is handled by the RDP client itself\n- The integrated Windows RDP client now supports more RDP options: Remote Credential Guard, Restricted Admin mode, CredSSP, administrative sessions, and the connection bar\n- Tabs in the remote desktop window can now be reordered via drag and drop. A restarted session also keeps its tab position\n- Fix multi identity access scope handling properly by deriving the scope based on its children\n- Fix RDP desktop applications failing to launch when the tunnel session of the RDP connection was not started yet\n- Circular references between entries, e.g. scripts or identities that include each other, are now detected for all entry types\n- Fix Hermes agent failing to launch when its profile already had MCP servers configured\n- Fix Webtop deployment on Proxmox failing to determine the next VM ID for non-root users\n- Fix MCP file tools failing with an unclear error on systems where the shell does not support file operations\n- Fix windows rendering blank on macOS when they were larger than 4096 pixels, e.g. when maximized on a high-resolution display\n- Fix bitwarden on macOS looking for the wrong SSH socket with app store installs\n\n\n## Downloads\n\nYou can find all downloadable artifacts below attached to this release. For installation instructions, see the [installation guide](https://docs.xpipe.io/guide/installation).\n\nAll artifacts are signed by [Christopher Schnick (BBDA 885A DD3E 0AD0)](https://xpipe.io/signatures/0xDD3E0AD0.asc)\n",
+    "release_url": "https://github.com/xpipe-io/xpipe/releases/tag/25.4",
+    "changelog": "- Add support for the Antigravity CLI as an agent\n- Docked sessions of the integrated Windows RDP client can now be switched to fullscreen with a new button in the remote desktop window\n- The sidebar is now located on the left side by default. Existing users are asked once on startup where they want it\n- Fix RDP connections through PAM proxies with composite usernames were split into a domain and username\n- Fix dialogs of a fullscreen RDP session bringing the remote desktop window in front of the session\n- Fix docked RDP sessions briefly showing white areas while repainting\n- Fix the Windows SSH key file permission fix failing for accounts where the username could not be resolved, e.g. Entra ID accounts\n- Fix GitHub Copilot CLI failing to launch when its settings could not be changed, e.g. with older versions\n- Fix waiting for shell output using a full CPU core, which could freeze startup on systems with few cores\n\n\n## Downloads\n\nYou can find all downloadable artifacts below attached to this release. For installation instructions, see the [installation guide](https://docs.xpipe.io/guide/installation).\n\nAll artifacts are signed by [Christopher Schnick (BBDA 885A DD3E 0AD0)](https://xpipe.io/signatures/0xDD3E0AD0.asc)\n",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
         "file": "xpipe-portable-windows-x86_64.zip",
-        "size": 173113624,
-        "sha256": "4b1ee5bda85ceb7e6c0187306f99966653de5b3664ed99266fe11c88fe222702",
-        "official": "https://github.com/xpipe-io/xpipe/releases/download/25.3/xpipe-portable-windows-x86_64.zip",
+        "size": 173096630,
+        "sha256": "eb047ec507ef4a8403d0d24541a13676254f9b34ed57dfd77eed5070a10af840",
+        "official": "https://github.com/xpipe-io/xpipe/releases/download/25.4/xpipe-portable-windows-x86_64.zip",
         "mirrors": []
       },
       {
@@ -3008,8 +3008,8 @@
         "portable": false,
         "file": "xpipe-installer-windows-arm64.msi",
         "size": 128544768,
-        "sha256": "c113762caf4acce705cb670340d8796cabe2ec919f3efb7b6fad38112b52ed87",
-        "official": "https://github.com/xpipe-io/xpipe/releases/download/25.3/xpipe-installer-windows-arm64.msi",
+        "sha256": "1bbd08e0b0f21873c3a03d52ca8f80a795170581664b4cf47b5b2b6dc848e82d",
+        "official": "https://github.com/xpipe-io/xpipe/releases/download/25.4/xpipe-installer-windows-arm64.msi",
         "mirrors": []
       }
     ],
@@ -7446,20 +7446,20 @@
     "source": "winget"
   },
   "fastcopy": {
-    "version": "5.12.0",
-    "released": "2026-08-18",
+    "version": "5.12.1",
+    "released": "2026-12-17",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/FastCopy/FastCopy/5.12.0",
-    "changelog": "在外壳扩展中，添加了将资源管理器的标准拖放／粘贴替换为 FastCopy 执行的选项。（默认关闭）\n多项安全性增强。\n- 启用 CET 影子堆栈（/CETCOMPAT）。\n- 启用控制流保护（Control Flow Guard，/guard:cf）。\n- 加强 DLL 加载安全性（/DEPENDENTLOADFLAG:0x800）\n- （此前已启用：/GS、/NXCOMPAT（DEP）、/SAFESEH（x86）、/DELAYLOAD、/DYNAMICBASE、/HIGHENTROPYVA、SetDefaultDllDirectories）",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/FastCopy/FastCopy/5.12.1",
+    "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "FastCopy5.12.0_installer.exe",
+        "file": "FastCopy5.12.1_installer.exe",
         "size": null,
-        "sha256": "14ccc9d2ebbdfbcbcf0c6e4004773d12bb98de197a572959473a2d9d3b000e3d",
-        "official": "https://fastcopy.jp/archive/FastCopy5.12.0_installer.exe",
+        "sha256": "33be79ce7f72a9c014e69005bbc262f39e7d8f614977d03e3819457c83e949e8",
+        "official": "https://fastcopy.jp/archive/FastCopy5.12.1_installer.exe",
         "mirrors": []
       }
     ],
