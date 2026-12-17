@@ -610,10 +610,10 @@
     "mirrored": false
   },
   "wechat": {
-    "version": "4.2.1.53",
-    "released": "2026-12-14",
+    "version": "4.2.1.56",
+    "released": "2026-12-17",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/WeChat/Universal/4.2.1.53",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/WeChat/Universal/4.2.1.56",
     "changelog": "",
     "downloads": [
       {
@@ -622,7 +622,7 @@
         "portable": false,
         "file": "WeChatWin_4.2.1.exe",
         "size": null,
-        "sha256": "706db5d95d2aed6d61b0c8256c46f808650d55cef74ee718290af42d5bac33df",
+        "sha256": "926175b164f4b3424b7e0d79b98f0af07a400955cca58008264da10513214ff3",
         "official": "https://dldir1v6.qq.com/weixin/Universal/Windows/WeChatWin_4.2.1.exe",
         "mirrors": []
       }
@@ -1559,20 +1559,20 @@
     "source": "winget"
   },
   "cryptomator": {
-    "version": "1.19.7",
-    "released": "2026-11-18",
+    "version": "1.20.0",
+    "released": "2026-12-17",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/Cryptomator/Cryptomator/1.19.7",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/Cryptomator/Cryptomator/1.20.0",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 安装包 MSI",
         "platform": "Windows",
         "portable": false,
-        "file": "Cryptomator-1.19.7-x64.msi",
+        "file": "Cryptomator-1.20.0-x64.msi",
         "size": null,
-        "sha256": "e8079987c521549ed32ca37db2480417f31824ef847771428590f01c9e2442f5",
-        "official": "https://github.com/cryptomator/cryptomator/releases/download/1.19.7/Cryptomator-1.19.7-x64.msi",
+        "sha256": "ba16356a130b16308febcb1cc359a9715bd75259dd9d6d1555f30ab1b0c6686b",
+        "official": "https://github.com/cryptomator/cryptomator/releases/download/1.20.0/Cryptomator-1.20.0-x64.msi",
         "mirrors": []
       }
     ],
@@ -2146,20 +2146,20 @@
     "source": "winget"
   },
   "nodejs": {
-    "version": "26.15.0",
-    "released": "2026-12-07",
+    "version": "26.15.1",
+    "released": "2026-12-17",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenJS/NodeJS/LTS/26.15.0",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenJS/NodeJS/LTS/26.15.1",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 安装包 MSI",
         "platform": "Windows",
         "portable": false,
-        "file": "node-v26.15.0-x64.msi",
+        "file": "node-v26.15.1-x64.msi",
         "size": null,
-        "sha256": "602cbdabc96eee5791ce5240c335d93932787ce746d35a48016ac16ddd734ca4",
-        "official": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-x64.msi",
+        "sha256": "23756b66f3818ec4a8eeb205eb7088c9559b126444cb1f63351bbe9dce78ff82",
+        "official": "https://nodejs.org/dist/v26.15.1/node-v26.15.1-x64.msi",
         "mirrors": []
       }
     ],
@@ -5229,20 +5229,20 @@
     "mirrored": false
   },
   "floorp": {
-    "version": "12.21.5",
-    "released": "2026-12-09",
+    "version": "12.21.6",
+    "released": "2026-12-17",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/Floorp-Projects/Floorp/releases/tag/v12.21.5",
-    "changelog": "Release Note: https://blog.floorp.app/release/12.21.5\n\nThis draft was assembled from an immutable, natively verified release manifest set.\n\n\n## What's Changed\n* Fix horizontal wheel direction when scrolling through tabs by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3229\n* fix(statusbar): preserve placements during window unload by @devin-ai-integration[bot] in https://github.com/Floorp-Projects/Floorp/pull/3215\n* fix(panel-sidebar): stabilize floating resize geometry by @devin-ai-integration[bot] in https://github.com/Floorp-Projects/Floorp/pull/3237\n* fix(panel-sidebar): localize static panel names by @devin-ai-integration[bot] in https://github.com/Floorp-Projects/Floorp/pull/3232\n* fix(panel-sidebar): compact downloads panel zoom (UIUX-10) by @devin-ai-integration[bot] in https://github.com/Floorp-Projects/Floorp/pull/3233\n* fix(tabbar): hide horizontal tab bar before first paint by @devin-ai-integration[bot] in https://github.com/Floorp-Projects/Floorp/pull/3236\n* ci(qa): shadow the 289-case Firefox product cohort by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3220\n* release: prepare Floorp 12.21.5 by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3241\n* Remove FDH and legacy QA workflows by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3274\n* docs: consolidate Floorp development guides by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3276\n* fix(windows): preserve custom icon recovery state by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3267\n\n\n**Full Changelog**: https://github.com/Floorp-Projects/Floorp/compare/v12.21.4...v12.21.5",
+    "release_url": "https://github.com/Floorp-Projects/Floorp/releases/tag/v12.21.6",
+    "changelog": "## Security update\n\nFloorp 12.21.6 updates Firefox to 162.0.1 on Windows, macOS, and Linux. It includes the fix for [CVE-2026-151049](https://www.mozilla.org/en-US/security/advisories/mfsa2026-142/), which Mozilla rates as high impact.\n\nUse `hashes.txt` to verify the SHA-256 checksum of your download.\n\n## New: Nix package for Linux\n\nFloorp Stable now supports Nix on x86_64 and ARM64 Linux through the official [Floorp-Nix flake](https://github.com/Floorp-Projects/Floorp-Nix). With `nix-command` and `flakes` enabled, run Floorp without installing it:\n\n```sh\nnix run github:Floorp-Projects/Floorp-Nix\n```\n\nThe Nix package disables in-browser updates. Update through Nix and restart Floorp. See the [installation guide](https://github.com/Floorp-Projects/Floorp-Nix#readme) for Nix profiles, NixOS, and Home Manager.\n\n## What's Changed\n* Credit is*hosting as an infrastructure sponsor by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3272\n* Validate Runtime channel identity against an approved build by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3281\n* ci: update Floorp-Nix alongside Portable for Stable releases by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3314\n* Use the latest Daily Debug prerelease for development and Firefox tests by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3275\n* Verify exact Stable promotion against the approved commit graph by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3286\n* Render isolated Linux package identity for experimental channels by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3288\n* Pin candidate and executor artifacts across the signing handoff by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3285\n* Validate channel machine versions in the Floorp update checker by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3283\n* Derive channel packaging versions and draft snapshot XML by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3284\n* Scope snapshot notifications by channel and machine version by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3287\n* Build unsigned Starlight previews from pinned Linux Runtime inputs by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3289\n* Use the shared Updates origin for Daylight with a dedicated read-only check by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3325\n* Prepare Floorp 12.21.6 with Firefox 162.0.1 by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3326\n* Isolate Daylight OS signing with shared SignPath and Developer ID by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3329\n* Verify every installed Windows EXE and DLL before assembling a release by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3334\n* Assemble universal Daylight and prepare full updates from OS-signed products by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3333\n* Use the verified PGO build of Firefox 162.0.1 for Floorp 12.21.6 by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3337\n\n\n**Full Changelog**: https://github.com/Floorp-Projects/Floorp/compare/v12.21.5...v12.21.6",
     "downloads": [
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
         "file": "floorp-windows-x86_64.installer.exe",
-        "size": 121146760,
-        "sha256": "098a4c75f2e834d3cb8bc991f32cc01b0f8ea6bf89d8c99ceee63536133650f7",
-        "official": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.5/floorp-windows-x86_64.installer.exe",
+        "size": 121231864,
+        "sha256": "e66d3235ddca40e553886a1ed520d2bc90c8bdf2f157cdce181ff8c9e58cb792",
+        "official": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.6/floorp-windows-x86_64.installer.exe",
         "mirrors": []
       }
     ],
@@ -6683,20 +6683,20 @@
     "mirrored": false
   },
   "qownnotes": {
-    "version": "26.12.9",
-    "released": "2026-12-11",
+    "version": "26.12.10",
+    "released": "2026-12-17",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/pbek/QOwnNotes/releases/tag/v26.12.9",
-    "changelog": "## 26.12.9\n\n- Fixed a regression in the note link previews introduced in 26.12.8: previewing\n  a link to a heading no longer resets the editor's syntax highlighting colors\n  (follow-up to [#3894](https://github.com/pbek/QOwnNotes/issues/3894)).\n- The editor now dims the heading fragment (`#heading`) along with the filename\n  in internal Markdown links (follow-up to [#3735](https://github.com/pbek/QOwnNotes/issues/3735)).\n\n## Released files\n\n- QOwnNotes-x86_64.AppImage: Portable Linux AppImage build with Qt 6\n- QOwnNotes-x86_64.AppImage.zsync: Metadata for AppImage delta updates\n- QOwnNotes-x86_64.AppImage.sha256sum: SHA-256 checksum for the AppImage\n- QOwnNotes-amd64.snap: Linux Snap build with Qt 6\n- QOwnNotes-amd64.snap.sha256sum: SHA-256 checksum for the Qt 6 Snap package\n- QOwnNotes.zip: Windows ZIP package built with Qt 6\n- QOwnNotes.zip.sha256: SHA-256 checksum for the Qt 6 Windows ZIP package\n- QOwnNotes.zip.sha256sum: Alternative SHA-256 checksum file for the Qt 6 Windows ZIP package\n- QOwnNotes.msi: Windows installer built with Qt 6\n- QOwnNotes.msi.sha256sum: SHA-256 checksum for the Qt 6 Windows installer\n- QOwnNotes.dmg: macOS disk image built with Qt 6\n- QOwnNotesQt5.dmg: macOS disk image built with Qt 5 for older systems",
+    "release_url": "https://github.com/pbek/QOwnNotes/releases/tag/v26.12.10",
+    "changelog": "## 26.12.10\n\n- **Settings → General → Save inserted images as WebP** converts images copied\n  into notes when you paste, drop, or insert them. It works with or without\n  image downscaling and preserves animated and vector images\n  (for [#3899](https://github.com/pbek/QOwnNotes/issues/3899)).\n- The **Insert image** dialog now lets you set an optional preview width,\n  height, or both in pixels. The values are saved as Markdown image attributes\n  and don't resize the image file\n  (follow-up to [#2898](https://github.com/pbek/QOwnNotes/issues/2898)).\n- Hold Ctrl (Cmd on macOS) over an embedded Markdown image link in the editor\n  to see a larger preview with the image's pixel dimensions, file size, and\n  MIME type. You can turn this off under\n  **Settings → Editor → Show Markdown image previews on hover**\n  (for [#3898](https://github.com/pbek/QOwnNotes/issues/3898)).\n- Added **Fedora 45** support to the QOwnNotes Open Build Service packaging\n  (see the [Fedora installation guide](https://www.qownnotes.org/installation/fedora.html)).\n- There was a new release of [QOwnNotes for Android](https://github.com/qownnotes/qownnotes-android),\n  [v26.12.1](https://github.com/qownnotes/qownnotes-android/releases/tag/v26.12.1)\n  - Share text from another app to create a note, or share a web link to create\n    a note or save a bookmark. The bookmark sheet fetches the page title,\n    suggests existing tags, and updates an existing bookmark for the same page.\n    You can also add bookmarks by typing or pasting an address\n  - Clear the **Find in note** search field with one tap\n  - Select multiple lines and tap **Code** to wrap them in a fenced Markdown\n    code block. Single-line selections still use inline code\n\n## Released files\n\n- QOwnNotes-x86_64.AppImage: Portable Linux AppImage build with Qt 6\n- QOwnNotes-x86_64.AppImage.zsync: Metadata for AppImage delta updates\n- QOwnNotes-x86_64.AppImage.sha256sum: SHA-256 checksum for the AppImage\n- QOwnNotes-amd64.snap: Linux Snap build with Qt 6\n- QOwnNotes-amd64.snap.sha256sum: SHA-256 checksum for the Qt 6 Snap package\n- QOwnNotes.zip: Windows ZIP package built with Qt 6\n- QOwnNotes.zip.sha256: SHA-256 checksum for the Qt 6 Windows ZIP package\n- QOwnNotes.zip.sha256sum: Alternative SHA-256 checksum file for the Qt 6 Windows ZIP package\n- QOwnNotes.msi: Windows installer built with Qt 6\n- QOwnNotes.msi.sha256sum: SHA-256 checksum for the Qt 6 Windows installer\n- QOwnNotes.dmg: macOS disk image built with Qt 6\n- QOwnNotesQt5.dmg: macOS disk image built with Qt 5 for older systems",
     "downloads": [
       {
         "label": "Windows · 安裝包 MSI",
         "platform": "Windows",
         "portable": false,
         "file": "QOwnNotes.msi",
-        "size": 40341504,
-        "sha256": "fb84ba5f6a0c48d98c223e1d24a389cd2a51316bcf0f3d1d49f9420c37a41212",
-        "official": "https://github.com/pbek/QOwnNotes/releases/download/v26.12.9/QOwnNotes.msi",
+        "size": 40349696,
+        "sha256": "2e2cd6ad84c159d357e1fc24d77176b5ac4e8b51961535af180818d93f8d6bdf",
+        "official": "https://github.com/pbek/QOwnNotes/releases/download/v26.12.10/QOwnNotes.msi",
         "mirrors": []
       },
       {
@@ -6704,9 +6704,9 @@
         "platform": "Windows",
         "portable": true,
         "file": "QOwnNotes.zip",
-        "size": 57845916,
-        "sha256": "afe5ddea65993161cc10de64bd402b1d46e511d5f15203fb239a42a740253d5c",
-        "official": "https://github.com/pbek/QOwnNotes/releases/download/v26.12.9/QOwnNotes.zip",
+        "size": 57855311,
+        "sha256": "259d2050c098b798f3be70aabf8f35d42805f6a66c56eb9bd8b9e5bf1f2b0925",
+        "official": "https://github.com/pbek/QOwnNotes/releases/download/v26.12.10/QOwnNotes.zip",
         "mirrors": []
       }
     ],
@@ -7229,20 +7229,20 @@
     "source": "winget"
   },
   "freetube": {
-    "version": "0.26.0",
-    "released": "2026-11-02",
+    "version": "0.26.1",
+    "released": "2026-12-11",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/FreeTube/FreeTube/0.26.0",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/FreeTube/FreeTube/0.26.1",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 安裝包",
         "platform": "Windows",
         "portable": false,
-        "file": "freetube-0.26.0-beta-setup-x64.exe",
+        "file": "freetube-0.26.1-beta-setup-x64.exe",
         "size": null,
-        "sha256": "9a7c4525dd3d64b68a48f274dab27d629da0b590b6d2b1e497c5b38b1a741961",
-        "official": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.0-beta/freetube-0.26.0-beta-setup-x64.exe",
+        "sha256": "4d502655c94758e2ec75b045fa73af0718d5dcfeb9fe0a58704dc8b77a976b90",
+        "official": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube-0.26.1-beta-setup-x64.exe",
         "mirrors": []
       }
     ],
@@ -7270,20 +7270,20 @@
     "mirrored": false
   },
   "element": {
-    "version": "1.12.37",
-    "released": "2026-12-15",
+    "version": "1.12.38",
+    "released": "2026-12-17",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/Element/Element/1.12.37",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/Element/Element/1.12.38",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 安裝包",
         "platform": "Windows",
         "portable": false,
-        "file": "Element Setup 1.12.37.exe",
+        "file": "Element Setup 1.12.38.exe",
         "size": null,
-        "sha256": "024d87241df07fe2d766154b0a618a96f8269d4d8737ad6335ac291b4ae2190e",
-        "official": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup%201.12.37.exe",
+        "sha256": "3d27cc39e88bec98048367401b92d344e33450d8dc19fd99af63c8ecce913725",
+        "official": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup%201.12.38.exe",
         "mirrors": []
       }
     ],
@@ -8587,11 +8587,11 @@
     "mirrored": false
   },
   "cinny": {
-    "version": "5.0.2",
-    "released": "2026-12-09",
+    "version": "5.0.3",
+    "released": "2026-12-17",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/cinnyapp/cinny-desktop/releases/tag/v5.0.2",
-    "changelog": "## What's Changed\r\n* https://github.com/ajbura/cinny/releases/tag/v5.0.2\r\n\r\n**Full Changelog**: https://github.com/cinnyapp/cinny-desktop/compare/v5.0.1...v5.0.2",
+    "release_url": "https://github.com/cinnyapp/cinny-desktop/releases/tag/v5.0.3",
+    "changelog": "## What's Changed\r\n* https://github.com/cinnyapp/cinny/releases/tag/v5.0.3\r\n\r\n**Full Changelog**: https://github.com/cinnyapp/cinny-desktop/compare/v5.0.2...v5.0.3",
     "downloads": [
       {
         "label": "Windows x64 · 安装版",
@@ -8599,8 +8599,8 @@
         "portable": false,
         "file": "Cinny_desktop-x86_64.msi",
         "size": 23646208,
-        "sha256": "74147e1fc667c9f65fbb070786949ca0f2ad68593dade4768401108616992b62",
-        "official": "https://github.com/cinnyapp/cinny-desktop/releases/download/v5.0.2/Cinny_desktop-x86_64.msi",
+        "sha256": "fe765f4cbe65c59dddeeff7121cd7ad22f2ef1a8450ef7f9f39a2d4a3d994596",
+        "official": "https://github.com/cinnyapp/cinny-desktop/releases/download/v5.0.3/Cinny_desktop-x86_64.msi",
         "mirrors": []
       },
       {
@@ -8608,9 +8608,9 @@
         "platform": "macOS",
         "portable": false,
         "file": "Cinny_desktop-universal.dmg",
-        "size": 46570083,
-        "sha256": "f61d464903c6f7f07186ec4bce3ff7d40e55e034dc01e1c38e79d81cf2537be1",
-        "official": "https://github.com/cinnyapp/cinny-desktop/releases/download/v5.0.2/Cinny_desktop-universal.dmg",
+        "size": 46567737,
+        "sha256": "ca51a4e99267fdb28921c68705c688f849f69a7dd1aa5b396ee93efc70d737c6",
+        "official": "https://github.com/cinnyapp/cinny-desktop/releases/download/v5.0.3/Cinny_desktop-universal.dmg",
         "mirrors": []
       },
       {
@@ -8619,8 +8619,8 @@
         "portable": true,
         "file": "Cinny_desktop-x86_64.AppImage",
         "size": 110625984,
-        "sha256": "c7b8d736c401cb7fc9bfbddebdf353c0a3b3436e24a1d83712011ce8dbc71a27",
-        "official": "https://github.com/cinnyapp/cinny-desktop/releases/download/v5.0.2/Cinny_desktop-x86_64.AppImage",
+        "sha256": "fc081211249811377de2b85cb0b0ce59aa88145115d16788ce0b0b22651641e0",
+        "official": "https://github.com/cinnyapp/cinny-desktop/releases/download/v5.0.3/Cinny_desktop-x86_64.AppImage",
         "mirrors": []
       }
     ],
@@ -8707,50 +8707,50 @@
     "mirrored": false
   },
   "session": {
-    "version": "1.19.0",
-    "released": "2026-12-14",
+    "version": "1.19.1",
+    "released": "2026-12-17",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/session-foundation/session-desktop/releases/tag/v1.19.0",
-    "changelog": "<h1 id=\"release-notes\">Session</h1>\r\n\r\nSession uses the Session encryption protocol and the Oxen blockchain’s decentralised Service Node network to provide anonymous, end-to-end encrypted messaging without relying on central servers.\r\n\r\n<h1 id=\"overview\">Release Overview</h1>\r\n\r\n* Export a backup from settings and restore it during onboarding https://github.com/session-foundation/session-desktop/pull/2083\r\n* Detect account and group configs that expired from the network and store them again, so settings aren't lost on other devices https://github.com/session-foundation/session-desktop/pull/1973\r\n* Show a \"Secure your account\" banner prompting users to save their recovery password and set an app password https://github.com/session-foundation/session-desktop/pull/2081\r\n* Only show the \"Secure your account\" banner once the user has sent 5 messages https://github.com/session-foundation/session-desktop/pull/2082\r\n\r\n<h2 id=\"other-changes\">Other Changes</h2>\r\n\r\n* Seal the database key with the OS keychain https://github.com/session-foundation/session-desktop/pull/2080\r\n* Add a toggle to collapse the conversation list https://github.com/session-foundation/session-desktop/pull/2078\r\n* Only hand http and https links to the operating system https://github.com/session-foundation/session-desktop/pull/2076\r\n* Check that a file request is inside the allowed directories https://github.com/session-foundation/session-desktop/pull/2077\r\n* Update libsession-util-nodejs to v0.8.0 https://github.com/session-foundation/session-desktop/pull/1973\r\n* Update ccache-action so that it installs on Windows again https://github.com/session-foundation/session-desktop/pull/2090\r\n* Update translations https://github.com/session-foundation/session-desktop/pull/2059 https://github.com/session-foundation/session-desktop/pull/2068 https://github.com/session-foundation/session-desktop/pull/2085\r\n* Update the service node list https://github.com/session-foundation/session-desktop/pull/2060\r\n\r\n<h1 id=\"bug-fixes\">Bug Fixes</h1>\r\n\r\n* Don't drop synced messages sent to other conversations when Note to Self is hidden https://github.com/session-foundation/session-desktop/pull/2067\r\n* Ignore reactions whose emoji is an inherited object key https://github.com/session-foundation/session-desktop/pull/2075\r\n\r\n<h1 id=\"supported-platforms\">Supported Platforms</h1>\r\n\r\n<!-- NOTE Make sure to verify the supported platforms have not changed before making a release. Mac minimumSystemVersion in package.json and the Windows version in build/installer.nsh may need to be updated too -->\r\n\r\nSession requires Windows 10 or later, macOS Ventura (13) or later, or a Linux distribution with glibc 2.35 or later like Debian 12 or Ubuntu 22.04.\r\n\r\n<h1 id=\"verify-signatures\">Verify Signatures</h1>\r\n\r\nFollow the instructions [here](https://github.com/session-foundation/session-desktop/tree/master#verifying-signatures) using the signature below.\r\n\r\n<!-- NOTE The signature is added below using the signing script. Do not write below here. -->\r\n\r\n\r\n<details><summary><h2>Signature of release files</h2></summary>\r\n\r\n```\r\n-----BEGIN PGP SIGNED MESSAGE-----\r\nHash: SHA512\r\n\r\nSigned SHA256 hashes of release files. These are signed using Jason's GPG\r\nkey available at:\r\n - the oxen-io/oxen-core repository, at /utils/gpg_keys/Jason.asc\r\n - OpenPGP key servers (Jason Rhinelander <jason@session.foundation>, C4992CE7A88D4262)\r\n - https://deb.session.foundation/public.gpg\r\n - https://imaginary.ca/public.gpg\r\n - https://github.com/jagerman.gpg\r\n\r\ne3e4d40601b46c3ce2b21b0ddf90d1807ce12c7fe270ac4c9f87934c1f1f2aba  latest-linux.yml\r\n64b8b8b253797653e10e6fb7b882347aaba64e874ce1bdd8546e121c1ccda1fb  latest-mac.yml\r\n1b8dd45ae26718ece73f74d00767c92a3ebd84466dc0ef9bc7922598ded7ef76  latest.yml\r\nf6ed8de855745a701f7f03e2dee390b43cf5a319ead9283867b4a038218d3516  session-desktop-linux-amd64-1.19.0.deb\r\n2ecd783d456f3dc5e949d9c5d07aefb95163e8e8f87d74d6872ccca1c3c5059a  session-desktop-linux-x64-1.19.0.freebsd\r\n411c3383bbcf4fb8fdc8505e9f36f2bf0f5088e68b69fd4263609b2a0f67f642  session-desktop-linux-x86_64-1.19.0.AppImage\r\n105713e7e01c6509cc7d80d8396dc8bade6002d7c4705dee68b388e9d2f7ccf5  session-desktop-linux-x86_64-1.19.0.rpm\r\n2fc6a12e15bc1554b34343bab1d04d121d29f42ff27edef8f3be1d8211e17b77  session-desktop-mac-arm64-1.19.0.dmg\r\n33ea23dd61d38a52942aa2d64d6e45d35385c0ededf812fb5c7785fd4cb970cd  session-desktop-mac-arm64-1.19.0.dmg.blockmap\r\n03023bb2f3d448ca28a3eebaecf21175feca8bbe8b2dd3825f7ad88be76cdc29  session-desktop-mac-arm64-1.19.0.zip\r\n915193639c5bce9bbde7595126c33b79de09e13c494e5c0bf52711923ada9539  session-desktop-mac-arm64-1.19.0.zip.blockmap\r\ne7b39d48780b0ed14e6f661ffcf79765109e2146dd9e3c7d3d2ba293b91e06eb  session-desktop-mac-x64-1.19.0.dmg\r\n27a5f80b2229df356a0d393482f4b4c78c3e7d384d63659d4e2126bd0d438af4  session-desktop-mac-x64-1.19.0.dmg.blockmap\r\nc12ea6c6fa3abe239a6062207ccf22e51265212208336172b5875cf385bba49e  session-desktop-mac-x64-1.19.0.zip\r\na1eae2c212afc047c76d22816edca04a6e66eeebd502be5a06b1d775d767e811  session-desktop-mac-x64-1.19.0.zip.blockmap\r\n9b01865e0434f9107c0f34b1bd1424cea55c011ab6680c470382ca74b7f58568  session-desktop-win-x64-1.19.0.exe\r\na3d72caf49a4757d1dca354bc00e4ac7c7c1b6b93860caf28289c1d73d8d8893  session-desktop-win-x64-1.19.0.exe.blockmap\r\n-----BEGIN PGP SIGNATURE-----\r\n\r\niQIzBAEBCgAdFiEEMCXxeJf0bLVTgXjKQB55DgYLsA4FAmsgX2AACgkQQB55DgYL\r\nsA63eg//fep/agerjD4o5DeG1U5YZ/i9Fkb0XPw95secM5svdpt0tSx8gnOdSb89\r\nJfuI/Rkab591/9PJtcLvnA8hFlyVPvjz7dzqTx6rEIICr40lWeTsQSU3JAMufEj3\r\nUCYOrtUQDNQpy5Mypa6QaZS5MRVsDP5Vuko7Nxcwz9jFohPiO4NV/WGNNGVxvahJ\r\nGUPRyoLeMZ/b7zj3Cn8WfrMo0/an6G92aDQSW21nwOHjBikv2er5+iLNDcIKqPbe\r\ngNNlcoqo0i4i0cNgY/J6qD54p/EhrWm9HHx5a90OR6ZbNRbdKS//Q8Sw7xKvGCep\r\nnzJaHbRK2rtUfkB2SioAK6y5/vUoUuPizgO25auC/sEf6V0JVws+vbxXGjEXMJ0J\r\nVuh/EeMqTVI+2z1zRwIKdEQTShrjslSWVI8jgVSKIUmnRwnMuBHv1WpqWJ/WH6ts\r\nGAsxv4hmBQ1sOlufh8NcKr36z8o+TNG5iAORNJAhlpU28cjnjm7fszJdIOukbsK4\r\nQh+5Cfw7hJ6MA8n2zBLRLcEHEEhT8oWGWyr8QvsGr27RUpzHC6jT1qIX56uiebzW\r\n+qEedWoshn/4HQhfxmWF+AlcbCAmhxTMIwz3b",
+    "release_url": "https://github.com/session-foundation/session-desktop/releases/tag/v1.19.1",
+    "changelog": "<h1 id=\"release-notes\">Session</h1>\r\n\r\nSession uses the Session encryption protocol and the Oxen blockchain’s decentralised Service Node network to provide anonymous, end-to-end encrypted messaging without relying on central servers.\r\n\r\n<h1 id=\"overview\">Release Overview</h1>\r\n\r\n* Show a one-off announcement that Session is joining the Interfold ecosystem https://github.com/session-foundation/session-desktop/pull/2100\r\n\r\n<h2 id=\"other-changes\">Other Changes</h2>\r\n\r\n* Update translations https://github.com/session-foundation/session-desktop/pull/2087\r\n* Update the service node list https://github.com/session-foundation/session-desktop/pull/2071\r\n\r\n<h1 id=\"bug-fixes\">Bug Fixes</h1>\r\n\r\n* Show a contact's new display picture when a linked device synced the contact before the picture had downloaded https://github.com/session-foundation/session-desktop/pull/2095\r\n\r\n<h1 id=\"supported-platforms\">Supported Platforms</h1>\r\n\r\n<!-- NOTE Make sure to verify the supported platforms have not changed before making a release. Mac minimumSystemVersion in package.json and the Windows version in build/installer.nsh may need to be updated too -->\r\n\r\nSession requires Windows 10 or later, macOS Ventura (13) or later, or a Linux distribution with glibc 2.35 or later like Debian 12 or Ubuntu 22.04.\r\n\r\n<h1 id=\"verify-signatures\">Verify Signatures</h1>\r\n\r\nFollow the instructions [here](https://github.com/session-foundation/session-desktop/tree/master#verifying-signatures) using the signature below.\r\n\r\n<!-- NOTE The signature is added below using the signing script. Do not write below here. -->\r\n\r\n\r\n<details><summary><h2>Signature of release files</h2></summary>\r\n\r\n```\r\n-----BEGIN PGP SIGNED MESSAGE-----\r\nHash: SHA512\r\n\r\nSigned SHA256 hashes of release files. These are signed using Jason's GPG\r\nkey available at:\r\n - the oxen-io/oxen-core repository, at /utils/gpg_keys/Jason.asc\r\n - OpenPGP key servers (Jason Rhinelander <jason@session.foundation>, C4992CE7A88D4262)\r\n - https://deb.session.foundation/public.gpg\r\n - https://imaginary.ca/public.gpg\r\n - https://github.com/jagerman.gpg\r\n\r\nf6c49f0c76245c044a64086b5e054b093488c23a67bd57d653511f11a5254275  latest-linux.yml\r\ncb74bd396b83546f835a0f367f2607f663f85076085b5e3f843bc3959822fb33  latest-mac.yml\r\na53e60add06ac53755721ebd594697d993edfbe14fe765ea91bbf2293258d842  latest.yml\r\nde4eace485b7809e6759b9848a3651d3f080dcca9ee1ef984c045b1b110f3219  session-desktop-linux-amd64-1.19.1.deb\r\n4cb5cdd11cba547917a6b56aa1304e0e2ab1ff35401d792418b5b33b4b742aad  session-desktop-linux-x64-1.19.1.freebsd\r\nce3626ed67a1e5302803ff97aa68b183e6921084f7cf7d0262a6b310fc7790a6  session-desktop-linux-x86_64-1.19.1.AppImage\r\nb55e5c4070ea803cc80dced38b6f77988f4e56310246f0a6ad0ecb97e71a8482  session-desktop-linux-x86_64-1.19.1.rpm\r\n03b8382abf57b6bac4526263980eeb136354a250e0f4d1204a160612793fc214  session-desktop-mac-arm64-1.19.1.dmg\r\n93038fb151d27a387618e3e29b79af422089ecfd647fd89bb38fd0da44b9c623  session-desktop-mac-arm64-1.19.1.dmg.blockmap\r\nc24f6302509c2501c7b6b00bd90a34fed14edc468ca52cfab601abe84026d0ec  session-desktop-mac-arm64-1.19.1.zip\r\n827123d027f3d6c8b29bd35ea6fad513462b4f9eb09dc3d56b81819cf99c3a14  session-desktop-mac-arm64-1.19.1.zip.blockmap\r\n966d583cc37f1f91302caeac82c50b1c6d4a0baa90330d364e15c51829514738  session-desktop-mac-x64-1.19.1.dmg\r\n3449e9d66025722dfead3e5c5bab75aaee5003f65a587aae350357762d1ab049  session-desktop-mac-x64-1.19.1.dmg.blockmap\r\n988468c0e3d041759db2b7bf52caaa324fec7c580838c90e7bab9d8b9cf3556f  session-desktop-mac-x64-1.19.1.zip\r\ne444f3edc8b7d96025615c298523c363f1305d2e66213f0b1fa500ac7ff1e12a  session-desktop-mac-x64-1.19.1.zip.blockmap\r\nef580b5cb6029baaea9f0e24c52dcc11af952abd684f38b34430ca2520558613  session-desktop-win-x64-1.19.1.exe\r\nc61cc626dddddb8d8939bd3220451ec618cc8c39a4fa0e2989ce08f8590621c6  session-desktop-win-x64-1.19.1.exe.blockmap\r\n-----BEGIN PGP SIGNATURE-----\r\n\r\niQIzBAEBCgAdFiEEMCXxeJf0bLVTgXjKQB55DgYLsA4FAmskKfcACgkQQB55DgYL\r\nsA6MJQ//VsIkJkQ5vf60ODLVyq9L7Oy5+BGdaX3QYxbbYGrY/Qq8pSUFkIMznLRr\r\nyzVEbl0hVCg2uCttmXtlQDhht/qZ7SS515LkKkVypNpweF7nvC4SUGR0GEicdR8b\r\noSS2AWUgS6D7/KzITB3Y2QTv27qG+g4KTT6NmxJtKpIZzjwDaP9TmbcKGc2pXiLA\r\nV3Qrt+FZ2oJUSUnZevBQLRY7aK6CNZm/UjY0pNsucBJ0/GCQ+XIOQnGHX+1BogDX\r\nQ7gaMxcQ47KP3iNXaWw+Ly/PO5AkWaUrhMRT5dokZi2CUutOtYCJf3uP8K7fPS7P\r\niGL09Q1MaVXnUvTIx0DHItMJm/Ib68EZBjIUpvY9MUuQypSlWjNZ2NzdcU7ibdeT\r\nd8t1cz0+j74rR12v2mw72GM4e9kukrzi7KnDbyui7kESKXHKcRP5NaXKmZy1BWSQ\r\nW2BrY3Ei/sPuZoVVWzyWa1iV9SLtb38N7In+HT7OM5WjRfZlCAZizltFHIL4VbbW\r\ncMZUABgvWMowcS/otBYKBuhC5PiPD4F6Yx/QTYGmQcrYCNOFoF6/jUbvOB1bfPHX\r\n8c0j2BIXHqjCib2epTJAnenn01cK8sWy+VEFgBrO5nzidkjw2vfO+6UyXETytvhA\r\ncZLeClmQOorGuKYnGO1v+MURoNQzQDii63K9VIq73QunfuWtj0Q=\r\n=Zcqi\r\n-----END PGP SIGNATURE-----\r\n\r\n```\r\n",
     "downloads": [
       {
         "label": "Windows x64 · 安装版",
         "platform": "Windows",
         "portable": false,
-        "file": "session-desktop-win-x64-1.19.0.exe",
-        "size": 128191624,
-        "sha256": "9b01865e0434f9107c0f34b1bd1424cea55c011ab6680c470382ca74b7f58568",
-        "official": "https://github.com/session-foundation/session-desktop/releases/download/v1.19.0/session-desktop-win-x64-1.19.0.exe",
+        "file": "session-desktop-win-x64-1.19.1.exe",
+        "size": 128884952,
+        "sha256": "ef580b5cb6029baaea9f0e24c52dcc11af952abd684f38b34430ca2520558613",
+        "official": "https://github.com/session-foundation/session-desktop/releases/download/v1.19.1/session-desktop-win-x64-1.19.1.exe",
         "mirrors": []
       },
       {
         "label": "macOS Apple 芯片 · DMG",
         "platform": "macOS",
         "portable": false,
-        "file": "session-desktop-mac-arm64-1.19.0.dmg",
-        "size": 160765708,
-        "sha256": "2fc6a12e15bc1554b34343bab1d04d121d29f42ff27edef8f3be1d8211e17b77",
-        "official": "https://github.com/session-foundation/session-desktop/releases/download/v1.19.0/session-desktop-mac-arm64-1.19.0.dmg",
+        "file": "session-desktop-mac-arm64-1.19.1.dmg",
+        "size": 161507130,
+        "sha256": "03b8382abf57b6bac4526263980eeb136354a250e0f4d1204a160612793fc214",
+        "official": "https://github.com/session-foundation/session-desktop/releases/download/v1.19.1/session-desktop-mac-arm64-1.19.1.dmg",
         "mirrors": []
       },
       {
         "label": "macOS Intel · DMG",
         "platform": "macOS",
         "portable": false,
-        "file": "session-desktop-mac-x64-1.19.0.dmg",
-        "size": 168420686,
-        "sha256": "e7b39d48780b0ed14e6f661ffcf79765109e2146dd9e3c7d3d2ba293b91e06eb",
-        "official": "https://github.com/session-foundation/session-desktop/releases/download/v1.19.0/session-desktop-mac-x64-1.19.0.dmg",
+        "file": "session-desktop-mac-x64-1.19.1.dmg",
+        "size": 169159465,
+        "sha256": "966d583cc37f1f91302caeac82c50b1c6d4a0baa90330d364e15c51829514738",
+        "official": "https://github.com/session-foundation/session-desktop/releases/download/v1.19.1/session-desktop-mac-x64-1.19.1.dmg",
         "mirrors": []
       },
       {
         "label": "Linux x64 · AppImage",
         "platform": "Linux",
         "portable": true,
-        "file": "session-desktop-linux-x86_64-1.19.0.AppImage",
-        "size": 176241848,
-        "sha256": "411c3383bbcf4fb8fdc8505e9f36f2bf0f5088e68b69fd4263609b2a0f67f642",
-        "official": "https://github.com/session-foundation/session-desktop/releases/download/v1.19.0/session-desktop-linux-x86_64-1.19.0.AppImage",
+        "file": "session-desktop-linux-x86_64-1.19.1.AppImage",
+        "size": 176958995,
+        "sha256": "ce3626ed67a1e5302803ff97aa68b183e6921084f7cf7d0262a6b310fc7790a6",
+        "official": "https://github.com/session-foundation/session-desktop/releases/download/v1.19.1/session-desktop-linux-x86_64-1.19.1.AppImage",
         "mirrors": []
       }
     ],
