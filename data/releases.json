@@ -8885,5 +8885,135 @@
       }
     ],
     "mirrored": false
+  },
+  "ultimaker-cura": {
+    "version": "5.14.1",
+    "released": "2026-12-08",
+    "verified": "2026-12-19",
+    "release_url": "https://github.com/Ultimaker/Cura/releases/tag/5.14.1",
+    "changelog": "<H2>Security Vulnerability</H2>\r\nThis release fixes a security vulnerability in how UltiMaker Cura opens project files (.3mf). Opening a specially crafted file from an untrusted source could cause code to run on your computer without your knowledge. This affects all Cura versions up to and including 5.14.0 so we strongly recommend all users update to 5.14.1.  We thank @erdemozyol for reporting this issue responsibly.\r\n\r\n<H2>New features and improvements:</H2>\r\n\r\n- Add a checkbox to easily disable the model checker, that currently checks if support needs to be enabled. \r\n\r\n<H2>Bug fixes:</H2>\r\n\r\n- Fixed a UI layout issue where the action buttons to install a missing plugin were hidden, when loading a project file\r\n\r\n",
+    "downloads": [
+      {
+        "label": "Windows x64 · 安装版",
+        "platform": "Windows",
+        "portable": false,
+        "file": "UltiMaker-Cura-5.14.1-win64-X64.exe",
+        "size": 175670856,
+        "sha256": "a81e9f821e798597922d451acff0e01ce8759141751893a3da2cfd6f135b9c66",
+        "official": "https://github.com/Ultimaker/Cura/releases/download/5.14.1/UltiMaker-Cura-5.14.1-win64-X64.exe",
+        "mirrors": []
+      },
+      {
+        "label": "Windows ARM64 · 安装版",
+        "platform": "Windows",
+        "portable": false,
+        "file": "UltiMaker-Cura-5.14.1-win64-ARM64.exe",
+        "size": 141736328,
+        "sha256": "945d0e490c43e242bd600408569c18045e37e46bc7f6befd85607d41bc19e461",
+        "official": "https://github.com/Ultimaker/Cura/releases/download/5.14.1/UltiMaker-Cura-5.14.1-win64-ARM64.exe",
+        "mirrors": []
+      },
+      {
+        "label": "macOS Apple 芯片 · DMG",
+        "platform": "macOS",
+        "portable": false,
+        "file": "UltiMaker-Cura-5.14.1-macos-ARM64.dmg",
+        "size": 189580204,
+        "sha256": "9c0e722f2ee3d77ceca984b39f341cc62c7284ea3ffd8836776ffdd6f034f3c5",
+        "official": "https://github.com/Ultimaker/Cura/releases/download/5.14.1/UltiMaker-Cura-5.14.1-macos-ARM64.dmg",
+        "mirrors": []
+      },
+      {
+        "label": "macOS Intel · DMG",
+        "platform": "macOS",
+        "portable": false,
+        "file": "UltiMaker-Cura-5.14.1-macos-X64.dmg",
+        "size": 202981971,
+        "sha256": "dc9c0dbde7a7d84f59a0fa042d34503e2cbf858933fcd2d0fdbdacc39afe6aa3",
+        "official": "https://github.com/Ultimaker/Cura/releases/download/5.14.1/UltiMaker-Cura-5.14.1-macos-X64.dmg",
+        "mirrors": []
+      },
+      {
+        "label": "Linux x64 · AppImage",
+        "platform": "Linux",
+        "portable": true,
+        "file": "UltiMaker-Cura-5.14.1-linux-X64.AppImage",
+        "size": 371010040,
+        "sha256": "fd0979f43ae902caad727b39bd774d478138cb9aed95a8f2f011766d1daf94d8",
+        "official": "https://github.com/Ultimaker/Cura/releases/download/5.14.1/UltiMaker-Cura-5.14.1-linux-X64.AppImage",
+        "mirrors": []
+      }
+    ],
+    "mirrored": false
+  },
+  "prusaslicer": {
+    "version": "2.9.8",
+    "released": "2026-12-10",
+    "verified": "2026-12-19",
+    "release_url": "https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.8",
+    "changelog": "# ![PrusaSlicer](https://github.com/prusa3d/PrusaSlicer/raw/master/resources/icons/PrusaSlicer_128px.png) \r\n\r\nThis is final release of PrusaSlicer 2.9.8. This is a small maintenance release fixing several security vulnerabilities, a crash of all native message dialogs on macOS 27 and missing G-code preview with recent NVIDIA drivers.\r\n\r\n## Changes with respect to [2.9.7](https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.7).\r\n\r\n- macOS specific: On macOS 27, PrusaSlicer crashed (or froze) whenever a native message dialog was shown and the language used a decimal comma (German, French, Czech, Polish, ...). This happened, for example, when switching to 100% infill, enabling the wipe tower, changing the language or deleting a preset. Apple apparently fixed the bug in macOS 27.2, PrusaSlicer 2.9.8 works around it on earlier versions as well (#15846, #15848, #15896, #15897, #15980, #16015, #16039, #16176, #16180, #16269, PR #16241, thanks to @pbotte).\r\n- Fixed missing toolpaths in the G-code preview with NVIDIA driver 621.14 and newer on workstation GPUs (e.g. RTX Ada and RTX PRO Blackwell), both on Windows and Linux (#16271, #16286).\r\n- Improved security of adding a local preset repository from a ZIP file.\r\n- Fixed several vulnerabilities related to file paths stored in 3MF projects, config files and G-codes.\r\n- Windows specific: Network paths stored in a project or a config file are no longer accessed without a user action. For example, Reload from disk asks to locate such a file.\r\n- Fixed a crash in the SVG tool when the reloaded or newly selected file could not be used (not an SVG, unreadable or without any shape).\r\n- Sequential printing: Core One L INDX now has its own printer geometry for sequential arrange and the collision test.\r\n- `CMAKE_POLICY_VERSION_MINIMUM` is now set for PrusaSlicer and its dependencies, so that they can be configured with CMake 4 (#14697, PR #14388, thanks to @schiele).\r\n\r\nSpecial thanks to @Alejandr0ar for participating in our responsible disclosure program.\r\n",
+    "downloads": [
+      {
+        "label": "Windows · 安装版",
+        "platform": "Windows",
+        "portable": false,
+        "file": "PrusaSlicer-2.9.8-setup.exe",
+        "size": 96720288,
+        "sha256": "e1da057ac040c6496d265605e280e41001b0aaeb25b473eba5da8a132cf0e466",
+        "official": "https://github.com/prusa3d/PrusaSlicer/releases/download/version_2.9.8/PrusaSlicer-2.9.8-setup.exe",
+        "mirrors": []
+      },
+      {
+        "label": "Windows · 便携版",
+        "platform": "Windows",
+        "portable": true,
+        "file": "PrusaSlicer-2.9.8.zip",
+        "size": 106606548,
+        "sha256": "225b91c988d06b0d6a41baf3bbe213dd6c0b6d4d3513f2f693d564207d080246",
+        "official": "https://github.com/prusa3d/PrusaSlicer/releases/download/version_2.9.8/PrusaSlicer-2.9.8.zip",
+        "mirrors": []
+      },
+      {
+        "label": "macOS · DMG",
+        "platform": "macOS",
+        "portable": false,
+        "file": "PrusaSlicer-2.9.8.dmg",
+        "size": 153916373,
+        "sha256": "5197755e24f3f11d354b8920b95dbaed20049ad4cea70656d2a7f7e98171a2c3",
+        "official": "https://github.com/prusa3d/PrusaSlicer/releases/download/version_2.9.8/PrusaSlicer-2.9.8.dmg",
+        "mirrors": []
+      }
+    ],
+    "mirrored": false
+  },
+  "mumble": {
+    "version": "1.5.939",
+    "released": "2026-10-11",
+    "verified": "2026-12-19",
+    "release_url": "https://github.com/mumble-voip/mumble/releases/tag/v1.5.939",
+    "changelog": "This is the sixth stable release of the 1.5 series.\r\n\r\nRelease announcement: https://www.mumble.info/blog/mumble-1.5.939/\r\n\r\n## Known issues\r\n\r\n- We are unable to provide new pre-compiled macOS binaries for the 1.5 series.\r\n- Overlay blocked by CS:GO Trusted Mode",
+    "downloads": [
+      {
+        "label": "Windows x64 · 客户端安装版",
+        "platform": "Windows",
+        "portable": false,
+        "file": "mumble_client-1.5.939.x64.exe",
+        "size": 49424160,
+        "sha256": "a0647c20db59eedaa0e3696246c12d5daf9a2e1f1b15e145341621a9724108fe",
+        "official": "https://github.com/mumble-voip/mumble/releases/download/v1.5.939/mumble_client-1.5.939.x64.exe",
+        "mirrors": []
+      },
+      {
+        "label": "Windows x64 · 服务端安装版",
+        "platform": "Windows",
+        "portable": false,
+        "file": "mumble_server-1.5.939.x64.exe",
+        "size": 40759808,
+        "sha256": "6a028fbf36bb35713c38864c5dfcf1e76a4eb81bd49b02746deab3dad66719bf",
+        "official": "https://github.com/mumble-voip/mumble/releases/download/v1.5.939/mumble_server-1.5.939.x64.exe",
+        "mirrors": []
+      }
+    ],
+    "mirrored": false
   }
 }
