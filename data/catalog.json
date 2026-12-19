@@ -15316,5 +15316,164 @@
       ]
     },
     "icon": "/static/icons/tiled.png"
+  },
+  {
+    "slug": "ultimaker-cura",
+    "name": "UltiMaker Cura",
+    "abbr": "CU",
+    "category": "graphics",
+    "tags": [
+      "3D 打印",
+      "切片软件",
+      "开源"
+    ],
+    "summary": "最流行的开源 3D 打印切片软件，把 3D 模型转成打印机可执行的 G-code。",
+    "intro": "UltiMaker Cura 是 UltiMaker 主导的开源 3D 打印切片软件，支持数百款 FDM 打印机的预设配置，新手可用推荐模式快速出片，高手可调整数百项参数。",
+    "features": [
+      "内置大量主流 3D 打印机与耗材预设，开箱即用",
+      "推荐模式与自定义模式，可精细控制填充、支撑、层高等参数",
+      "支持插件与 Marketplace 扩展功能",
+      "可导入 STL、3MF、OBJ 等常见模型格式",
+      "Windows、macOS、Linux 全平台"
+    ],
+    "tips": [
+      "首次启动需先添加自己的打印机型号，否则切片预览会不准确。"
+    ],
+    "license": "LGPL-3.0",
+    "mirror_allowed": true,
+    "homepage": "https://ultimaker.com/software/ultimaker-cura/",
+    "source": {
+      "type": "github",
+      "repo": "Ultimaker/Cura",
+      "assets": [
+        {
+          "match": "-win64-X64\\.exe$",
+          "label": "Windows x64 · 安装版",
+          "platform": "Windows",
+          "portable": false
+        },
+        {
+          "match": "-win64-ARM64\\.exe$",
+          "label": "Windows ARM64 · 安装版",
+          "platform": "Windows",
+          "portable": false
+        },
+        {
+          "match": "-macos-ARM64\\.dmg$",
+          "label": "macOS Apple 芯片 · DMG",
+          "platform": "macOS",
+          "portable": false
+        },
+        {
+          "match": "-macos-X64\\.dmg$",
+          "label": "macOS Intel · DMG",
+          "platform": "macOS",
+          "portable": false
+        },
+        {
+          "match": "-linux-X64\\.AppImage$",
+          "label": "Linux x64 · AppImage",
+          "platform": "Linux",
+          "portable": true
+        }
+      ]
+    },
+    "icon": "/static/icons/ultimaker-cura.png"
+  },
+  {
+    "slug": "prusaslicer",
+    "name": "PrusaSlicer",
+    "abbr": "PS",
+    "category": "graphics",
+    "tags": [
+      "3D 打印",
+      "切片软件",
+      "开源"
+    ],
+    "summary": "Prusa 出品的开源 3D 打印切片软件，功能强大，兼容多品牌 FDM 与 SLA 打印机。",
+    "intro": "PrusaSlicer 由 Prusa Research 开发，源自 Slic3r，提供简单、专家等多种模式，并支持多材料打印、可变层高、树状支撑等进阶功能。",
+    "features": [
+      "简单、高级、专家三种模式，按熟练度显示参数",
+      "可变层高、树状支撑、涂色多材料打印",
+      "支持 FDM 与 SLA 树脂打印机",
+      "内置配置向导，可添加多品牌打印机预设",
+      "Windows、macOS、Linux 全平台"
+    ],
+    "tips": [
+      "首次运行用配置向导选择打印机与耗材，之后切片参数会自动匹配。"
+    ],
+    "license": "AGPL-3.0",
+    "mirror_allowed": true,
+    "homepage": "https://www.prusa3d.com/page/prusaslicer_424/",
+    "source": {
+      "type": "github",
+      "repo": "prusa3d/PrusaSlicer",
+      "assets": [
+        {
+          "match": "^PrusaSlicer-[0-9.]+-setup\\.exe$",
+          "label": "Windows · 安装版",
+          "platform": "Windows",
+          "portable": false
+        },
+        {
+          "match": "^PrusaSlicer-[0-9.]+\\.zip$",
+          "label": "Windows · 便携版",
+          "platform": "Windows",
+          "portable": true
+        },
+        {
+          "match": "^PrusaSlicer-[0-9.]+\\.dmg$",
+          "label": "macOS · DMG",
+          "platform": "macOS",
+          "portable": false
+        }
+      ]
+    },
+    "icon": "/static/icons/prusaslicer.png"
+  },
+  {
+    "slug": "mumble",
+    "name": "Mumble",
+    "abbr": "MB",
+    "category": "chat",
+    "tags": [
+      "语音聊天",
+      "低延迟",
+      "TeamSpeak 替代"
+    ],
+    "summary": "开源的低延迟语音聊天软件，适合游戏组队，可替代 TeamSpeak、Discord 语音。",
+    "intro": "Mumble 是自建服务器的开源语音聊天工具，主打低延迟与高音质，带游戏内叠加层和位置音频，客户端与服务端都免费。",
+    "features": [
+      "低延迟、高音质语音通话",
+      "游戏内叠加层，可显示正在说话的用户",
+      "位置音频，声音随游戏内位置变化",
+      "端到端加密的语音传输，可自建 Murmur 服务器",
+      "提供独立的服务端安装包"
+    ],
+    "tips": [
+      "首次启动会运行音频向导，按提示调整麦克风与降噪即可。"
+    ],
+    "license": "BSD-3-Clause",
+    "mirror_allowed": true,
+    "homepage": "https://www.mumble.info/",
+    "source": {
+      "type": "github",
+      "repo": "mumble-voip/mumble",
+      "assets": [
+        {
+          "match": "^mumble_client-[0-9.]+\\.x64\\.exe$",
+          "label": "Windows x64 · 客户端安装版",
+          "platform": "Windows",
+          "portable": false
+        },
+        {
+          "match": "^mumble_server-[0-9.]+\\.x64\\.exe$",
+          "label": "Windows x64 · 服务端安装版",
+          "platform": "Windows",
+          "portable": false
+        }
+      ]
+    },
+    "icon": "/static/icons/mumble.png"
   }
 ]
