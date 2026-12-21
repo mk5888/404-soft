@@ -94,7 +94,7 @@ def in_cat(i, k):
     return i["category"] == k or (k == "mac" and "macOS" in i.get("platforms", []))
 
 
-def layout(title, body, desc=SLOGAN, active="", path="/"):
+def layout(title, body, desc=SLOGAN, active="", path="/", ld=None):
     cats = load("categories.json", {})
     nav = "".join(
         f'<a href="{url("/category/" + k + "/")}" class="{"on" if active == k else ""}">{e(v)}</a>'
@@ -110,6 +110,9 @@ def layout(title, body, desc=SLOGAN, active="", path="/"):
 <meta name="description" content="{e(desc)}">
 <meta name="theme-color" content="#16a34a">
 <meta name="google-adsense-account" content="ca-pub-7104675334200762">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7104675334200762" crossorigin="anonymous"></script>
+{jsonld(ld)}
 {f'<link rel="canonical" href="{e(SITE_URL + path)}">' if SITE_URL else ''}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{SITE}">
@@ -149,6 +152,17 @@ def layout(title, body, desc=SLOGAN, active="", path="/"):
 <script src="{url('/static/app.js')}" defer></script>
 </body>
 </html>"""
+
+
+def jsonld(ld):
+    if not ld:
+        return ""
+    return '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+
+
+def crumbs(*pairs):
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": n + 1, "name": name, "item": SITE_URL + path} for n, (name, path) in enumerate(pairs)]}
 
 
 def paid_badge(item):
@@ -254,7 +268,9 @@ def page_home(items, releases, cats):
   </section>
   {sidebar(items, releases, cats)}
 </div>"""
-    return layout(f"{SITE} · 官方软件下载目录", body)
+    ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": SITE_URL + "/", "inLanguage": "zh-CN", "description": SLOGAN}]
+    return layout(f"{SITE} · 开源免费软件官方下载（Windows / Mac / Android / iOS）", body,
+                  f"{SITE}收录 {len(items)} 款开源与免费软件，只给官方下载入口，附 SHA-256 校验，每日自动同步最新版本。", ld=ld)
 
 
 def page_category(key, name, items, releases, cats):
@@ -270,7 +286,9 @@ def page_category(key, name, items, releases, cats):
   </section>
   {sidebar(items, releases, cats)}
 </div>"""
-    return layout(f"{name} · {SITE}", body, f"{name}类软件官方下载", key, f"/category/{key}/")
+    n = sum(1 for i in items if in_cat(i, key))
+    ld = [crumbs(("首页", "/"), (name, f"/category/{key}/"))]
+    return layout(f"{name}软件下载 · 开源免费推荐 · {SITE}", body, f"{n} 款{name}类开源免费软件，官方下载入口与 SHA-256 校验，版本每日自动更新。", key, f"/category/{key}/", ld=ld)
 
 
 def page_detail(item, rel, items, releases, cats):
@@ -344,7 +362,22 @@ def page_detail(item, rel, items, releases, cats):
   </article>
   {sidebar(items, releases, cats)}
 </div>"""
-    return layout(f"{item['name']} {rel.get('version', '')} 官方下载 · {SITE}", body, item["summary"], item["category"], f"/software/{item['slug']}/")
+    ver = rel.get("version", "")
+    plat_s = " / ".join(item["platforms"][:3])
+    free = not item.get("price")
+    path = f"/software/{item['slug']}/"
+    title = f"{item['name']} {ver} 官方下载" + (f"（{plat_s}）" if plat_s else "") + f" · {SITE}"
+    desc = item["summary"] + (f"支持 {plat_s}。" if plat_s else "") + (f"{item['license']} 开源免费，" if free and item.get("license") else "") + "提供官方下载地址与 SHA-256 校验。"
+    app = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": item["name"], "url": SITE_URL + path,
+           "description": item["summary"], "applicationCategory": cat, "operatingSystem": ", ".join(item["platforms"]),
+           "inLanguage": "zh-CN"}
+    if ver: app["softwareVersion"] = ver
+    if rel.get("released"): app["datePublished"] = rel["released"]
+    if item.get("license"): app["license"] = item["license"]
+    if item.get("icon"): app["image"] = SITE_URL + url(item["icon"])
+    if free: app["offers"] = {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    ld = [app, crumbs(("首页", "/"), (cat, f"/category/{item['category']}/"), (item["name"], path))]
+    return layout(title, body, desc, item["category"], path, ld=ld)
 
 
 def page_about(items, releases, cats):
@@ -408,9 +441,11 @@ def main():
         write(f"/software/{i['slug']}/index.html", page_detail(i, releases.get(i["slug"], {}), items, releases, cats))
     write("/404.html", layout(f"页面不存在 · {SITE}", f'<section class="hero"><h1>404</h1><p>这个页面不存在，但软件库还在。</p><a class="btn" href="{url("/")}">回到首页</a></section>'))
 
+    today = datetime.date.today().isoformat()
+    lastmod = {f"/software/{i['slug']}/": (releases.get(i["slug"], {}).get("verified") or releases.get(i["slug"], {}).get("released") or today)[:10] for i in items}
     paths = ["/", "/about/"] + [f"/category/{k}/" for k in USED_CATS] + [f"/software/{i['slug']}/" for i in items]
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-          + "".join(f"<url><loc>{SITE_URL}{p}</loc></url>" for p in paths) + "</urlset>")
+          + "".join(f"<url><loc>{SITE_URL}{p}</loc><lastmod>{lastmod.get(p, today)}</lastmod></url>" for p in paths) + "</urlset>")
     write("/ads.txt", "google.com, pub-7104675334200762, DIRECT, f08c47fec0942fa0\n")
     write("/robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
     open(os.path.join(DIST, ".nojekyll"), "w").close()
