@@ -550,20 +550,20 @@
     "mirrored": false
   },
   "windows-terminal": {
-    "version": "1.25.3521.0",
-    "released": "2026-12-19",
+    "version": "1.25.3551.0",
+    "released": "2026-12-22",
     "verified": "2026-12-22",
-    "release_url": "https://github.com/microsoft/terminal/releases/tag/v1.25.3521.0",
-    "changelog": "This is the last servicing release of 2026! Hopefully!\r\n\r\n## Bug Fixes\r\n\r\n* We've fixed some high CPU usage when terminal is the default console host (#21063)\r\n* Low-integrity applications attached to the Terminal will not be able to read output or write input (wrong-way verbs) (#21058)\r\n* Win32 Input Mode will no longer generate bad reports when caps lock is in use (#21044)\r\n* We have fixed a leak in menu item generation (#21032)\r\n* We have included a number of Sixel- and VT-related security bug fixes which were originally checked into the Windows Console (#21033)\r\n* <kbd>Ctrl+AltGr+key</kbd> control chars once again work on international keyboards (#20957) (thanks @parthrana-27!)\r\n* Terminal will now warn when you interact with more types of URLs (for security purposes) (#20923)\r\n* <kbd\r\n\r\n---\r\n\r\n_Binary files inside the unpackaged distribution archive bear the version number `1.25.261218001`._\r\n\r\n",
+    "release_url": "https://github.com/microsoft/terminal/releases/tag/v1.25.3551.0",
+    "changelog": "Well, I was definitely wrong about the prior release being the last one of the year. Sorry for the AVX issue!\r\n\r\nThis one, however, _is_ [my last release](https://github.com/microsoft/terminal/discussions/21104). I've taken the chance to include more servicing fixes. :)\r\n\r\n## Bug Fixes\r\n\r\n* We've rolled back to MSVC 14.51 to resolve the AVX instruction set issue (#21098)\r\n* We no longer use exceptions for flow control (pejorative) when scroll bars are hidden and scroll marks are enabled (#21096)\r\n* The console will no longer crash in some scenarios during \"cooked\" read (#21046)\r\n* You can now add profile matchers in the Settings UI with no matcher data without crashing (#21009) (thanks @KevinWiblin!)\r\n* Hovering URLs should behave a million times (roughly) more reliably (#20998)\r\n* Terminal will now confer foreground priority to the processes *and PTY hosts* connected to it (#20963)\r\n* CSI `8 t` (DTTERM window manipulation) now supports empty parameters (#20994) (thanks @lingyicute!)\r\n* Performance: we no longer try to rotate the hyperlink buffer when it is empty (#20972)\r\n* Performance: we've added an even earlier early-out in one of our debugging log handlers (#20975)\r\n\r\n---\r\n\r\n_Binary files inside the unpackaged distribution archive bear the version number `1.25.261221001`._\r\n\r\n",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "Microsoft.WindowsTerminal_1.25.3521.0_x64.zip",
-        "size": 12213795,
-        "sha256": "cb1628dab101d77713bbe180d53fdb8b47caedb42172cc0c4e02f45658091d21",
-        "official": "https://github.com/microsoft/terminal/releases/download/v1.25.3521.0/Microsoft.WindowsTerminal_1.25.3521.0_x64.zip",
+        "file": "Microsoft.WindowsTerminal_1.25.3551.0_x64.zip",
+        "size": 12129669,
+        "sha256": "46ec9ce3b2a5ab413bd16136302b8213fd56a2ea7d5f94a9f6a3866ff31ede52",
+        "official": "https://github.com/microsoft/terminal/releases/download/v1.25.3551.0/Microsoft.WindowsTerminal_1.25.3551.0_x64.zip",
         "mirrors": []
       }
     ],
@@ -652,30 +652,30 @@
     "source": "winget"
   },
   "telegram": {
-    "version": "7.5.3",
-    "released": "2026-12-10",
+    "version": "7.5.4",
+    "released": "2026-12-22",
     "verified": "2026-12-22",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Telegram/TelegramDesktop/7.5.3",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Telegram/TelegramDesktop/7.5.4",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "td-portable-win-x64-7.5.3.zip",
+        "file": "td-portable-win-x64-7.5.4.zip",
         "size": null,
-        "sha256": "de0ddc61e7327c80056eecb6a41e32cb821210c4dd6626acb0d5b6b3b5fc3a37",
-        "official": "https://td.telegram.org/win-x64/td-portable-win-x64-7.5.3.zip",
+        "sha256": "38e9883b491f1c7f3f5396e952c7fa5688ecd5c8e92945f9e28f7a34c853b274",
+        "official": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-portable-win-x64-7.5.4.zip",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "td-setup-win-x64-7.5.3.exe",
+        "file": "td-setup-win-x64-7.5.4.exe",
         "size": null,
-        "sha256": "3df4528ec476a548120be47b2162107e28ad15401f7d0b758252b640a5973c6c",
-        "official": "https://td.telegram.org/win-x64/td-setup-win-x64-7.5.3.exe",
+        "sha256": "ce0c2129bb1479eeb00ebe54e2c1a5a4aa0b07aeb64372a168b75e93803a3266",
+        "official": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-win-x64-7.5.4.exe",
         "mirrors": []
       }
     ],
@@ -704,20 +704,20 @@
     "source": "winget"
   },
   "feishu": {
-    "version": "8.11.12",
-    "released": "2026-12-15",
+    "version": "8.12.7",
+    "released": "2026-12-21",
     "verified": "2026-12-22",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/Feishu/8.11.12",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/Feishu/8.12.7",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Feishu-win32_x64-8.11.12-signed.exe",
+        "file": "Feishu-win32_x64-8.12.7-signed.exe",
         "size": null,
-        "sha256": "8812e3310a50dea39cbcb9c3d1c096928fe09af7d630f21899941f5aa25c6c73",
-        "official": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/cdd43d1a/Feishu-win32_x64-8.11.12-signed.exe",
+        "sha256": "b95155a9b899f60078e40198e1aa0af4231929ebad7c004c06966e64ca501072",
+        "official": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/651175d9/Feishu-win32_x64-8.12.7-signed.exe",
         "mirrors": []
       }
     ],
@@ -809,10 +809,10 @@
     "source": "winget"
   },
   "brave": {
-    "version": "159.1.101.67",
-    "released": "2026-12-18",
+    "version": "159.1.101.68",
+    "released": "2026-12-22",
     "verified": "2026-12-22",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Brave/Brave/159.1.101.67",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Brave/Brave/159.1.101.68",
     "changelog": "",
     "downloads": [
       {
@@ -821,8 +821,8 @@
         "portable": false,
         "file": "BraveBrowserStandaloneSetup.exe",
         "size": null,
-        "sha256": "04e300566321371f17d416515f7b0b26855ae71ce173e7a4c45ff0a6b4cc5a27",
-        "official": "https://github.com/brave/brave-browser/releases/download/v1.101.67/BraveBrowserStandaloneSetup.exe",
+        "sha256": "9fe16c1b7b2b79555cf063bb63e21279860e68bb1325a0be560b36d38c983549",
+        "official": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserStandaloneSetup.exe",
         "mirrors": []
       }
     ],
@@ -1672,20 +1672,20 @@
     "mirrored": false
   },
   "foobar2000": {
-    "version": "2.26.4",
-    "released": "2026-12-14",
+    "version": "2.26.5",
+    "released": "2026-12-22",
     "verified": "2026-12-22",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/PeterPawlowski/foobar2000/2.26.4",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/PeterPawlowski/foobar2000/2.26.5",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "foobar2000-x64_v2.26.4.exe",
+        "file": "foobar2000-x64_v2.26.5.exe",
         "size": null,
-        "sha256": "e6f18b9e6545c9737f1437856d2d5cd9d5dad09ab00eb281ff519ead83b83aa6",
-        "official": "https://www.foobar2000.org/files/foobar2000-x64_v2.26.4.exe",
+        "sha256": "96a88d75997dc5649e5396d14c314c2462d9df518c00334ba8b39aaaf2bd7d7d",
+        "official": "https://www.foobar2000.org/files/foobar2000-x64_v2.26.5.exe",
         "mirrors": []
       }
     ],
@@ -1900,20 +1900,20 @@
     "mirrored": false
   },
   "wps": {
-    "version": "12.1.0.29690",
-    "released": "2026-11-10",
+    "version": "12.1.0.30321",
+    "released": "2026-12-14",
     "verified": "2026-12-22",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/Kingsoft/WPSOffice/CN/12.1.0.29690",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/Kingsoft/WPSOffice/CN/12.1.0.30321",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "WPS_Setup_29690.exe",
+        "file": "WPS_Setup_30321.exe",
         "size": null,
-        "sha256": "e3a12702ba1196654c6454d2881abbe903ef71019d0342127845d76a12f8c120",
-        "official": "https://official-package.wpscdn.cn/wps/download/WPS_Setup_29690.exe",
+        "sha256": "72f900abeb2b4f7b07cb2a33384e0b18652ec558b8109cb6eba00195c8f1cd61",
+        "official": "https://official-package.wpscdn.cn/wps/download/WPS_Setup_30321.exe",
         "mirrors": []
       }
     ],
@@ -1921,20 +1921,20 @@
     "source": "winget"
   },
   "libreoffice": {
-    "version": "26.8.3.1",
-    "released": "2026-11-11",
+    "version": "26.8.4.1",
+    "released": "2026-12-18",
     "verified": "2026-12-22",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/TheDocumentFoundation/LibreOffice/26.8.3.1",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/TheDocumentFoundation/LibreOffice/26.8.4.1",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 安装包 MSI",
         "platform": "Windows",
         "portable": false,
-        "file": "LibreOffice_26.8.3_Win_x86-64.msi",
+        "file": "LibreOffice_26.8.4_Win_x86-64.msi",
         "size": null,
-        "sha256": "0e6918c273eabbdbbd800ee0dacbbf130a14c13c2e4cec861b06dd59e015bf94",
-        "official": "https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86_64/LibreOffice_26.8.3_Win_x86-64.msi",
+        "sha256": "ee44cbdb322e78eb730ccc4f6a3363443f71918b8ac7970dd3297a44da4588db",
+        "official": "https://download.documentfoundation.org/libreoffice/stable/26.8.4/win/x86_64/LibreOffice_26.8.4_Win_x86-64.msi",
         "mirrors": []
       }
     ],
@@ -1973,20 +1973,20 @@
     "source": "winget"
   },
   "obsidian": {
-    "version": "1.15.1",
-    "released": "2026-11-12",
+    "version": "1.16.2",
+    "released": "2026-12-22",
     "verified": "2026-12-22",
-    "release_url": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.15.1",
-    "changelog": "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/",
+    "release_url": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.16.2",
+    "changelog": "https://obsidian.md/changelog/2026-12-22-desktop-v1.16.2/\r\nhttps://obsidian.md/changelog/2026-12-22-mobile-v1.16.2/",
     "downloads": [
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Obsidian-1.15.1.exe",
-        "size": 339406872,
-        "sha256": "218c7d30acc065355ce94719dd996d5e2a2347cde3811ea5dc29380583f02b58",
-        "official": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1.exe",
+        "file": "Obsidian-1.16.2.exe",
+        "size": 250394528,
+        "sha256": "7091e2cbb364120d9a217a63c9eb95e09998d19cd888d1a5dced8b6f461d7f4c",
+        "official": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/Obsidian-1.16.2.exe",
         "mirrors": []
       }
     ],
@@ -3376,20 +3376,20 @@
     "mirrored": false
   },
   "scrcpy": {
-    "version": "5.1",
-    "released": "2026-12-11",
+    "version": "5.2",
+    "released": "2026-12-22",
     "verified": "2026-12-22",
-    "release_url": "https://github.com/Genymobile/scrcpy/releases/tag/v5.1",
-    "changelog": "_To receive a notification when a new release is available, click on **Watch > Custom > Releases** at the top._\r\n\r\n\r\n> [!WARNING]\r\n> Only download releases from https://github.com/Genymobile/scrcpy. Many unofficial or scam websites use `scrcpy` in their name; never download binaries from them.\r\n\r\n<a id=\"highlights-v5.1\"></a>\r\n\r\n---\r\n\r\n**scrcpy v5.1**\r\n\r\nChanges since v5.0.1:\r\n - Add --vd-name to pass a custom virtual display name (#7002, #7204)\r\n - Express window size in physical pixels (#7096, #7122)\r\n - Fix hardware decoding fallback per session (#7117, #7168)\r\n - Fix launching apps on a new display on Android 17+ (#7048, #7055)\r\n - Show display details in --list-displays (#7174)\r\n - Print lists regardless of the log level (#7173)\r\n - Improve manual rotation (MOD+r) reliability (#5647, #7163)\r\n - Prepend config packet to every key frame (fix recordings) (#5992, #7129)\r\n - Set a send timeout on video and audio sockets (#6992, #7090, #7102)\r\n - Fix duplicate gamepads on start (#7187, #7188)\r\n - Recognize \"no permissions\" ADB device state (#7104, #7124)\r\n - Handle Ctrl+C on Windows in OTG mode (#7139)\r\n - Fix multi-character text events in mixed mode (#7143)\r\n - Enable text input only if text events are used (#6818, #7143, #7135)\r\n - Fix connection failures on startup (#7147)\r\n - Ignore MOD+q on key up (#7149)\r\n - Apply log level before post-processing options (#6712, #7160)\r\n - Disable voice communication capture on Android 13 (#7100, #7179)\r\n - Fix recorder race on startup (#7180)\r\n - Fix audio remaining captured after playback capture failure (2f6e3ed4)\r\n - Upgrade platform-tools (adb) to 37.0.4\r\n - Upgrade FFmpeg to 9.1\r\n - Upgrade SDL to 3.4.22\r\n - Upgrade dav1d to 1.5.5\r\n - Various technical fixes\r\n\r\n---\r\n\r\n# Highlights\r\n\r\n## Display details and custom virtual display name\r\n\r\n`--list-displays` now shows the density, type and name of each display, to tell apart displays of the same size (#7174):\r\n\r\n```\r\n--display-id=0    (1080x2340 420dpi, internal, \"Built-in Screen\")\r\n--display-id=2    (1920x1080 160dpi, virtual, \"Desktop\")\r\n```\r\n\r\nThe `--list-*` options also print their output regardless of the log level, so `scrcpy -Vwarn --list-displays` no longer prints nothing (#7173).\r\n\r\nThe virtual display created by scrcpy was always named \"scrcpy\". The new `--vd-name` option sets a custom name (#7204):\r\n\r\n```bash\r\nscrcpy --new-display --vd-name=mydisplay\r\n```\r\n\r\n## Window size in physical pixels\r\n\r\nOn HiDPI screens, the window size was expressed in logical units, scaled by the pixel density. It is now always expressed in physical pixels (#7122).\r\n\r\nThis matters most for flex displays: the virtual display is now created at the actual size of the window, instead of being created smaller and then upscaled, which made it blurry.\r\n\r\nNote that on HiDPI screens, this changes the meaning of `--window-width` and `--window-height`.\r\n\r\n## Launching apps on a new display on Android 17\r\n\r\nOn some Android 17 devices, tapping an app in the launcher of a virtual display created with `--new-display` did nothing. This is now fixed (#7055).\r\n\r\n## Reliable manual rotation\r\n\r\nRotating the device with <kbd>MOD</kbd>+<kbd>r</kbd> often failed. It now works more reliably (#5647).\r\n\r\n## Seeking in recordings after rotation\r\n\r\nWhen the video size changed during a recording (for example, after a device rotation), the recording played fine from the start, but seeking to a later point could decode the video with the wrong parameters and show a corrupted picture.\r\n\r\nEach key frame now carries its own codec configuration, so seeking works correctly (#7129).\r\n\r\n---\r\n\r\n - Bluesky: [`@scrcpy.bsky.social`](https://bsky.app/profile/scrcpy.bsky.social)\r\n - Twitter: [`@scrcpy_app`](https://twitter.com/scrcpy_app)\r\n - Reddit: [`r/scrcpy`](https://www.reddit.com/r/scrcpy)",
+    "release_url": "https://github.com/Genymobile/scrcpy/releases/tag/v5.2",
+    "changelog": "_To receive a notification when a new release is available, click on **Watch > Custom > Releases** at the top._\r\n\r\n\r\n> [!WARNING]\r\n> Only download releases from https://github.com/Genymobile/scrcpy. Many unofficial or scam websites use `scrcpy` in their name; never download binaries from them.\r\n\r\n<a id=\"highlights-v5.2\"></a>\r\n\r\n---\r\n\r\n**scrcpy v5.2**\r\n\r\nChanges since v5.1:\r\n - Add --vd-desktop-mode (#7208, #7212, #7215)\r\n - Fix Quest 1 capture (#6967)\r\n - Fix issues in bash and zsh completion scripts (#7241)\r\n - Various technical fixes\r\n\r\n---\r\n\r\n# Highlights\r\n\r\n## Opt-in desktop mode\r\n\r\n[scrcpy 5.1](https://x.com/scrcpy_app/status/2132178989493973050) fixed app launching with desktop mode (#7055).\r\n\r\nHowever, this had some drawbacks: apps could open in floating windows (which is not always desirable), and on some devices, it could break app launching with `--start-app` or virtual displays completely.\r\n\r\nThe new `--vd-desktop-mode` option makes desktop mode opt-in.\r\n\r\n---\r\n\r\n - Bluesky: [`@scrcpy.bsky.social`](https://bsky.app/profile/scrcpy.bsky.social)\r\n - Twitter: [`@scrcpy_app`](https://twitter.com/scrcpy_app)\r\n - Reddit: [`r/scrcpy`](https://www.reddit.com/r/scrcpy)",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "scrcpy-win64-v5.1.zip",
-        "size": 11573911,
-        "sha256": "c605b06a5875f54dcceecc499dcee0eca0e3102ecfacf738660c12dbcbdc78d4",
-        "official": "https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-win64-v5.1.zip",
+        "file": "scrcpy-win64-v5.2.zip",
+        "size": 11573683,
+        "sha256": "f5f70ed1f7fa09577f1b6d79743623bfd52f325c5e4d3c37eec6771d8234e0fa",
+        "official": "https://github.com/Genymobile/scrcpy/releases/download/v5.2/scrcpy-win64-v5.2.zip",
         "mirrors": []
       }
     ],
@@ -4228,20 +4228,20 @@
     "mirrored": false
   },
   "fancontrol": {
-    "version": "289",
-    "released": "2026-12-12",
+    "version": "290",
+    "released": "2026-12-22",
     "verified": "2026-12-22",
-    "release_url": "https://github.com/Rem0o/FanControl.Releases/releases/tag/V289",
-    "changelog": "* Fix .NET 4.8 service startup caused by mismatched dependencies.\r\n* Add explicit state for paired fan sensors: None, Default, Custom\r\n* Default sensor is now highlighted in manual pairing dialog.\r\n* Fixed some UI spacing bugs.",
+    "release_url": "https://github.com/Rem0o/FanControl.Releases/releases/tag/V290",
+    "changelog": "* Unhandled exceptions can now be silenced until the next app restart.\r\n* Fix some UI elements clipping\r\n* Decrease service start delay\r\n* Add Hawk driver option via LHM",
     "downloads": [
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "FanControl_289_net_10_0_Installer.exe",
-        "size": 22703224,
-        "sha256": "0ce682631de20d5f8c467d68b3d30bd1a1ecf7800fec8d4832b301f42cd00cc8",
-        "official": "https://github.com/Rem0o/FanControl.Releases/releases/download/V289/FanControl_289_net_10_0_Installer.exe",
+        "file": "FanControl_290_net_10_0_Installer.exe",
+        "size": 23817096,
+        "sha256": "e6588dd67f545917892a71f19b7489a3503777d31064ecedf6e18d7e24220cba",
+        "official": "https://github.com/Rem0o/FanControl.Releases/releases/download/V290/FanControl_290_net_10_0_Installer.exe",
         "mirrors": []
       }
     ],
@@ -4954,20 +4954,20 @@
     "mirrored": false
   },
   "ppsspp": {
-    "version": "2.0.1",
-    "released": "2026-12-16",
+    "version": "2.0.2",
+    "released": "2026-12-22",
     "verified": "2026-12-22",
-    "release_url": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0.1",
+    "release_url": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0.2",
     "changelog": "PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/release-2.0/) for what's new, and the [downloads page](https://www.ppsspp.org/download/) for all platforms.\n",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "PPSSPP-v2.0.1-Windows-x64.zip",
-        "size": 20702743,
-        "sha256": "99cf39eb734f3815cbaa777478f4f72b1c3c689a28dd37af11f77b6b4b010157",
-        "official": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-v2.0.1-Windows-x64.zip",
+        "file": "PPSSPP-v2.0.2-Windows-x64.zip",
+        "size": 20742586,
+        "sha256": "2daea2ef643667d199978168d4a45d15dea50a37d0136a6f5283a68855250b0c",
+        "official": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-v2.0.2-Windows-x64.zip",
         "mirrors": []
       }
     ],
@@ -6531,20 +6531,20 @@
     "mirrored": false
   },
   "v2rayu": {
-    "version": "5.4.1",
-    "released": "2026-11-08",
+    "version": "5.4.2",
+    "released": "2026-12-22",
     "verified": "2026-12-22",
-    "release_url": "https://github.com/yanue/V2rayU/releases/tag/v5.4.1",
-    "changelog": "- 新增 TUIC v5 协议（走 sing-box），支持 tuic:// 链接、Clash 订阅导入和手动编辑 (#1709)\n- 新增 WireGuard 协议，支持 wireguard:// / wg:// 链接、Clash 订阅和 Xray / sing-box 配置导入，默认走 Xray\n- TUN 模式写入系统 DNS 的占位地址可在设置中修改，默认仍为 114.114.114.114 (#1710)\n- 修复路由选「全局」或「仅绕过局域网」时 sing-box 启动即崩溃 (#1708)\n- Clash 订阅里个别节点格式错误时只跳过该节点，不再整份订阅导入失败\n- 修复切换列表页时表格边距跳动，TUN 设置页下拉框对齐\n\n**Full Changelog**: https://github.com/yanue/V2rayU/compare/v5.4.0...v5.4.1\n",
+    "release_url": "https://github.com/yanue/V2rayU/releases/tag/v5.4.2",
+    "changelog": "- 修复退出 TUN 时可能将一个网络服务的 DNS 写回其他服务的问题，按服务保存和恢复原设置（#1716）\n- TUN 国内 DNS 支持跟随当前网络的 DHCP 设置，也可指定使用 DHCP DNS 的域名后缀。没有可用的 DHCP DNS 时，指定后缀的查询会被拒绝，不转发给其他 DNS\n- 改进切换网络和睡眠唤醒后的 TUN 恢复，合并重复的重建请求，并在诊断页区分系统 DNS 解析失败与物理路由异常（#1712、#1718）\n- TUN 设置新增“网页登录时自动暂停”开关，默认开启。关闭后，公共 Wi-Fi 登录可能需要手动暂停 TUN（#1711）\n- 扫码前说明屏幕录制权限的用途，屏幕上有多个二维码时优先选择支持的链接（#1720）\n\n两个 DMG 都是支持 Intel 和 Apple Silicon 的通用版，任选一个即可。dSYM 仅用于崩溃分析。\n\n**Full Changelog**: https://github.com/yanue/V2rayU/compare/v5.4.1...v5.4.2\n",
     "downloads": [
       {
         "label": "macOS Apple 芯片 · DMG",
         "platform": "macOS",
         "portable": false,
         "file": "V2rayU-arm64.dmg",
-        "size": 82753629,
-        "sha256": "efe035f6f585140ca75c89debe07d5802d08e4495a0664a4b9eb0b1990f82001",
-        "official": "https://github.com/yanue/V2rayU/releases/download/v5.4.1/V2rayU-arm64.dmg",
+        "size": 82810614,
+        "sha256": "65dbc42e00cf4f40ac345cd35183e41dfe86b14db3c87b13a5a1c9c729f99399",
+        "official": "https://github.com/yanue/V2rayU/releases/download/v5.4.2/V2rayU-arm64.dmg",
         "mirrors": []
       },
       {
@@ -6552,9 +6552,9 @@
         "platform": "macOS",
         "portable": false,
         "file": "V2rayU-64.dmg",
-        "size": 82753635,
-        "sha256": "44134a088b01e2ecb5eec9dcbb26e70883dd30a6b5d7a98842d06493378759b2",
-        "official": "https://github.com/yanue/V2rayU/releases/download/v5.4.1/V2rayU-64.dmg",
+        "size": 82810615,
+        "sha256": "220dee5354ad46e1c024e9f300642f1dfae7d826b8bab0f3499b3bca75d15a12",
+        "official": "https://github.com/yanue/V2rayU/releases/download/v5.4.2/V2rayU-64.dmg",
         "mirrors": []
       }
     ],
@@ -7537,20 +7537,20 @@
     "mirrored": false
   },
   "rectangle": {
-    "version": "2.0.6",
-    "released": "2026-12-16",
+    "version": "2.0.7",
+    "released": "2026-12-22",
     "verified": "2026-12-22",
-    "release_url": "https://github.com/rxhanson/Rectangle/releases/tag/v2.0.6",
-    "changelog": "## What's Changed\r\n* Translate the new 2.0.5 Behavior strings for zh-Hans by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/1980\r\n* Add Liquid Glass as an optional blur material by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/1904\r\n* Fix Swedish translation for \"Left\" by @NENT-Simon in https://github.com/rxhanson/Rectangle/pull/1987\r\n* Translate the Liquid Glass footprint toggle for zh-Hans by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/1994\r\n* Fit a new snap into the space beside a recently snapped window by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/1903\r\n* Add Layout Helper with optional window thumbnails by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/1906\r\n* Explain what Rectangle does with accessibility access on the permission screen by @rxhanson in https://github.com/rxhanson/Rectangle/pull/2007\r\n* Translate the 32 missing Spanish (es) strings by @matedor159 in https://github.com/rxhanson/Rectangle/pull/2004\r\n* Translate the 4 missing Brazilian Portuguese (pt-BR) strings by @rafabittt in https://github.com/rxhanson/Rectangle/pull/1996\r\n* Complete the Russian (ru) localization by @aleksei-suholita in https://github.com/rxhanson/Rectangle/pull/1998\r\n* Improve the Ukrainian (uk) localization by @aleksei-suholita in https://github.com/rxhanson/Rectangle/pull/1999\r\n* Complete the Turkish (tr) localization by @tarikkemalyanik in https://github.com/rxhanson/Rectangle/pull/2008\r\n\r\n## New Contributors\r\n* @NENT-Simon made their first contribution in https://github.com/rxhanson/Rectangle/pull/1987\r\n* @matedor159 made their first contribution in https://github.com/rxhanson/Rectangle/pull/2004\r\n* @rafabittt made their first contribution in https://github.com/rxhanson/Rectangle/pull/1996\r\n* @aleksei-suholita made their first contribution in https://github.com/rxhanson/Rectangle/pull/1998\r\n* @tarikkemalyanik made their first contribution in https://github.com/rxhanson/Rectangle/pull/2008\r\n\r\n**Full Changelog**: https://github.com/rxhanson/Rectangle/compare/v2.0.5...v2.0.6",
+    "release_url": "https://github.com/rxhanson/Rectangle/releases/tag/v2.0.7",
+    "changelog": "## What's Changed\r\n* Honor footprintBorderWidth when it is set to 0 by @sikhunit10 in https://github.com/rxhanson/Rectangle/pull/2001\r\n* Add a Stack All Windows action by @MyronKoch in https://github.com/rxhanson/Rectangle/pull/1995\r\n* Keep the Stage Manager inset stable when maximizing windows by @culpen90 in https://github.com/rxhanson/Rectangle/pull/2002\r\n* Allow Layout Helper to trigger from URL scheme actions (opt-in) by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/2003\r\n* Prefer the title bar display for windows spanning multiple displays by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/2005\r\n* Fix accidental title bar double-clicks when rapidly closing browser tabs by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/2006\r\n* Support Choose Apps access on macOS 27.3 by @rxhanson in https://github.com/rxhanson/Rectangle/pull/2022\r\n* Preserve the Larger or Smaller restore setting in JSON configurations by @EmerenSolutions in https://github.com/rxhanson/Rectangle/pull/2020\r\n* Fix incorrect French translations for horizontal thirds by @pomeh in https://github.com/rxhanson/Rectangle/pull/2017\r\n* Point translators to both Xcode string catalogs by @EmerenSolutions in https://github.com/rxhanson/Rectangle/pull/2021\r\n* Translate the Stack All Windows and Choose Apps strings for zh-Hans by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/2014\r\n\r\n## New Contributors\r\n* @sikhunit10 made their first contribution in https://github.com/rxhanson/Rectangle/pull/2001\r\n* @EmerenSolutions made their first contribution in https://github.com/rxhanson/Rectangle/pull/2020\r\n* @pomeh made their first contribution in https://github.com/rxhanson/Rectangle/pull/2017\r\n\r\n**Full Changelog**: https://github.com/rxhanson/Rectangle/compare/v2.0.6...v2.0.7",
     "downloads": [
       {
         "label": "macOS · DMG",
         "platform": "macOS",
         "portable": false,
-        "file": "Rectangle2.0.6.dmg",
-        "size": 5425290,
-        "sha256": "139cf4dc8ad8602ec942b72a10d0758b24619196246546bd3fb96f0299d6b8af",
-        "official": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.6/Rectangle2.0.6.dmg",
+        "file": "Rectangle2.0.7.dmg",
+        "size": 5452788,
+        "sha256": "b01cbc6308cbaa9130c80dd51e326abe404eda78e1485c5f090167270173827a",
+        "official": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.7/Rectangle2.0.7.dmg",
         "mirrors": []
       }
     ],
@@ -7697,20 +7697,20 @@
     "mirrored": false
   },
   "betterdisplay": {
-    "version": "5.4.1",
-    "released": "2026-12-13",
+    "version": "5.4.2",
+    "released": "2026-12-22",
     "verified": "2026-12-22",
-    "release_url": "https://github.com/waydabber/BetterDisplay/releases/tag/v5.4.1",
-    "changelog": "This version brings **BetterDisplay controls to macOS Control Center**, adds 61 new macOS Shortcuts actions, and introduces Model Context Protocol (MCP) support for AI clients. It also includes a number of CLI and integration improvements, adds new keyboard shortcuts, improves UI performance, and provides updated support for macOS 27.3.\r\n\r\n**BetterDisplay 5 is a free upgrade if you purchased a Pro license on or after January 1, 2025.** See the [BetterDisplay v5 upgrade FAQ](https://betterdisplay.pro/guide/licensing/v5-upgrade-faq/) for details. **New Pro licenses include two years of free updates.** Your license is perpetual, so you can keep using every version it unlocks for as long as you like.\r\n\r\n### Improvements\r\n\r\n- **Control Center and Shortcuts.** Add `Open Sidebar`, `Action` or `Toggle` from `Control Center` > `Edit Controls` to access the full app menu or control individual displays and groups. New Shortcuts actions cover favorites, remotes, Sidecar, virtual screens and captures. Shortcuts and Siri can optionally start BetterDisplay. (#6155, #6167, #6141, #6152)\r\n- **MCP and CLI.** Connect AI clients via HTTP or stdio using the editable `AI Setup Prompt`. Install or update `betterdisplaycli` and `betterdisplaymcp` from `Settings` > `Application` > `Integration & AI` or Terminal. HTTP and MCP default to local connections and share a security token. Remote access is optional. (#6132, #6133, #6134, #6135, #6142, #6143, #6121, #6125)\r\n- **Integration.** Use JSON requests across interfaces, combine `set` and `get`, add `-json` for per-display results or flash a screen red with `visualIdentify`. With CLI access enabled, Control Integration scripts can use `betterdisplaycli` without installing it. (#6124, #6126, #6136, #6159)\r\n- **App menu and efficiency.** Faster opening, smoother scrolling and submenu animations, better use of screen space, refined glass and improved Sidebar touch feedback. Triple-click a slider knob to reset it. Open controller settings from `Device Control`. A new per-display option can reduce compositor filter GPU usage but may cause glitches in games and videos. (#6183, #6184, #6185, #6181, #6150, #6158, #6187, #6161)\r\n- **Brightness and refresh rate.** Remember separate SDR and HDR brightness levels, reapply hardware brightness and run actions when HDR changes. With VRR or ProMotion, `Refresh Rate` > `Force Variable Maximum` requests the highest refresh rate. This can reduce battery life and is best left off for full-screen games and video. (#1941, #6120, #6122, #6178)\r\n- **Shortcuts and display info.** Assign keyboard shortcuts to up to five display groups. Cmd+W and Cmd+Q close the focused app window. Cmd+H keeps captures running. To quit, press Cmd+Q with the app menu focused. View the lid angle on supported MacBooks under `Manage Display`. (#6156, #6172, #6127)\r\n\r\n### Fixes\r\n\r\n- **CLI and virtual screens.** Fixed HiDPI and refresh rate selection, invalid identifiers or mistyped `discard` parameters affecting unintended devices, and virtual screens reconnecting after a disconnect or missing display options at startup. (#6138, #6192, #6188, #6189, #6191, #6175)\r\n- **PIP, Screen Stream and image adjustments.** Fixed context menu clipping and interaction issues, incorrect destination displays, missing Shadow and Vibrance values and compositor filters being reset. (#6113, #6190, #6193, #6147, #6162)\r\n- **Menus and OSD.** Fixed app menu and Control Center launch issues, an empty `Tools` menu after disconnecting a display, auto-hiding menu bar and scrollbar issues, inactive menu bar icon dimming and OSD layout problems. (#6151, #6165, #6194, #6186, #6131, #6157)\r\n\r\n[View all v5.4.0 changes](https://github.com/waydabber/BetterDisplay/milestone/163) · [View all v5.4.1 changes](https://github.com/waydabber/BetterDisplay/milestone/164)\r\n\r\n### Included Localizations\r\n\r\nArabic, Bulgarian, Catalan, Chinese (Simplified), Chinese (Traditional), Croatian, Czech, Danish, Dutch, English, English (British), Finnish, French, German, Greek, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Latvian, Malay, Norwegian Bokmål, Persian, Polish, Portuguese (Brazil), Portuguese (Portugal), Romanian, Russian, Slovak, Slovenian, Spanish, Swedish, Thai, Turkish, Ukrainian, and Vietnamese.\r\n\r\nContributors: @afkeceli, @aldoraibi, @AndryTi, @andrwmai, @BingoKingo, @brzenio, @cfuentea, @chihuahua-experience, @cristianritco, @dimaitre, @dotWee, @DrRoglaa, @dvanzoerlandt, @enormous-rat, @giulianopires, @gpnunes75, @HaiBliss, @hshsilver, @hw0603, @ibrayd, @jacktechstudio, @JulyIghor, @MapleLeaf14, @marcinkardas, @MazlumSerbest, @mickimnet, @mikevic18, @MonolitheMedia, @moriLiu, @Natha, @niklasbogensperger, @old-cookie, @oxeylie, @PatrykM13, @pavlik000-collab, @PuzzledUser, @SakiPapa, @shpokas, @skantek, @stonkol, @sup3rb3ar, @yeager, @waydabber.\r\n\r\nRead the [License Terms and Privacy Policy](https://betterdisplay.pro/license/) for terms.\r\n\r\n<a href=\"https://github.com/waydabber/BetterDisplay/releases/download/v5.4.1/BetterDisplay-v5.4.1.dmg\"><img src=\"https://user-images.githubusercontent.com/37590873/219133640-8b7a0179-20a7-4e02-8887-fbbd2eaad64b.png\" width=\"175\" alt=\"Download for macOS\"/></a>",
+    "release_url": "https://github.com/waydabber/BetterDisplay/releases/tag/v5.4.2",
+    "changelog": "> [!NOTE]\r\n> **BetterDisplay 5 is a free upgrade if you purchased a Pro license on or after January 1, 2025.** See the [BetterDisplay v5 upgrade FAQ](https://betterdisplay.pro/guide/licensing/v5-upgrade-faq/) for details.\r\n>\r\n> **New Pro licenses include two years of free updates.** Your license is perpetual, so you can keep using every version it unlocks for as long as you like.\r\n\r\nThis version introduces **per-display wallpaper and screen saver management**, **automatic Dark Mode** and Night Shift based on ambient light, support for external light sensors and multichannel software audio control. It also brings a **redesigned glass Dynamic Island OSD** for the PROLED MacBook Pro that works alongside system-managed Live Activities without suppressing them, accommodating security changes in **macOS 27.4**. The update also includes new integration features and a number of improvements and fixes.\r\n\r\n### Improvements\r\n\r\n- **Wallpapers and screen savers.** Remember separate wallpapers and screen savers for Light and Dark Mode for each Space, create presets, assign them to individual displays or set a default for newly connected displays. This experimental feature is available under `Settings` > `Displays` > `Overview` > `Wallpaper and Screen Saver`. (#3170)\r\n- **Ambient light automation.** Automatically switch Dark Mode and Night Shift on or off based on ambient light levels. Adjust the target light level, threshold spread and confirmation delay under `System Appearance`. You can also run custom Control Integration actions when macOS switches to Light or Dark Mode. (#4759, #6225)\r\n- **Ambient light sensors.** Choose which displays contribute to the aggregated ambient light level, exclude individual sensors or use them only when preferred sensors are unavailable. Feed readings from an external sensor to the app or individual displays via CLI, HTTP, MCP, DNC or custom URLs. (#6234, #6235)\r\n- **Dynamic Island.** The custom OSD now wraps around existing Live Activities instead of temporarily hiding them on macOS 27.2 and later. Choose between a muted translucent backdrop and an animated glass effect. Updated for macOS 27.4. (#6226, #6228)\r\n- **Software audio.** Added support for volume control, mute and audio tuning on compatible multichannel outputs and aggregate audio devices. (#6238)\r\n- **Integration and MCP.** Put supported displays, TVs and receivers in standby or wake them without putting the Mac to sleep. Target a specific controller when multiple controllers are associated with a display. MCP clients can omit the operation when a feature has a default. (#6243, #6244, #6236)\r\n- **Virtual screens.** Automatically use the diagonal size of an associated physical display as the default size of a virtual screen. (#2130)\r\n- **App menu and Settings.** Clarified menu customization options, made editing custom controls, LUT filters and presets more consistent and improved keyboard navigation in editing sheets. Links to the Guide and other website pages now follow the app's language when available. (#6207, #6247, #6237)\r\n\r\n### Fixes\r\n\r\n- **Brightness and DDC.** Fixed brightness keys getting stuck at 100% after sleep with XDR brightness upscaling, overlay and compositor dimming ignoring the minimum software brightness setting and DDC auto-configuration missing supported features after an invalid reply. (#6245, #6233, #6224)\r\n- **Control Center, Shortcuts and MCP.** Addressed an issue where BetterDisplay controls could disappear from Control Center after an app update. Removed unnecessary \"Change requested.\" messages when running Shortcuts actions and fixed MCP tool discovery with Codex. (#6216, #6204, #6229)\r\n- **App menu.** Fixed spacing and hover highlight issues in Standard and Sidebar modes and an incorrectly pointing app settings hint in right-to-left languages. (#6220, #6246)\r\n\r\n[View all v5.4.2 changes](https://github.com/waydabber/BetterDisplay/milestone/165)\r\n\r\n### Included Localizations\r\n\r\nArabic, Bulgarian, Catalan, Chinese (Simplified), Chinese (Traditional), Croatian, Czech, Danish, Dutch, English, English (British), Finnish, French, German, Greek, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Latvian, Malay, Norwegian Bokmål, Persian, Polish, Portuguese (Brazil), Portuguese (Portugal), Romanian, Russian, Slovak, Slovenian, Spanish, Swedish, Thai, Turkish, Ukrainian, and Vietnamese.\r\n\r\nContributors: @afkeceli, @aldoraibi, @AndryTi, @andrwmai, @BingoKingo, @brzenio, @cfuentea, @chihuahua-experience, @cristianritco, @dimaitre, @dotWee, @DrRoglaa, @dvanzoerlandt, @enormous-rat, @giulianopires, @gpnunes75, @HaiBliss, @hshsilver, @hw0603, @ibrayd, @jacktechstudio, @JulyIghor, @MapleLeaf14, @marcinkardas, @MazlumSerbest, @mickimnet, @mikevic18, @MonolitheMedia, @moriLiu, @Natha, @niklasbogensperger, @old-cookie, @oxeylie, @PatrykM13, @pavlik000-collab, @PuzzledUser, @SakiPapa, @shpokas, @skantek, @stonkol, @sup3rb3ar, @yeager, @waydabber.\r\n\r\nRead the [License Terms and Privacy Policy](https://betterdisplay.pro/license/) for terms.\r\n\r\n<a href=\"https://github.com/waydabber/BetterDisplay/releases/download/v5.4.2/BetterDisplay-v5.4.2.dmg\"><img src=\"https://user-images.githubusercontent.com/37590873/219133640-8b7a0179-20a7-4e02-8887-fbbd2eaad64b.png\" width=\"175\" alt=\"Download for macOS\"/></a>",
     "downloads": [
       {
         "label": "macOS · DMG",
         "platform": "macOS",
         "portable": false,
-        "file": "BetterDisplay-v5.4.1.dmg",
-        "size": 38862502,
-        "sha256": "1fc9a4b5d6622e93e3cecfffb37d7389c44e05d4c55a4872d62051b1db1c4030",
-        "official": "https://github.com/waydabber/BetterDisplay/releases/download/v5.4.1/BetterDisplay-v5.4.1.dmg",
+        "file": "BetterDisplay-v5.4.2.dmg",
+        "size": 39717615,
+        "sha256": "b2589315a2d38751ec26c68cdc1ffec919c9fd0e3dc4ff5ee5de18f3594d34ba",
+        "official": "https://github.com/waydabber/BetterDisplay/releases/download/v5.4.2/BetterDisplay-v5.4.2.dmg",
         "mirrors": []
       }
     ],
@@ -8627,40 +8627,40 @@
     "mirrored": false
   },
   "nextcloud": {
-    "version": "35.0.6",
-    "released": "2026-12-15",
+    "version": "35.0.7",
+    "released": "2026-12-22",
     "verified": "2026-12-22",
-    "release_url": "https://github.com/nextcloud-releases/desktop/releases/tag/v35.0.6",
-    "changelog": "## What's Changed\r\n* [stable-35.0] feat(macOS): make the Sparkle public key configurable by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11463\r\n* [stable-35.0] fix(msi): remove startup entry on uninstall by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11470\r\n* [stable-35.0] fix(linux): match icon to the window class by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11471\r\n* [stable-35.0] Bugfix/mgallien/windows clean up logs by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11489\r\n* [stable-35.0] test(tray): give TrayAccountMenuQtTest a fixed 1920x1080 screen by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11513\r\n* [stable-35.0] chore(ci): Use Xcode 27 GitHub action runners by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11517\r\n* [stable-35.0] fix(filedetails): interpret DateFieldBackend timestamps in UTC by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11573\r\n* [stable-35.0] ci(linux): build OpenVFS in the GCC job so its plugin and tests run by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11575\r\n* [stable-35.0] fix(macOS): Re-enable Sync Engine tests by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11571\r\n* [stable-35.0] fix(ci): pass macOS build output to tests as an artifact by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11577\r\n* [stable-35.0] fix(e2ee): tolerate empty mimetype in files drop entries by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11518\r\n* [stable-35.0] fix(logger): remove debug log rules when debug logging is turned off by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11578\r\n* [stable-35.0] fix(sync): restore the discovery guard for virtual files by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11581\r\n* [stable-35.0] fix(gui): preserve Unicode in forwarded arguments by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11636\r\n* [stable-35.0] Bugfix/mgallien/wizard layouts by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11574\r\n* [stable-35.0] fix(db): ensure data migrations are done after schema migration by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11651\r\n* [stable-35.0] Always install files over a legacy product by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11684\r\n* [stable-35.0] fix(l10n): replace \"blacklist\" in user-visible messages by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11688\r\n* [stable-35.0] test(activity): allow 3 seconds for ignored-file benchmarks by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11685\r\n* [stable-35.0] test(updater): run the redirect case in Windows CI by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11692\r\n* [stable-35.0] chore(craft): update to latest craft commit by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11698\r\n\r\n\r\n**Full Changelog**: https://github.com/nextcloud/desktop/compare/v35.0.5...v35.0.6",
+    "release_url": "https://github.com/nextcloud-releases/desktop/releases/tag/v35.0.7",
+    "changelog": "## What's Changed\r\n* [stable-35.0] fix(theme): avoid duplicate periods in the Legal Notice by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11702\r\n* [stable-35.0] Bugfix/mgallien/static runtime shell extensions by @backportbot[bot] in https://github.com/nextcloud/desktop/pull/11859\r\n\r\n\r\n**Full Changelog**: https://github.com/nextcloud/desktop/compare/v35.0.6...v35.0.7",
     "downloads": [
       {
         "label": "Windows x64 · MSI",
         "platform": "Windows",
         "portable": false,
-        "file": "Nextcloud-35.0.6-x64.msi",
-        "size": 63070208,
-        "sha256": "5337d13d038b0c2002cd6a5e91e89248d0c4fa516dd2e1b1a25ea9e971b033a8",
-        "official": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.6/Nextcloud-35.0.6-x64.msi",
+        "file": "Nextcloud-35.0.7-x64.msi",
+        "size": 63414272,
+        "sha256": "8d564a7df534fa33912186603dd6e39c94614a1da21a33a125a83b12fcb55f6d",
+        "official": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.7/Nextcloud-35.0.7-x64.msi",
         "mirrors": []
       },
       {
         "label": "macOS · PKG",
         "platform": "macOS",
         "portable": false,
-        "file": "Nextcloud-35.0.6.pkg",
-        "size": 157861888,
-        "sha256": "1f9bd42bc85774bd07a6838a03bef3dfc872ed92772cbb0ac6f97d8b2c53ecbb",
-        "official": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.6/Nextcloud-35.0.6.pkg",
+        "file": "Nextcloud-35.0.7.pkg",
+        "size": 157960954,
+        "sha256": "9ace8498adbdab7c7226b223f2d247203ce8001803fddbc9d63a3a4179f4c642",
+        "official": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.7/Nextcloud-35.0.7.pkg",
         "mirrors": []
       },
       {
         "label": "Linux x64 · AppImage",
         "platform": "Linux",
         "portable": true,
-        "file": "Nextcloud-35.0.6-x86_64.AppImage",
-        "size": 63797752,
-        "sha256": "523e21a963aef4f362c897931c27a7d6e7858f369de5f9a9be3af7d0938a90a5",
-        "official": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.6/Nextcloud-35.0.6-x86_64.AppImage",
+        "file": "Nextcloud-35.0.7-x86_64.AppImage",
+        "size": 63764984,
+        "sha256": "a0534be99ab4d7c0166c73b9f0c764c572916908fd61055eccc0b1988b7c0c50",
+        "official": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.7/Nextcloud-35.0.7-x86_64.AppImage",
         "mirrors": []
       }
     ],
