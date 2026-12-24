@@ -3,11 +3,11 @@
   "featured": [
     {
       "pos": 2,
-      "href": "https://my.racknerd.com/aff.php?aff=4338",
+      "href": "https://my.racknerd.com/aff.php?aff=4338&pid=952",
       "icon": "/static/icons/racknerd.png",
       "name": "RackNerd",
       "title": "RackNerd 美国 KVM VPS",
-      "desc": "1核1G 年付 $15.98 起，续费同价，适合建站、跑 Docker 与个人服务。"
+      "desc": "1核1G 年付 $21.99 起，续费同价，适合建站、跑 Docker 与个人服务。"
     },
     {
       "pos": 5,
@@ -20,15 +20,13 @@
   ],
   "feed": null,
   "sidebar": {
-    "type": "image",
-    "href": "https://my.racknerd.com/aff.php?aff=4338",
-    "img": "https://racknerd.com/banners/300x250.gif",
-    "alt": "RackNerd VPS"
+    "type": "html",
+    "html": "<div class=\"l4-ad\" data-group=\"all\" data-size=\"300x250\"></div><script src=\"/static/l4ad.js\"></script>"
   },
   "detail-mid": null,
   "detail-bottom": {
     "type": "html",
-    "html": "<a href=\"https://my.racknerd.com/aff.php?aff=4338\" target=\"_blank\" rel=\"sponsored noopener\" style=\"display:block;line-height:0\"><picture><source media=\"(max-width:640px)\" srcset=\"https://racknerd.com/banners/320x100.gif\"><img src=\"https://racknerd.com/banners/728x90.gif\" width=\"728\" height=\"90\" alt=\"RackNerd VPS\" loading=\"lazy\" style=\"max-width:100%;height:auto;border-radius:6px\"></picture></a>"
+    "html": "<div class=\"l4-ad\" data-group=\"all\" style=\"max-width:520px;margin:0 auto\"></div><script src=\"/static/l4ad.js\"></script>"
   },
   "footer": null
 }
