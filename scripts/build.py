@@ -5,6 +5,7 @@
   BASE_PATH  站点子路径。GitHub Pages 项目站填 "/404-soft"，自定义域名或 Cloudflare Pages 留空。
   SITE_URL   站点完整地址（用于 sitemap），例：https://soft.life404.cc
 """
+import random
 import datetime
 import html
 import json
@@ -240,10 +241,13 @@ def page_home(items, releases, cats):
     ) + '<button class="chip" data-plat="绿色版">绿色版</button>'
     ordered = sorted(items, key=lambda i: releases.get(i["slug"], {}).get("released", ""), reverse=True)
     cards = []
+    rng = random.Random(datetime.date.today().isoformat())
+    next_ad = rng.randint(4, 6)
     for n, i in enumerate(ordered, 1):
         cards.append(card(i, releases.get(i["slug"], {})))
-        if n % 6 == 0:
+        if n == next_ad:
             cards.append(ad("feed"))
+            next_ad += rng.randint(7, 10)
     hot = " ".join(f'<button class="hot" data-q="{e(i["name"])}">{e(i["name"])}</button>' for i in [x for x in items if x.get("hot")][:6] or items[:6])
     body = f"""
 <section class="hero" id="search">

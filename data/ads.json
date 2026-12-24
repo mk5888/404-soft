@@ -18,7 +18,13 @@
       "desc": "新用户经此链接注册送 $300 试用额度，全球多机房按小时计费，适合测试与跨区部署。"
     }
   ],
-  "feed": null,
+  "feed": {
+    "type": "native",
+    "groups": [
+      "vps",
+      "esim"
+    ]
+  },
   "sidebar": {
     "type": "html",
     "html": "<div class=\"l4-ad\" data-group=\"all\" data-size=\"300x250\"></div><script src=\"/static/l4ad.js\"></script>"

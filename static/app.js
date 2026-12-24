@@ -91,6 +91,9 @@
       } else if (c.type === "html") {
         el.innerHTML = c.html;
         el.querySelectorAll("script").forEach(o => { const s = document.createElement("script"); if (o.src) s.src = o.src; else s.textContent = o.textContent; o.replaceWith(s); });
+      } else if (c.type === "native") {
+        el.classList.remove("on"); el.classList.add("native");
+        nativeFill(el, c);
       } else if (c.type === "adsense") {
         if (!adsense) {
           const s = document.createElement("script");
@@ -102,6 +105,31 @@
         (window.adsbygoogle = window.adsbygoogle || []).push({});
       }
     };
+    // 原生信息流广告：样式同软件卡片，按权重随机、同页不重复
+    let l4p, used = new Set(), lastBrand = "";
+    const loadL4 = () => l4p || (l4p = window.L4_ADS ? Promise.resolve() : new Promise(r => {
+      const s = document.createElement("script"); s.src = (window.BASE || "") + "/static/l4ad.js"; s.onload = r; s.onerror = r; document.head.appendChild(s);
+    }));
+    const esc = t => String(t || "").replace(/[&<>"]/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[m]));
+    const ICONS = { RackNerd: "racknerd", Vultr: "vultr" };
+    const nativeFill = (el, c) => loadL4().then(() => {
+      const all = ((window.L4_ADS || {}).ads || []).filter(x => x.url && (!c.groups || c.groups.includes(x.group)));
+      let pool = all.filter(x => !used.has(x.id) && x.brand !== lastBrand);
+      if (!pool.length) pool = all.filter(x => !used.has(x.id));
+      if (!pool.length) { used = new Set(); pool = all; }
+      if (!pool.length) { el.hidden = true; return; }
+      let r = Math.random() * pool.reduce((t, x) => t + (x.weight || 1), 0), ad = pool[0];
+      for (const x of pool) { r -= x.weight || 1; if (r <= 0) { ad = x; break; } }
+      used.add(ad.id); lastBrand = ad.brand;
+      const ic = ICONS[ad.brand]
+        ? `<img class="icon md" src="${(window.BASE || "")}/static/icons/${ICONS[ad.brand]}.png" alt="${esc(ad.brand)}" loading="lazy">`
+        : `<span class="icon md letter" style="background:${esc(ad.color || "#2563eb")}">${esc(ad.brand.slice(0, 2))}</span>`;
+      el.innerHTML = `<a class="soft-card ad-card" href="${esc(ad.url)}" target="_blank" rel="sponsored nofollow noopener">${ic}
+        <div class="soft-main"><h3>${esc(ad.brand)} <span class="ver">${esc(ad.title)}</span></h3>
+        <p>${esc(ad.sub)}</p><div class="plats"><span class="plat ad-tag">推广</span><span class="plat price">${esc(ad.price)}</span>${ad.code ? `<span class="plat">码 ${esc(ad.code)}</span>` : ""}</div></div>
+        <span class="ad-cta">${esc(ad.cta || "查看")}</span></a>`;
+    });
+
     const io = new IntersectionObserver(es => es.forEach(en => {
       if (en.isIntersecting) { render(en.target); io.unobserve(en.target); }
     }), { rootMargin: "200px" });
