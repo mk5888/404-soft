@@ -93,7 +93,12 @@
         el.querySelectorAll("script").forEach(o => { const s = document.createElement("script"); if (o.src) s.src = o.src; else s.textContent = o.textContent; o.replaceWith(s); });
       } else if (c.type === "native") {
         el.classList.remove("on"); el.classList.add("native");
-        nativeFill(el, c);
+        if (c.stack) {
+          // 侧栏：上下并列多张不同的推广卡
+          el.innerHTML = c.stack.map(() => '<div class="side-ad-wrap"></div>').join("");
+          const kids = [...el.children];
+          c.stack.reduce((p, sc, k) => p.then(() => nativeFill(kids[k], Object.assign({ layout: "side" }, sc))), Promise.resolve());
+        } else nativeFill(el, c);
       } else if (c.type === "adsense") {
         if (!adsense) {
           const s = document.createElement("script");
@@ -132,6 +137,14 @@
       const ic = ICONS[ad.brand]
         ? `<img class="icon md" src="${(window.BASE || "")}/static/icons/${ICONS[ad.brand]}.png" alt="${esc(ad.brand)}" loading="lazy">`
         : `<span class="icon md letter" style="background:${esc(ad.color || "#2563eb")}">${esc(ad.brand.slice(0, 2))}</span>`;
+      if (c.layout === "side") {
+        el.innerHTML = `<a class="side-ad" href="${esc(ad.url)}" target="_blank" rel="sponsored nofollow noopener">
+          <div class="sa-hd">${ic}<div class="sa-bd"><b>${esc(ad.brand)}</b><span class="plat ad-tag">推广</span></div></div>
+          <div class="sa-tt">${esc(ad.title)}</div><div class="sa-sb">${esc(ad.sub)}</div>
+          <div class="sa-ft"><span class="sa-pr">${esc(ad.price)}</span><span class="ad-cta">${esc(ad.cta || "查看")}</span></div>
+          ${ad.code ? `<div class="sa-cd">优惠码 ${esc(ad.code)}</div>` : ""}</a>`;
+        return;
+      }
       el.innerHTML = `<a class="soft-card ad-card" href="${esc(ad.url)}" target="_blank" rel="sponsored nofollow noopener">${ic}
         <div class="soft-main"><h3>${esc(ad.brand)} <span class="ver">${esc(ad.title)}</span></h3>
         <p>${esc(ad.sub)}</p><div class="plats"><span class="plat ad-tag">推广</span><span class="plat price">${esc(ad.price)}</span>${ad.code ? `<span class="plat">码 ${esc(ad.code)}</span>` : ""}</div></div>

@@ -27,13 +27,27 @@
     }
   },
   "sidebar": {
-    "type": "html",
-    "html": "<div class=\"l4-ad\" data-group=\"all\" data-size=\"300x250\"></div><script src=\"/static/l4ad.js\"></script>"
+    "type": "native",
+    "stack": [
+      {
+        "groups": [
+          "vps"
+        ]
+      },
+      {
+        "groups": [
+          "esim"
+        ]
+      }
+    ]
   },
   "detail-mid": null,
   "detail-bottom": {
-    "type": "html",
-    "html": "<div class=\"l4-ad\" data-group=\"all\" style=\"max-width:520px;margin:0 auto\"></div><script src=\"/static/l4ad.js\"></script>"
+    "type": "native",
+    "groups": [
+      "vps",
+      "esim"
+    ]
   },
   "footer": null
 }
