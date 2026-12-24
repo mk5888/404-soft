@@ -113,7 +113,15 @@
     const esc = t => String(t || "").replace(/[&<>"]/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[m]));
     const ICONS = { RackNerd: "racknerd", Vultr: "vultr" };
     const nativeFill = (el, c) => loadL4().then(() => {
-      const all = ((window.L4_ADS || {}).ads || []).filter(x => x.url && (!c.groups || c.groups.includes(x.group)));
+      let all = ((window.L4_ADS || {}).ads || []).filter(x => x.url && (!c.groups || c.groups.includes(x.group)));
+      if (c.brands) {
+        // 按品牌固定比例（如 Saily:RackNerd = 1:1），品牌内再按权重
+        const bs = Object.keys(c.brands).filter(b => all.some(x => x.brand === b));
+        let r0 = Math.random() * bs.reduce((t, b) => t + c.brands[b], 0), pick = bs[0];
+        for (const b of bs) { r0 -= c.brands[b]; if (r0 <= 0) { pick = b; break; } }
+        all = all.filter(x => x.brand === pick);
+        used.clear(); lastBrand = "";
+      }
       let pool = all.filter(x => !used.has(x.id) && x.brand !== lastBrand);
       if (!pool.length) pool = all.filter(x => !used.has(x.id));
       if (!pool.length) { used = new Set(); pool = all; }

@@ -90,6 +90,18 @@ def icon(item, size="md"):
     return f'<span class="icon {size} letter" data-hue="{sum(map(ord, item["slug"])) % 360}">{e(item.get("abbr") or item["name"][:2])}</span>'
 
 
+def with_feed_ads(items, releases, seed):
+    """列表中随机插入原生推广位：首个在第 3–6 款后，之后每 7–10 款一个；每日、每页种子不同。"""
+    rng = random.Random(datetime.date.today().isoformat() + seed)
+    out, next_ad = [], rng.randint(3, 6) if len(items) < 12 else rng.randint(4, 6)
+    for n, i in enumerate(items, 1):
+        out.append(card(i, releases.get(i["slug"], {})))
+        if n == next_ad and n < len(items):
+            out.append(ad("feed"))
+            next_ad += rng.randint(7, 10)
+    return out
+
+
 def in_cat(i, k):
     """mac 为虚拟分类：凡提供 macOS 下载的软件都归入，不影响原分类。"""
     return i["category"] == k or (k == "mac" and "macOS" in i.get("platforms", []))
@@ -240,14 +252,7 @@ def page_home(items, releases, cats):
         f'<button class="chip" data-plat="{p}">{p}</button>' for p in PLATFORMS if any(p in i["platforms"] for i in items)
     ) + '<button class="chip" data-plat="绿色版">绿色版</button>'
     ordered = sorted(items, key=lambda i: releases.get(i["slug"], {}).get("released", ""), reverse=True)
-    cards = []
-    rng = random.Random(datetime.date.today().isoformat())
-    next_ad = rng.randint(4, 6)
-    for n, i in enumerate(ordered, 1):
-        cards.append(card(i, releases.get(i["slug"], {})))
-        if n == next_ad:
-            cards.append(ad("feed"))
-            next_ad += rng.randint(7, 10)
+    cards = with_feed_ads(ordered, releases, "home")
     hot = " ".join(f'<button class="hot" data-q="{e(i["name"])}">{e(i["name"])}</button>' for i in [x for x in items if x.get("hot")][:6] or items[:6])
     body = f"""
 <section class="hero" id="search">
@@ -281,7 +286,7 @@ def page_home(items, releases, cats):
 def page_category(key, name, items, releases, cats):
     sub = [i for i in items if in_cat(i, key)]
     sub.sort(key=lambda i: releases.get(i["slug"], {}).get("released", ""), reverse=True)
-    cards = "".join(card(i, releases.get(i["slug"], {})) for i in sub)
+    cards = "".join(with_feed_ads(sub, releases, key))
     body = f"""
 <nav class="crumb"><a href="{url('/')}">首页</a> › {e(name)}</nav>
 <div class="layout">

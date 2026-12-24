@@ -20,10 +20,10 @@
   ],
   "feed": {
     "type": "native",
-    "groups": [
-      "vps",
-      "esim"
-    ]
+    "brands": {
+      "Saily": 1,
+      "RackNerd": 1
+    }
   },
   "sidebar": {
     "type": "html",
