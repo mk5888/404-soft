@@ -21,8 +21,9 @@
   "feed": {
     "type": "native",
     "brands": {
-      "Saily": 1,
-      "RackNerd": 1
+      "Saily": 2,
+      "RackNerd": 2,
+      "六六云": 1.5
     }
   },
   "sidebar": {
