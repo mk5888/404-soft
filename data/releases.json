@@ -610,10 +610,10 @@
     "mirrored": false
   },
   "wechat": {
-    "version": "4.2.2.8",
-    "released": "2026-12-22",
+    "version": "4.2.2.13",
+    "released": "2026-12-24",
     "verified": "2026-12-24",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/WeChat/Universal/4.2.2.8",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/WeChat/Universal/4.2.2.13",
     "changelog": "",
     "downloads": [
       {
@@ -622,7 +622,7 @@
         "portable": false,
         "file": "WeChatWin_4.2.2.exe",
         "size": null,
-        "sha256": "86278f093c0dd2f9c4845fc97f896c3c56e135bece08937088235a171a742cf5",
+        "sha256": "b844de4f3a13c3bca14b5946fac657c91cc4a2bfaa7f61fa227cfd9e28bb58e3",
         "official": "https://dldir1v6.qq.com/weixin/Universal/Windows/WeChatWin_4.2.2.exe",
         "mirrors": []
       }
@@ -3666,30 +3666,30 @@
     "mirrored": false
   },
   "drawio": {
-    "version": "33.0.6",
-    "released": "2026-12-20",
+    "version": "33.0.9",
+    "released": "2026-12-24",
     "verified": "2026-12-24",
-    "release_url": "https://github.com/jgraph/drawio-desktop/releases/tag/v33.0.6",
-    "changelog": "## Release Notes for 33.0.6\r\n\r\n[Windows Installer](https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/draw.io-33.0.6-windows-installer.exe)\r\n[Windows No Installer (zip)](https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/draw.io-33.0.6-windows.zip)\r\n[macOS - Universal](https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/draw.io-universal-33.0.6.dmg)\r\nLinux - [deb](https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/drawio-amd64-33.0.6.deb), [AppImage](https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/drawio-x86_64-33.0.6.AppImage) or [rpm](https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/drawio-x86_64-33.0.6.rpm)\r\n\r\n**ChangeLog:**\r\n\r\n- Uses electron 45.8.2\r\n- Gives the macOS menu bar the layout of a Mac app: the standard About panel with the app's version, Settings... with Command+comma, Services, a Window menu, and Close and Full Screen in the File and View menus [jgraph/drawio-desktop#2626]\r\n- Signs draw.io.exe and its DLLs in the Microsoft Store build, so Windows security rules that block unsigned programs no longer stop it [jgraph/drawio-desktop#2630]\r\n- A company configuration can now set the editor options added in draw.io 33.0, including gridType, penDrawing and the switches for the new dialogs; enableAugmentedSvg is no longer accepted [jgraph/drawio-desktop#2607]\r\n- A company configuration file must be named by an absolute path; a relative path, or one with a Windows variable that is not set, is ignored and logged [jgraph/drawio-desktop#2607]\r\n- Configured and company files on a network share that does not answer no longer hold up the app\r\n- Updates to [draw.io core 33.0.6](https://github.com/jgraph/drawio/blob/v33.0.6/ChangeLog). All changes from 32.8.8 to 33.0.6 are added in this build.\r\n\r\n**Testing:**\r\n\r\nVerified against the packaged, signed macOS build. Windows and Linux packages were verified from the produced release artifacts, their sizes and update manifests, and the Windows build log, rather than by running them.\r\n\r\nBase checks\r\n\r\n- Launch, open a file passed on the command line, add and edit shapes, change styles, undo and redo, copy and paste through the system clipboard, save, reopen, insert and delete pages, rename a page, and zoom\r\n- Export to PNG and PDF from the app, and to PNG, JPEG, SVG, PDF, XML and HTML from the command line, covering scale, border, transparency, cropping, page selection and --size page\r\n- Diagram round trip in exported PNG, SVG and PDF files, including reopening an exported PDF and recovering both pages\r\n- Mermaid and CSV import, --layout and --normalize from the command line\r\n- Shape search, stencils and shape libraries rendering from the bundled files without network requests\r\n- An upgrade from 32.8.8 keeps the theme, units, configured libraries and remembered files\r\n- Quick Look preview on macOS is registered for this build, sandboxed and signed, and keeps its file-only content policy\r\n- The macOS bundle is signed with a Developer ID certificate under the hardened runtime, is notarised and stapled, and the download matches the published file byte for byte\r\n- The Electron security fuses are applied\r\n- Reads, writes and stats of paths the user has not authorised are refused, and file and javascript links are not opened externally\r\n- 626 unit tests pass\r\n\r\nDialogs of the new editor\r\n\r\n- Edit Link, Edit Data, Edit Tooltip, Edit Style, Edit Geometry, Connection Points, Page Setup, Configuration, Plugins, Edit Diagram, More Shapes, About, Keyboard Shortcuts, Print, Export and Embed open in the Classic theme without errors, and the same commands run without errors in Fusion\r\n- About and the Help menu show 33.0.6\r\n- The mouse wheel steps a focused number field in the Format panel, and fields of shapes with different values show Mixed [jgraph/drawio-desktop#2624]\r\n\r\nCompany configuration\r\n\r\n- Settings from DRAWIO_CONFIG and DRAWIO_CONFIG_FILE apply, including gridType and penDrawing, and an unknown key is logged and ignored [jgraph/drawio-desktop#2607]\r\n- A relative DRAWIO_CONFIG_FILE is ignored with a message in the log [jgraph/drawio-desktop#2607]\r\n- A library named by the company configuration opens without a prompt, while the configuration file itself cannot be written from the app\r\n- Settings in the macOS menu finds the editor's Settings also when the configuration hides the Extras menu\r\n\r\nChecks around the changes\r\n\r\n- The Microsoft Store build log shows draw.io.exe and its six DLLs signed without errors [jgraph/drawio-desktop#2630]\r\n- A file opened from inside the application folder is not remembered as an authorised path\r\n- No banner for the AI assistant page appears in the desktop app\r\n- All five update manifests name 33.0.6, with the x64 and arm64 Windows installers in their own manifests\r\n",
+    "release_url": "https://github.com/jgraph/drawio-desktop/releases/tag/v33.0.9",
+    "changelog": "## Release Notes for 33.0.9\r\n\r\n[Windows Installer](https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-33.0.9-windows-installer.exe)\r\n[Windows No Installer (zip)](https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-33.0.9-windows.zip)\r\n[macOS - Universal](https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-universal-33.0.9.dmg)\r\nLinux - [deb](https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/drawio-amd64-33.0.9.deb), [AppImage](https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/drawio-x86_64-33.0.9.AppImage) or [rpm](https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/drawio-x86_64-33.0.9.rpm)\r\n\r\n**ChangeLog:**\r\n\r\n- PDFs exported on the command line have the output file name as their title instead of export3.html [jgraph/drawio-desktop#2642]\r\n- Moves the window zoom on macOS from the Help menu to Interface Size in the View menu of the menu bar\r\n- Shows the desktop app's own items in the macOS menu bar in the language of the editor\r\n- Opens the question for the update check interval on macOS in the window in use\r\n- Removes Save Image from the right-click menu of images, which saved into the Downloads folder without asking. Save Image As... remains\r\n- Drops unused files and third-party packages from the app, which makes the downloads 0.5 to 1 MB smaller\r\n- Updates to [draw.io core 33.0.9](https://github.com/jgraph/drawio/blob/v33.0.9/ChangeLog). All changes from 33.0.6 to 33.0.9 are added in this build.\r\n\r\n**Testing:**\r\n\r\nVerified against the packaged, signed macOS build. Windows and Linux packages were verified from the produced release artifacts, their sizes and update manifests, and the build logs, rather than by running them.\r\n\r\nBase checks\r\n\r\n- Launch, open a file passed on the command line, add shapes, change styles, undo and redo, copy and paste through the system clipboard, save, reopen, insert and delete pages, rename a page, and zoom\r\n- Export to PNG and PDF from the app, and to PNG, JPEG, SVG, PDF, XML and HTML from the command line, covering scale, border, transparency, cropping, page selection and --size page\r\n- Diagram round trip in exported PNG, SVG and PDF files, including reopening an exported PDF and recovering both pages\r\n- Mermaid and CSV import, --layout and --normalize from the command line\r\n- Shape search, stencils and shape libraries rendering from the bundled files without network requests\r\n- The export and print dialogs open, and the Fusion and Classic themes start without errors\r\n- Quick Look preview on macOS is registered for this build, sandboxed and signed\r\n- The macOS bundle is signed with a Developer ID certificate under the hardened runtime, is notarised and stapled, and the download matches the published file byte for byte\r\n- The Electron security fuses are applied\r\n- 751 unit tests pass\r\n\r\nTitles of exported PDFs\r\n\r\n- The title follows the output file name with and without -o, for output into a folder, for names numbered by --check, and for names with spaces, umlauts and a percent sign [jgraph/drawio-desktop#2642]\r\n\r\nSettings and packages\r\n\r\n- An upgrade from 33.0.6 keeps the units, the window position and the remembered files, also after a restart\r\n- The app contains only the files it needs, and starts without a request to a missing file\r\n- PNG files with an embedded diagram are identical to those of 33.0.6\r\n\r\nChecks around the changes\r\n\r\n- Reads, writes and stats of paths the user has not authorised are refused, also through a symbolic link in the folder of an open diagram\r\n- Backups hold the previous state of the file, and a backup name planted as a symbolic link does not change the file it points to\r\n- Drafts are written and found again, and a shape library keeps every entry over repeated saves\r\n- A change to the open file from outside is noticed while the window is in the background\r\n- The window zoom works from a second window, also after the first one is closed\r\n- About and the Help menu show 33.0.9\r\n- All five update manifests name 33.0.9, with the x64 and arm64 Windows installers in their own manifests\r\n",
     "downloads": [
       {
         "label": "Windows · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "draw.io-33.0.6-windows.zip",
-        "size": 184436887,
-        "sha256": "1f8cc2fee8353e7b064a781601b50d7389ec5ff731056d1b3790b78a7e018e7c",
-        "official": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/draw.io-33.0.6-windows.zip",
+        "file": "draw.io-33.0.9-windows.zip",
+        "size": 183701726,
+        "sha256": "699fe8b0755f94979fc12f160faba1421e663ee4f7c67bcff08366a2b3c1d60b",
+        "official": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-33.0.9-windows.zip",
         "mirrors": []
       },
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "draw.io-33.0.6-windows-installer.exe",
-        "size": 147110184,
-        "sha256": "49bd1b98f9f0770863799569aa981e9f20e7905b697c68e21f21732b126293d7",
-        "official": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/draw.io-33.0.6-windows-installer.exe",
+        "file": "draw.io-33.0.9-windows-installer.exe",
+        "size": 146514816,
+        "sha256": "6f5ade6338226f7d53cf57875b2324db7d603475f069b7529afb08f97267a3fb",
+        "official": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-33.0.9-windows-installer.exe",
         "mirrors": []
       }
     ],
@@ -6251,50 +6251,50 @@
     "mirrored": false
   },
   "karing": {
-    "version": "1.2.29.3211",
+    "version": "1.2.29.3212",
     "released": "2026-12-24",
     "verified": "2026-12-24",
-    "release_url": "https://github.com/KaringX/karing/releases/tag/v1.2.29.3211",
-    "changelog": "1. Linux: Fixed an issue where Karing would fail to launch on Debian Sid #2233\r\n2. Linux: Merged fixes for emoji-related issues #1881 #2278\r\n3. Fixed an incorrect background color for the autocomplete feature in \"detour\" when using dark mode #2283\r\n4. Merged \"Improve Persian translations\" #2273\r\n\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
+    "release_url": "https://github.com/KaringX/karing/releases/tag/v1.2.29.3212",
+    "changelog": "1. Fixed an issue in 'Custom Auto Select' where deleted candidate terms would fail to disappear from the display (which caused errors in node filtering based on those terms) #2276\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "karing_1.2.29.3211_windows_x64.zip",
-        "size": 75752045,
-        "sha256": "804c8c27e9abdd5d8394a4cf91204e5d09a6fbaaf3611f79155c34855b43abf8",
-        "official": "https://github.com/KaringX/karing/releases/download/v1.2.29.3211/karing_1.2.29.3211_windows_x64.zip",
+        "file": "karing_1.2.29.3212_windows_x64.zip",
+        "size": 75747893,
+        "sha256": "b7575866254c7064a39a8d3f85e9249a557eed7ef21dd95b6decf38d6de4245d",
+        "official": "https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_windows_x64.zip",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "karing_1.2.29.3211_windows_x64.exe",
-        "size": 52602177,
-        "sha256": "f1aa85e622b381e9fb33096a5ab66e94b79e9f206581b403ccba5fe59eef257b",
-        "official": "https://github.com/KaringX/karing/releases/download/v1.2.29.3211/karing_1.2.29.3211_windows_x64.exe",
+        "file": "karing_1.2.29.3212_windows_x64.exe",
+        "size": 52602104,
+        "sha256": "86aacd1d6eca97dd7d27d58d5fd6b458e2591245f71a44301857b2fbc2f61dbc",
+        "official": "https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_windows_x64.exe",
         "mirrors": []
       },
       {
         "label": "Android · arm64 APK",
         "platform": "Android",
         "portable": false,
-        "file": "karing_1.2.29.3211_android_arm64-v8a.apk",
-        "size": 61136410,
-        "sha256": "e9db3d39756fb323461f95da02e5552900ee45498c1202336da64af68ca8bd40",
-        "official": "https://github.com/KaringX/karing/releases/download/v1.2.29.3211/karing_1.2.29.3211_android_arm64-v8a.apk",
+        "file": "karing_1.2.29.3212_android_arm64-v8a.apk",
+        "size": 61143506,
+        "sha256": "dd066205edaf15153b5035b13f70f63a724433a49cdc39d4ce243e87e47a641a",
+        "official": "https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_android_arm64-v8a.apk",
         "mirrors": []
       },
       {
         "label": "macOS · 通用 DMG",
         "platform": "macOS",
         "portable": false,
-        "file": "karing_1.2.29.3211_macos_universal.dmg",
-        "size": 120906429,
-        "sha256": "87f0deacf4ab1edef733dcec7c5c11b68bab4c5cf678d1f6dc6af1ba28fa80f5",
-        "official": "https://github.com/KaringX/karing/releases/download/v1.2.29.3211/karing_1.2.29.3211_macos_universal.dmg",
+        "file": "karing_1.2.29.3212_macos_universal.dmg",
+        "size": 120935875,
+        "sha256": "eae5b13a9695645dc906f0392eaa4b20c7d6370686e3ac746f63557127bdc97b",
+        "official": "https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_macos_universal.dmg",
         "mirrors": []
       }
     ],
@@ -7077,20 +7077,20 @@
     "source": "winget"
   },
   "passwordsafe": {
-    "version": "3.73.0",
-    "released": "2026-10-08",
+    "version": "3.74.0",
+    "released": "2026-12-24",
     "verified": "2026-12-24",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/r/RonyShapiro/PasswordSafe/3.73.0",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/r/RonyShapiro/PasswordSafe/3.74.0",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 安裝包 MSI",
         "platform": "Windows",
         "portable": false,
-        "file": "pwsafe64-3.73.0.msi",
+        "file": "pwsafe64-3.74.0.msi",
         "size": null,
-        "sha256": "6bd98519f886be96292c2c75f309583112f301c0e75683f13eb567b06d94053b",
-        "official": "https://github.com/pwsafe/pwsafe/releases/download/3.73.0/pwsafe64-3.73.0.msi",
+        "sha256": "8146ab8c954aaf173c87c496cdef01b0779fbfbd2b930c5781d6c962571ceead",
+        "official": "https://github.com/pwsafe/pwsafe/releases/download/3.74.0/pwsafe64-3.74.0.msi",
         "mirrors": []
       }
     ],
@@ -7467,30 +7467,30 @@
     "source": "winget"
   },
   "tungbox": {
-    "version": "0.5.0",
-    "released": "2026-12-04",
+    "version": "0.6.0",
+    "released": "2026-12-24",
     "verified": "2026-12-24",
-    "release_url": "https://github.com/tongfei11/TungBox/releases/tag/v0.5.0",
-    "changelog": "# TungBox 0.5.0\n\n编译版本：0323\n\n## 更新内容\n\n### 订阅解析与节点参数完整度\n- **修复 Clash YAML 订阅参数丢失**：\n  - 修复 Trojan 节点省略 `tls: true` 时丢失全部 TLS 参数（SNI、uTLS、ALPN、insecure、Reality、ECH）的问题；同时对携带 `reality-opts` 的节点自动开启 TLS。\n  - 完善 uTLS 支持：读取 Clash 顶层 `global-client-fingerprint` 作为全局兜底；区分证书 SHA256 Pinning（`fingerprint`）与 uTLS 指纹；Reality 节点缺省 uTLS 时自动补齐 `chrome`。\n  - 修复自研 YAML 解析器无法解析块序列标量项（如多行 `alpn:` / `path:`）的问题，并支持 Base64 编码的 Clash YAML 订阅。\n  - 补齐传输层与协议参数：Shadowsocks `plugin` / `plugin-opts`（`obfs`、`v2ray-plugin`）与 `udp-over-tcp`、WS `v2ray-http-upgrade` 自动转 `httpupgrade` 与自定义 Headers、HTTP 数组 `path` / `method` / `headers`、gRPC 超时与保活参数、Hysteria2/1 端口跳跃（`ports` / `hop-interval`）与 `Gbps` 带宽解析、TUIC / AnyTLS / Naive / ShadowTLS / VMess 可选参数，以及通用 `udp: false`、`dialer-proxy`（`detour`）、`tfo`、`mptcp`、`smux`（含 VLESS Vision 冲突防护）。\n  - 显式跳过 `xhttp` / `splithttp` 等 sing-box 不支持的传输类型，不再静默退化为不可用的裸 TCP 节点。\n- **sing-box JSON 订阅边界修复**：节点因重名被自动重命名时，同步更新其他节点的 `detour` 引用。\n- **订阅管理体验**：添加订阅前先校验可用节点；分离订阅选中与生效切换，明确展示当前生效订阅，并紧凑化订阅卡片布局。\n\n### 内存占用与后台性能优化\n- 显著降低控制台窗口及后台驻留时的内存占用：采用按需延迟挂载页面、关窗后释放视图并主动归还空闲堆页。\n- 精简后台托盘刷新与无窗状态下的逐连接计算开销，减少定时器与对象分配抖动。\n- 优化 TUN 物理网络变化监听与 IPv4 直连出口刷新逻辑，网络切换更稳。\n- 移除状态栏图标的粘滞版本提示，修复交互细节。\n\n---\n\n## 安装注意事项\n\n1. **选择对应芯片的安装包**：\n   - Apple Silicon（M1 / M2 / M3 / M4 等）请下载 **`TungBox-0.5.0-macos-arm64.dmg`**\n   - Intel Mac 请下载 **`TungBox-0.5.0-macos-x86_64.dmg`**\n   - 系统要求：**macOS 13.0 及以上**\n2. **首次打开出现“无法验证开发者”或“已损坏”提示**（应用为本地 Ad-hoc 签名，未经 Apple 公证）：\n   - 先将 `TungBox.app` 拖入 `/Applications`（应用程序）文件夹。\n   - **方法一（推荐）**：尝试打开一次后，前往 **系统设置 → 隐私与安全性**，在底部找到 TungBox 提示并点击 **“仍要打开”**。\n   - **方法二（终端放行）**：如系统提示“已损坏，无法打开”，在终端执行以下命令移除隔离属性后重新打开：\n     ```bash\n     xattr -cr /Applications/TungBox.app\n     ```\n3. **验证安装包完整性（可选）**：\n   - 可下载对应的 `.dmg.sha256` 文件，在终端运行 `shasum -a 256 TungBox-0.5.0-macos-*.dmg` 比对校验和。\n4. **覆盖升级与 TUN 模式说明**：\n   - 覆盖安装前请先完全退出旧版 TungBox（菜单栏图标 → 退出）。\n   - 升级会保留原有订阅、规则集、自定义规则及本地 Core；内置官方 **sing-box 1.14.2** Core。\n   - 如此前启用了 TUN 模式，升级后首次开启 TUN 若系统提示更新后台服务或输入管理员密码，请按提示授权。\n",
+    "release_url": "https://github.com/tongfei11/TungBox/releases/tag/v0.6.0",
+    "changelog": "# TungBox 0.6.0\n\n编译版本：0369\n\n## 更新内容\n\n- **局域网共享**。同一网络的设备可通过 HTTP / SOCKS5 代理接入，支持账号密码认证。也可启用基于 TUN 的 IPv4 网关，在设备上设置网关和 DNS。两种共享方式互斥。\n- **设备与连接**。查看接入设备、在线状态和连接来源，按来源筛选连接。新增设备发现、端口与防火墙自检。\n- **自定义节点分组**。支持按关键词或正则表达式匹配节点，在分组内手动选择或自动测速选择，也可从菜单栏切换。\n- **界面调整**。更新主题配色、节点卡片、设置和菜单样式，修复重新打开控制台后状态标签高度变化的问题。\n- **网关异常处理**。网关配置失败时停止本次 TUN 启动并回滚，恢复转发或清理 NAT 规则失败时保留状态并重试。\n\n## 升级提示\n\n- 默认混合代理端口改为 `17890`，用户 Core 和 TUN Core 的控制端口分别改为 `19090`、`19091`。使用旧默认端口的外部工具需核对连接设置。\n- 使用网关前请按应用提示更新 TUN 服务。网关运行期间 Mac 需要保持联网，停用前请将接入设备的网关和 DNS 恢复为原设置。\n\n## 安装注意事项\n\n1. **选择安装包**。Apple 芯片 Mac 下载 `arm64` 版，Intel Mac 下载 `x86_64` 版。覆盖安装前，先从菜单栏退出旧版 TungBox。\n2. **安装并尝试打开**。打开 DMG，将 TungBox 拖入“应用程序”文件夹，再双击打开一次。\n3. **首次打开被拦截时**，如果 macOS 提示无法验证开发者，请先确认安装包来自 TungBox 官方发布页。前往 **系统设置 → 隐私与安全性**，向下滚动找到 TungBox，点击 **“仍要打开”**，再在弹窗中点击 **“打开”**。之后通常无需重复操作。\n",
     "downloads": [
       {
         "label": "macOS Apple 芯片 · DMG",
         "platform": "macOS",
         "portable": false,
-        "file": "TungBox-0.5.0-macos-arm64.dmg",
-        "size": 36412336,
-        "sha256": "8148052fa1b71e8047ed2b695888b9447732f5c6bb1c4d8dcd522f8d27446ef9",
-        "official": "https://github.com/tongfei11/TungBox/releases/download/v0.5.0/TungBox-0.5.0-macos-arm64.dmg",
+        "file": "TungBox-0.6.0-macos-arm64.dmg",
+        "size": 36697627,
+        "sha256": "767a8dfd9ff52cb1d69595b58e53e383bbe3fe54571363da9fa776e5f91dd31c",
+        "official": "https://github.com/tongfei11/TungBox/releases/download/v0.6.0/TungBox-0.6.0-macos-arm64.dmg",
         "mirrors": []
       },
       {
         "label": "macOS Intel · DMG",
         "platform": "macOS",
         "portable": false,
-        "file": "TungBox-0.5.0-macos-x86_64.dmg",
-        "size": 38827152,
-        "sha256": "1b809984413ea30928d4c2fd5922304d88e2c7f21e28e0f074c489951e34093f",
-        "official": "https://github.com/tongfei11/TungBox/releases/download/v0.5.0/TungBox-0.5.0-macos-x86_64.dmg",
+        "file": "TungBox-0.6.0-macos-x86_64.dmg",
+        "size": 39053251,
+        "sha256": "e1bfb78d7b5e920b2d2f382846980332cb18ea39e2bd5bb59f0e2294a229071a",
+        "official": "https://github.com/tongfei11/TungBox/releases/download/v0.6.0/TungBox-0.6.0-macos-x86_64.dmg",
         "mirrors": []
       }
     ],
