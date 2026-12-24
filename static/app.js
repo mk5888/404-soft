@@ -5,6 +5,18 @@
   // 字母图标配色
   $$(".icon.letter").forEach(el => el.style.setProperty("--h", el.dataset.hue));
 
+  // 回到顶部
+  const top = $("#toTop");
+  if (top) {
+    const f = () => { top.hidden = scrollY < 900; };
+    addEventListener("scroll", f, { passive: true }); f();
+    top.addEventListener("click", () => scrollTo({ top: 0, behavior: "smooth" }));
+  }
+
+  // 分类横条：当前分类滚到可见
+  const onNav = $(".nav a.on");
+  if (onNav && matchMedia("(max-width: 960px)").matches) onNav.parentNode.scrollLeft = onNav.offsetLeft - 20;
+
   // 深色模式
   $("#theme")?.addEventListener("click", () => {
     const root = document.documentElement;
