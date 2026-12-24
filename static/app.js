@@ -78,6 +78,7 @@
         a.appendChild(img); el.appendChild(a);
       } else if (c.type === "html") {
         el.innerHTML = c.html;
+        el.querySelectorAll("script").forEach(o => { const s = document.createElement("script"); if (o.src) s.src = o.src; else s.textContent = o.textContent; o.replaceWith(s); });
       } else if (c.type === "adsense") {
         if (!adsense) {
           const s = document.createElement("script");
