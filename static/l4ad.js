@@ -1,0 +1,51 @@
+/* life404 推广卡片（数据内嵌版，单文件即可用）*/window.L4_ADS={"updated":"2026-12-24","note":"价格取自 hei5.life404.cc 2026-12-24 核实数据，促销变动请改这里；url 均为自有推广链接，勿改 aff/ref 参数；每条有 url（直达推广链接）与 hei5（引流到优惠雷达对应分类）两种落地页","ads":[{"id":"racknerd-1g","group":"vps","brand":"RackNerd","color":"#1f6feb","title":"1GB KVM 年付 VPS","price":"$21.99/年","sub":"续费同价 · 多机房 · 老牌稳定","cta":"去开机","url":"https://my.racknerd.com/aff.php?aff=4338&pid=952","weight":3,"hei5":"https://hei5.life404.cc/?cat=VPS&q=RackNerd"},{"id":"racknerd-2g","group":"vps","brand":"RackNerd","color":"#1f6feb","title":"2GB KVM 年付 VPS","price":"$35.99/年","sub":"续费同价 · 建站代理都够用","cta":"去开机","url":"https://my.racknerd.com/aff.php?aff=4338&pid=953","weight":2,"hei5":"https://hei5.life404.cc/?cat=VPS&q=RackNerd"},{"id":"dmit","group":"vps","brand":"DMIT","color":"#0b7a75","title":"香港 / 洛杉矶 CN2 GIA 精品线路","price":"高端线路","sub":"国内直连低延迟 · 适合要求稳定的站点","cta":"看套餐","url":"https://www.dmit.io/aff.php?aff=31213","weight":2,"hei5":"https://hei5.life404.cc/?cat=VPS&q=DMIT"},{"id":"bwh-giae","group":"vps","brand":"搬瓦工","color":"#c0392b","title":"CN2 GIA-E 40G 精品网","price":"$89.99/季","sub":"三网 CN2 GIA · 可换机房","cta":"去购买","url":"https://bandwagonhost.com/aff.php?aff=42297&pid=88","weight":2,"hei5":"https://hei5.life404.cc/?cat=VPS&q=%E6%90%AC%E7%93%A6%E5%B7%A5"},{"id":"cloudcone-xmas","group":"vps","brand":"CloudCone","color":"#5b4bdb","title":"圣诞纯 SSD VPS 2C/1G/20G","price":"$15.99/年起","sub":"4TB 流量 · 续费同价 · 售完即止","cta":"抢购","url":"https://app.cloudcone.com/vps/557/create?token=xmas26-ssd-vps-1&ref=14968","weight":2,"hei5":"https://hei5.life404.cc/?cat=VPS&q=CloudCone"},{"id":"serverhost-1g","group":"vps","brand":"ServerHost","color":"#e67e22","title":"圣诞 Linux KVM 1GB","price":"$12.88/年","sub":"原价 $60/年 · 结账手动填码","code":"BOX1GBLX","cta":"去开机","url":"https://vpshostingservice.co/aff.php?aff=2463&pid=94","weight":2,"hei5":"https://hei5.life404.cc/?cat=VPS&q=ServerHost"},{"id":"666clouds","group":"vps","brand":"六六云","color":"#d35400","title":"美国三网 CN2 GIA / 4837 优化","price":"¥50/月起","sub":"年付 7 折码 year30off","code":"year30off","cta":"看套餐","url":"https://666clouds.com/aff.php?aff=3161&pid=193","weight":1,"hei5":"https://hei5.life404.cc/?cat=VPS&q=%E5%85%AD%E5%85%AD%E4%BA%91"},{"id":"vultr","group":"vps","brand":"Vultr","color":"#007bfc","title":"新用户送 $300 试用额度","price":"送 $300","sub":"全球 30+ 机房 · 按小时计费","cta":"免费领取","url":"https://www.vultr.com/?ref=9939411-9J","weight":2,"hei5":"https://hei5.life404.cc/?cat=VPS&q=Vultr"},{"id":"digitalocean","group":"vps","brand":"DigitalOcean","color":"#0069ff","title":"Droplet 云服务器","price":"$4/月起","sub":"按秒计费 · 开发者友好","cta":"注册","url":"https://m.do.co/c/36436c456837","weight":1,"hei5":"https://hei5.life404.cc/?cat=VPS&q=DigitalOcean"},{"id":"saily","group":"esim","brand":"Saily","color":"#111111","title":"美国 +1 号码 eSIM","price":"$11.88/年","sub":"用邀请码首单再减 $5","code":"WORKER5688","cta":"领取优惠","url":"https://saily.onelink.me/5Txv/WORKER5688","weight":4,"hei5":"https://hei5.life404.cc/?cat=eSIM&q=Saily"},{"id":"roamless","group":"esim","brand":"Roamless","color":"#6c2bd9","title":"全球通用 eSIM","price":"送 $10","sub":"首次充值送 US$10","code":"ESIMERKS7","cta":"领取","url":"https://app.goroamless.com/OOq0?c=Default%20In-App%20Invite&af_referrer_uid=1795828903225-","weight":1,"hei5":"https://hei5.life404.cc/?cat=eSIM&q=Roamless"},{"id":"bnesim","group":"esim","brand":"BNESIM","color":"#00a19a","title":"全球 eSIM 全场立减","price":"减 €3","sub":"注册填码即减","code":"XI4CHVCZ","cta":"领取","url":"https://apps.bnesim.com/?esim_app=1","weight":1,"hei5":"https://hei5.life404.cc/?cat=eSIM&q=BNESIM"},{"id":"redteago","group":"esim","brand":"RedteaGO","color":"#e4002b","title":"出境流量 eSIM","price":"送 $3","sub":"注册填码送 US$3 余额","code":"SAYK0011","cta":"领取","url":"https://redteago.com/","weight":1,"hei5":"https://hei5.life404.cc/?cat=eSIM&q=RedteaGO"},{"id":"hei5-radar","group":"hei5","brand":"优惠雷达 · 生活404","color":"#ff7c00","title":"VPS / AI 订阅 / eSIM 好价每天更新","price":"60+ 条","sub":"只收官方可核实的优惠 · 过期自动下架","cta":"去看看","url":"https://hei5.life404.cc/","hei5":"https://hei5.life404.cc/","weight":3},{"id":"hei5-vps","group":"hei5","brand":"优惠雷达 · VPS","color":"#ff7c00","title":"年付十几刀起的 VPS 合集","price":"$12.88/年起","sub":"RackNerd、搬瓦工、DMIT、CloudCone…","cta":"看 VPS","url":"https://hei5.life404.cc/vps/","hei5":"https://hei5.life404.cc/vps/","weight":2},{"id":"hei5-esim","group":"hei5","brand":"优惠雷达 · eSIM","color":"#ff7c00","title":"出境 / 回国免翻 eSIM 合集","price":"送 $3–$10","sub":"Saily 美国号、中港澳大流量卡","cta":"看 eSIM","url":"https://hei5.life404.cc/esim/","hei5":"https://hei5.life404.cc/esim/","weight":2}]};
+/* life404 推广卡片 v1 · 2026-12-24
+   用法：<div class="l4-ad" data-group="vps|esim|all" data-size="card|300x250|728x90|320x100" data-id="可选,指定某条" data-mode="aff|hei5"></div>
+   data-mode=aff 直达推广链接（返佣）；hei5 引流到优惠雷达对应分类；data-group=hei5 为优惠雷达自家卡片。
+         <script src="/ad.js" data-src="/ads.json" defer></script>
+   无依赖、自动深浅色、rel=sponsored、带“推广”标识。 */
+(function(){
+  if(window.__l4ad){window.__l4ad();return}
+  var me=document.currentScript, SRC=(me&&me.getAttribute('data-src'))||'ads.json';
+  var CSS='.l4a{--bg:#fff;--fg:#1d1b18;--mu:#6b6660;--ln:#e6e0d6;box-sizing:border-box;display:flex;position:relative;overflow:hidden;font:14px/1.4 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--fg);border:1px solid var(--ln);border-radius:12px;text-decoration:none;transition:transform .15s,box-shadow .15s}'+
+  '.l4a:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,.08)}'+
+  '@media(prefers-color-scheme:dark){.l4a{--bg:#1c1d20;--fg:#ececec;--mu:#9a9a9a;--ln:#2e3034}}'+
+  '.l4a *{box-sizing:border-box}.l4a .bar{width:6px;flex:none;background:var(--c)}.l4a .in{flex:1;min-width:0;padding:12px 14px;display:flex;gap:10px}'+
+  '.l4a .bd{font-weight:700;font-size:12px;color:var(--c);letter-spacing:.02em}.l4a .tt{font-weight:600;font-size:15px;margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}'+
+  '.l4a .sb{color:var(--mu);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.l4a .pr{font-weight:800;font-size:18px;color:var(--c);white-space:nowrap}'+
+  '.l4a .cd{display:inline-block;margin-top:4px;font:12px ui-monospace,Menlo,monospace;border:1px dashed var(--c);color:var(--c);padding:1px 6px;border-radius:6px;cursor:copy}'+
+  '.l4a .bt{align-self:center;flex:none;background:var(--c);color:#fff;font-weight:600;font-size:13px;padding:7px 12px;border-radius:999px;white-space:nowrap}'+
+  '.l4a .tg{position:absolute;top:4px;right:8px;font-size:10px;color:var(--mu);opacity:.8}'+
+  '.l4a.s-card{width:100%;max-width:520px}.l4a.s-card .in{align-items:center}.l4a.s-card .tx{flex:1;min-width:0}.l4a.s-card .rt{text-align:right}'+
+  '.l4a.s-300x250{width:300px;height:250px;flex-direction:column}.l4a.s-300x250 .bar{width:100%;height:6px}.l4a.s-300x250 .in{flex-direction:column;padding:18px;justify-content:space-between}.l4a.s-300x250 .tt{white-space:normal;font-size:17px}.l4a.s-300x250 .pr{font-size:26px}.l4a.s-300x250 .bt{align-self:stretch;text-align:center;padding:10px}'+
+  '.l4a.s-728x90{width:100%;max-width:728px;height:90px}.l4a.s-728x90 .in{align-items:center;gap:18px}.l4a.s-728x90 .tx{flex:1;min-width:0}'+
+  '.l4a.s-320x100{width:100%;max-width:320px;height:100px}.l4a.s-320x100 .in{align-items:center;padding:10px 12px}.l4a.s-320x100 .tx{flex:1;min-width:0}.l4a.s-320x100 .sb{display:none}.l4a.s-320x100 .pr{font-size:16px}.l4a.s-320x100 .bt{padding:6px 10px;font-size:12px}';
+  function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function pick(list,group,id){
+    if(id){for(var i=0;i<list.length;i++)if(list[i].id===id)return list[i]}
+    var L=list.filter(function(a){return group==='all'||!group||a.group===group});if(!L.length)return null;
+    var t=0;L.forEach(function(a){t+=a.weight||1});var r=Math.random()*t;
+    for(var j=0;j<L.length;j++){r-=L[j].weight||1;if(r<=0)return L[j]}return L[0]}
+  function render(el,a){
+    var size=el.getAttribute('data-size')||'card';
+    var mode=el.getAttribute('data-mode')||'aff', href=(mode==='hei5'&&a.hei5)?a.hei5:a.url, cta=(mode==='hei5'&&a.group!=='hei5')?'看更多优惠':(a.cta||'查看');
+    var code=a.code?'<span class="cd" title="点击复制" data-code="'+esc(a.code)+'">码 '+esc(a.code)+'</span>':'';
+    var h='<a class="l4a s-'+esc(size)+'" style="--c:'+esc(a.color)+'" href="'+esc(href)+'" target="_blank" rel="'+(href.indexOf('hei5.life404.cc')>-1?'noopener':'sponsored nofollow noopener')+'">'+
+      '<span class="bar"></span><span class="in">'+
+      (size==='300x250'
+        ?'<span><span class="bd">'+esc(a.brand)+'</span><div class="tt">'+esc(a.title)+'</div><div class="sb">'+esc(a.sub)+'</div>'+code+'</span><span class="pr">'+esc(a.price)+'</span><span class="bt">'+esc(a.cta||'查看')+' →</span>'
+        :'<span class="tx"><span class="bd">'+esc(a.brand)+'</span><div class="tt">'+esc(a.title)+'</div><div class="sb">'+esc(a.sub)+'</div></span><span class="rt"><div class="pr">'+esc(a.price)+'</div>'+code+'</span><span class="bt">'+esc(cta)+'</span>')+
+      '</span>'+(href.indexOf('hei5.life404.cc')>-1?'':'<span class="tg">推广</span>')+'</a>';
+    el.innerHTML=h;
+    var c=el.querySelector('.cd');if(c)c.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();
+      var v=c.getAttribute('data-code');(navigator.clipboard?navigator.clipboard.writeText(v):Promise.reject()).then(function(){c.textContent='已复制 ✓'},function(){c.textContent=v})});
+  }
+  function run(data){
+    var s=document.createElement('style');s.textContent=CSS;document.head.appendChild(s);
+    var scan=function(){document.querySelectorAll('.l4-ad:not([data-l4done])').forEach(function(el){el.setAttribute('data-l4done','1');var a=pick(data.ads,el.getAttribute('data-group')||'all',el.getAttribute('data-id'));if(a)render(el,a)})};
+    window.__l4ad=scan; scan();
+    if(window.MutationObserver)new MutationObserver(function(){scan()}).observe(document.body,{childList:true,subtree:true});
+  }
+  function go(){if(window.L4_ADS&&!(me&&me.getAttribute('data-src'))){run(window.L4_ADS);return}fetch(SRC,{cache:'no-cache'}).then(function(r){return r.json()}).then(run).catch(function(){})}
+  document.readyState==='loading'?document.addEventListener('DOMContentLoaded',go):go();
+})();
