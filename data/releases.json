@@ -2483,20 +2483,20 @@
     "source": "winget"
   },
   "playnite": {
-    "version": "10.67",
-    "released": "2026-12-09",
+    "version": "10.68",
+    "released": "2026-12-24",
     "verified": "2026-12-24",
-    "release_url": "https://github.com/JosefNemec/Playnite/releases/tag/10.67",
-    "changelog": "Fixed:\r\n\r\n* Automatic backup doesn't automatically create backup folder if it doesn't exist \r\n* Playnite incorrectly regaining input focus even when in background during display settings change \r\n* Emulation database lookup failing on Turkish locale (by @irfankarabacak) \r\n* Updated Eden emulator profile (by @Lucide) \r\n* DOSBox-X emulator profile startup not working (by @jesper-soderlind) \r\n* Possible crash related to plugin web view use \r\n\r\nSDK:\r\n\r\n* Added `IsDisposed` property to `IWebView`\r\n",
+    "release_url": "https://github.com/JosefNemec/Playnite/releases/tag/10.68",
+    "changelog": "New:\r\n\r\n* Plugins failing to load because of Smart App Control are now reported with specific error message mentioning SAC \r\n* Folder scan dialog allows to rename entries before importing them \r\n\r\nFixed:\r\n\r\n* Updated web view dependency \r\n\r\nSDK:\r\n\r\n* protobuf-net.dll is no longer stripped when using Toolbox to package plugins \r\n",
     "downloads": [
       {
         "label": "Windows · 绿色版 7z",
         "platform": "Windows",
         "portable": true,
-        "file": "10.67.7z",
-        "size": 138728645,
-        "sha256": "d92495a3ab665b0d2268329bb5524320f8c4c82e5dda823ead6d3d4743361071",
-        "official": "https://github.com/JosefNemec/Playnite/releases/download/10.67/10.67.7z",
+        "file": "10.68.7z",
+        "size": 142699959,
+        "sha256": "c452afea2dfe5029ca65f9b81a18db2e2a7087c67031cd9df59e8a64f7eb4d10",
+        "official": "https://github.com/JosefNemec/Playnite/releases/download/10.68/10.68.7z",
         "mirrors": []
       }
     ],
@@ -5891,30 +5891,30 @@
     "mirrored": false
   },
   "clash-meta-android": {
-    "version": "2.11.38",
-    "released": "2026-12-12",
+    "version": "2.11.39",
+    "released": "2026-12-24",
     "verified": "2026-12-24",
-    "release_url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.38",
-    "changelog": "## What's Changed\n* Fix VPN hotspot routing with private-network bypass enabled. by @Raspberry-Monster in https://github.com/MetaCubeX/ClashMetaForAndroid/pull/864\n* Update Dependencies by @clash-meta-maintainer[bot] in https://github.com/MetaCubeX/ClashMetaForAndroid/pull/863\n\n## New Contributors\n* @Raspberry-Monster made their first contribution in https://github.com/MetaCubeX/ClashMetaForAndroid/pull/864\n\n**Full Changelog**: https://github.com/MetaCubeX/ClashMetaForAndroid/compare/v2.11.37...v2.11.38",
+    "release_url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.39",
+    "changelog": "## What's Changed\n* fix: retry scheduled profile update after a failure by @viktorvich in https://github.com/MetaCubeX/ClashMetaForAndroid/pull/894\n* Update Dependencies by @clash-meta-maintainer[bot] in https://github.com/MetaCubeX/ClashMetaForAndroid/pull/892\n\n## New Contributors\n* @viktorvich made their first contribution in https://github.com/MetaCubeX/ClashMetaForAndroid/pull/894\n\n**Full Changelog**: https://github.com/MetaCubeX/ClashMetaForAndroid/compare/v2.11.38...v2.11.39",
     "downloads": [
       {
         "label": "Android · 通用 APK",
         "platform": "Android",
         "portable": false,
-        "file": "cmfa-2.11.38-meta-universal-release.apk",
-        "size": 123124556,
-        "sha256": "197b331c0b15288e6cfc7515ed83c24863ff3b094e69a2c5942ef67016547a11",
-        "official": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-universal-release.apk",
+        "file": "cmfa-2.11.39-meta-universal-release.apk",
+        "size": 131599159,
+        "sha256": "a67c69c290692f3b9fb6e97671e8b61d0b7e31c8acdaccfcc038f3f077149149",
+        "official": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.39/cmfa-2.11.39-meta-universal-release.apk",
         "mirrors": []
       },
       {
         "label": "Android · arm64 APK",
         "platform": "Android",
         "portable": false,
-        "file": "cmfa-2.11.38-meta-arm64-v8a-release.apk",
-        "size": 47842472,
-        "sha256": "8bb175599698c65590a16f58a0398e9ceef7c356a9cc6ba6b75edca007ea72ca",
-        "official": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-arm64-v8a-release.apk",
+        "file": "cmfa-2.11.39-meta-arm64-v8a-release.apk",
+        "size": 50107935,
+        "sha256": "1c35ee84dde491883e0a9df8200bb76a29481156333c3328ebe3c7b26033736b",
+        "official": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.39/cmfa-2.11.39-meta-arm64-v8a-release.apk",
         "mirrors": []
       }
     ],
