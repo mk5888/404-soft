@@ -9015,5 +9015,135 @@
       }
     ],
     "mirrored": false
+  },
+  "nuclear": {
+    "version": "1.59.0",
+    "released": "2026-12-13",
+    "verified": "2026-12-26",
+    "release_url": "https://github.com/nukeop/nuclear/releases/tag/player%401.59.0",
+    "changelog": "## What's New in v1.59.0\n\n- **Feature**: Nuclear now prefetches streams for upcoming tracks in the queue. `Playback` - @nukeop\n\n> **macOS:** If the app won't open, run `sudo xattr -r -d com.apple.quarantine /Applications/Nuclear.app` in Terminal.\n",
+    "downloads": [
+      {
+        "label": "Windows x64 · 安装版",
+        "platform": "Windows",
+        "portable": false,
+        "file": "Nuclear_1.59.0_x64-setup.exe",
+        "size": 16355824,
+        "sha256": "c08190b9b8d80dc0fe1ad93b8a9251d99b4d033cd52dcd3b6300e26201c75f39",
+        "official": "https://github.com/nukeop/nuclear/releases/download/player%401.59.0/Nuclear_1.59.0_x64-setup.exe",
+        "mirrors": []
+      },
+      {
+        "label": "macOS Apple 芯片 · DMG",
+        "platform": "macOS",
+        "portable": false,
+        "file": "Nuclear_1.59.0_aarch64.dmg",
+        "size": 24083448,
+        "sha256": "2b51a57401538faa648d8a1efc061f919e03a1436d2f1573dd56c07e874e38c8",
+        "official": "https://github.com/nukeop/nuclear/releases/download/player%401.59.0/Nuclear_1.59.0_aarch64.dmg",
+        "mirrors": []
+      },
+      {
+        "label": "macOS Intel · DMG",
+        "platform": "macOS",
+        "portable": false,
+        "file": "Nuclear_1.59.0_x64.dmg",
+        "size": 25290258,
+        "sha256": "d7f9f841423cf24107231221fd6eb525e724f1c7ad8a20ee7808969d8b898aa7",
+        "official": "https://github.com/nukeop/nuclear/releases/download/player%401.59.0/Nuclear_1.59.0_x64.dmg",
+        "mirrors": []
+      },
+      {
+        "label": "Linux x64 · AppImage",
+        "platform": "Linux",
+        "portable": true,
+        "file": "Nuclear_1.59.0_amd64.AppImage",
+        "size": 158005752,
+        "sha256": "f8e8af562a1fa48e38f5448bc1eaf3d5fe327fba33088c35aca624a726a0570f",
+        "official": "https://github.com/nukeop/nuclear/releases/download/player%401.59.0/Nuclear_1.59.0_amd64.AppImage",
+        "mirrors": []
+      }
+    ],
+    "mirrored": false
+  },
+  "pixelorama": {
+    "version": "1.2.5",
+    "released": "2026-12-22",
+    "verified": "2026-12-26",
+    "release_url": "https://github.com/Orama-Interactive/Pixelorama/releases/tag/v1.2.5",
+    "changelog": "## [v1.2.5] - 2026-12-22\r\nThis update has been brought to you by the contributions of:\r\nFayez Akhtar ([@Variable-ind](https://github.com/Variable-ind)), [@zibetnu](https://github.com/zibetnu), [@vibrant-reindeer](https://github.com/vibrant-reindeer), [@Fran02X](https://github.com/Fran02X), [@KyleVilme](https://github.com/KyleVilme).\r\n\r\nBuilt using Godot 4.8.\r\n\r\n### Added\r\n- A \"Touch\" category has been added in the Preferences, allowing users to disable drawing with fingers and toggling certain touch gestures.\r\n- Added touch gestures for undo, redo, zen mode toggling and canvas rotation.\r\n- You can now hide tools from the Preferences.\r\n- Added a hide color picker shape button. If the color picker shape is hidden, double clicking on the left/right color buttons, brings back the color picker as a popup. This kind of brings back the old color picker workflow of the v0.x era. [#1686](https://github.com/Orama-Interactive/Pixelorama/pull/1686)\r\n- An alpha threshold layer effect has been added, which makes all pixels above an alpha threshold fully opaque, and below that threshold, fully transparent.\r\n- You can now search for fonts in the font option buttons, and separators have been added to better visually group loaded & system fonts.\r\n- Added CLI arguments to specify which tag and layer to export. [#1667](https://github.com/Orama-Interactive/Pixelorama/pull/1667)\r\n- Diagonal guides are now being saved in the pxo files. [#1676](https://github.com/Orama-Interactive/Pixelorama/pull/1676)\r\n- Added Unicode symbols next to the cursor position text. [#1657](https://github.com/Orama-Interactive/Pixelorama/pull/1657)\r\n- Icons have been added to some of the items in the top menus.\r\n\r\n### Changed\r\n- The offset of linked cels is now synced between them.\r\n- On Android drawing tablets, switching from a finger to a pen while drawing cancels the stroke.\r\n- The Intensity slider has been removed from the color picker, and the hex text field has been moved inside the Color options. [#1686](https://github.com/Orama-Interactive/Pixelorama/pull/1686)\r\n- Removed \"current frame\" label. It took too much space, but if there's demand for it we could re-introduce it with an icon instead of text. [#1686](https://github.com/Orama-Interactive/Pixelorama/pull/1686)\r\n- Added padding and removed the border from PopupMenus. [#1686](https://github.com/Orama-Interactive/Pixelorama/pull/1686)\r\n- Increased the color picker's minimum size. [#1686](https://github.com/Orama-Interactive/Pixelorama/pull/1686)\r\n- The text of ValueSliders should be properly centered now. [#1686](https://github.com/Orama-Interactive/Pixelorama/pull/1686)\r\n- The \"add palette\" button is now before the \"edit palette\" button. [#1686](https://github.com/Orama-Interactive/Pixelorama/pull/1686)\r\n- The palette selector button no longer expands indefinitely. [#1686](https://github.com/Orama-Interactive/Pixelorama/pull/1686)\r\n- Changed the layout of the image effect windows. The canvas preview is now on the left in order to take more space horizontally rather than vertically, and the UI elements (such as the sliders) no longer expand indefinitely as the window size increases. [#1686](https://github.com/Orama-Interactive/Pixelorama/pull/1686)\r\n- The UI elements of the Preferences no longer expand indefinitely as the window size increases. [#1686](https://github.com/Orama-Interactive/Pixelorama/pull/1686)\r\n\r\n### Fixed\r\n- The text tool is now working properly again. [#1661](https://github.com/Orama-Interactive/Pixelorama/pull/1661)\r\n- Fixed a crash when exporting once and then changing to a different tag to export again. [#1666](https://github.com/Orama-Interactive/Pixelorama/pull/1666)\r\n- Fixed offset related bugs with linked cels. [#1664](https://github.com/Orama-Interactive/Pixelorama/pull/1664)\r\n- Fixed vertical and horizontal guide having incorrect value on project load. [#1673](https://github.com/Orama-Interactive/Pixelorama/pull/1673)\r\n- Opening pxo files that use indexed mode from the previous stable version now works properly. [#1688](https://github.com/Orama-Interactive/Pixelorama/issues/1688)\r\n- Fixed creating new project from clipboard.\r\n- Fixed not being able to export pxo files with tilemap layers from the CLI.\r\n- Fixed projects being wrongly renamed after re-arranging the same project tab twice and making a change.\r\n- Fixed inverting selection right after selecting the \"select cel pixels\" option not working properly, if some of the cel image pixels have transparency.\r\n- Layer name inputs are now sanitized to avoid whitespaces, and layer numbering is incremented in a way that prevents duplicate name collisions in the timeline. [#1652](https://github.com/Orama-Interactive/Pixelorama/pull/1652)\r\n- Fixed Gaussian blur sampling pixels outside the selection. [#1669](https://github.com/Orama-Interactive/Pixelorama/pull/1669)\r\n- Fixed export dialog showing the wrong value when switching between files. [#1655](https://github.com/Orama-Interactive/Pixelorama/pull/1655)\r\n- Fixed non-JSON palette files not being imported. [#1682](https://github.com/Orama-Interactive/Pixelorama/pull/1682)\r\n- Panels introduced by extensions no longer break when resetting layout to default. [#1678](https://github.com/Orama-Interactive/Pixelorama/pull/1678)\r\n- Fixed DawnBringer 32 colors being slightly off. [#1680](https://github.com/Orama-Interactive/Pixelorama/pull/1680) \r\n- The alpha channel of the vanishing point colors is now shown correctly in preview. [#1677](https://github.com/Orama-Interactive/Pixelorama/pull/1677)\r\n- Fixed attribution label tooltips. [#1654](https://github.com/Orama-Interactive/Pixelorama/pull/1654)\r\n- Fixed toggling \"split layers\" in the Export dialog not updating the dimensions label.",
+    "downloads": [
+      {
+        "label": "Windows · 安装版",
+        "platform": "Windows",
+        "portable": false,
+        "file": "Pixelorama_v1.2.5_setup.exe",
+        "size": 81111545,
+        "sha256": "887be09b5701c67324815b1f52bc3d271c296b0ae05253c1a81c577efc72b130",
+        "official": "https://github.com/Orama-Interactive/Pixelorama/releases/download/v1.2.5/Pixelorama_v1.2.5_setup.exe",
+        "mirrors": []
+      },
+      {
+        "label": "Windows x64 · 便携版",
+        "platform": "Windows",
+        "portable": true,
+        "file": "Pixelorama-Windows-64bit.zip",
+        "size": 41470077,
+        "sha256": "23b7a783ebd51e3ff939ccebb6713dec2c649943493bb7650202e138d25285a6",
+        "official": "https://github.com/Orama-Interactive/Pixelorama/releases/download/v1.2.5/Pixelorama-Windows-64bit.zip",
+        "mirrors": []
+      },
+      {
+        "label": "macOS · DMG",
+        "platform": "macOS",
+        "portable": false,
+        "file": "Pixelorama-Mac.dmg",
+        "size": 69787580,
+        "sha256": "6273d571f03d9c05c0e8dc752ca8cd7cae24d2ab15ee6120d30e7670ca857b4c",
+        "official": "https://github.com/Orama-Interactive/Pixelorama/releases/download/v1.2.5/Pixelorama-Mac.dmg",
+        "mirrors": []
+      },
+      {
+        "label": "Linux x64 · 压缩包",
+        "platform": "Linux",
+        "portable": true,
+        "file": "Pixelorama-Linux-64bit.tar.gz",
+        "size": 34355110,
+        "sha256": "a0fa82eae95abdad19154acd37962590e65b1a425e1784e68aee843203faabc9",
+        "official": "https://github.com/Orama-Interactive/Pixelorama/releases/download/v1.2.5/Pixelorama-Linux-64bit.tar.gz",
+        "mirrors": []
+      },
+      {
+        "label": "Android · APK",
+        "platform": "Android",
+        "portable": false,
+        "file": "Pixelorama.apk",
+        "size": 158759232,
+        "sha256": "ae5d7926551f6aee78156375618309e3421e830aff29c49ca4de5b842ed0ef19",
+        "official": "https://github.com/Orama-Interactive/Pixelorama/releases/download/v1.2.5/Pixelorama.apk",
+        "mirrors": []
+      }
+    ],
+    "mirrored": false
+  },
+  "aegis-authenticator": {
+    "version": "3.4.3",
+    "released": "2026-09-06",
+    "verified": "2026-12-26",
+    "release_url": "https://github.com/beemdevelopment/Aegis/releases/tag/v3.4.3",
+    "changelog": "## New features\r\n\r\n* Support for importing encrypted Proton Authenticator exports\r\n\r\n## Fixed bugs\r\n\r\n* A maliciously crafted icon pack could overwrite Aegis' internal files if imported, including the vault file (thanks @GICodeWarrior for reporting this issue)\r\n",
+    "downloads": [
+      {
+        "label": "Android · APK",
+        "platform": "Android",
+        "portable": false,
+        "file": "aegis-v3.4.3.apk",
+        "size": 6881897,
+        "sha256": "fa091c91912c0d56ec3553394fac4158f9a9d178e93bcbb35419601d788cb528",
+        "official": "https://github.com/beemdevelopment/Aegis/releases/download/v3.4.3/aegis-v3.4.3.apk",
+        "mirrors": []
+      }
+    ],
+    "mirrored": false
   }
 }
