@@ -15475,5 +15475,164 @@
       ]
     },
     "icon": "/static/icons/mumble.png"
+  },
+  {
+    "slug": "nuclear",
+    "name": "Nuclear",
+    "abbr": "NU",
+    "category": "media",
+    "tags": [
+      "音乐播放器",
+      "流媒体聚合",
+      "开源"
+    ],
+    "summary": "开源的流媒体音乐播放器，聚合多个来源搜索播放，可替代 Spotify 等商业音乐客户端。",
+    "intro": "Nuclear 是一款跨平台的开源音乐播放器，从多个来源搜索并播放音乐，无需账号与广告，支持歌单、收藏与插件扩展。",
+    "features": [
+      "聚合多个音源搜索与播放",
+      "无需注册账号，没有广告",
+      "支持歌单、收藏与播放队列",
+      "插件机制可扩展音源与功能",
+      "Windows、macOS、Linux 全平台"
+    ],
+    "tips": [
+      "首次使用请先在设置里启用所需的音源插件，否则搜索可能没有结果。"
+    ],
+    "license": "AGPL-3.0",
+    "mirror_allowed": true,
+    "homepage": "https://nuclearplayer.com",
+    "source": {
+      "type": "github",
+      "repo": "nukeop/nuclear",
+      "assets": [
+        {
+          "match": "^Nuclear_[0-9.]+_x64-setup\\.exe$",
+          "label": "Windows x64 · 安装版",
+          "platform": "Windows",
+          "portable": false
+        },
+        {
+          "match": "^Nuclear_[0-9.]+_aarch64\\.dmg$",
+          "label": "macOS Apple 芯片 · DMG",
+          "platform": "macOS",
+          "portable": false
+        },
+        {
+          "match": "^Nuclear_[0-9.]+_x64\\.dmg$",
+          "label": "macOS Intel · DMG",
+          "platform": "macOS",
+          "portable": false
+        },
+        {
+          "match": "^Nuclear_[0-9.]+_amd64\\.AppImage$",
+          "label": "Linux x64 · AppImage",
+          "platform": "Linux",
+          "portable": true
+        }
+      ]
+    },
+    "icon": "/static/icons/nuclear.png"
+  },
+  {
+    "slug": "pixelorama",
+    "name": "Pixelorama",
+    "abbr": "PX",
+    "category": "graphics",
+    "tags": [
+      "像素画",
+      "动画",
+      "Aseprite 替代"
+    ],
+    "summary": "开源的像素画与精灵动画编辑器，可替代 Aseprite，免费使用。",
+    "intro": "Pixelorama 基于 Godot 引擎开发，面向像素画、精灵图与动画制作，提供图层、时间轴、调色板等专业功能，免费开源。",
+    "features": [
+      "图层、帧与时间轴动画编辑",
+      "多种像素绘制工具与对称绘图",
+      "调色板编辑与导入",
+      "可导出 PNG、GIF、精灵图集等格式",
+      "Windows、macOS、Linux、Android 均有版本"
+    ],
+    "tips": [
+      "Windows 可选便携 zip 解压即用，也可用安装版。"
+    ],
+    "license": "MIT",
+    "mirror_allowed": true,
+    "homepage": "https://www.pixelorama.org/",
+    "source": {
+      "type": "github",
+      "repo": "Orama-Interactive/Pixelorama",
+      "assets": [
+        {
+          "match": "^Pixelorama_v[0-9.]+_setup\\.exe$",
+          "label": "Windows · 安装版",
+          "platform": "Windows",
+          "portable": false
+        },
+        {
+          "match": "^Pixelorama-Windows-64bit\\.zip$",
+          "label": "Windows x64 · 便携版",
+          "platform": "Windows",
+          "portable": true
+        },
+        {
+          "match": "^Pixelorama-Mac\\.dmg$",
+          "label": "macOS · DMG",
+          "platform": "macOS",
+          "portable": false
+        },
+        {
+          "match": "^Pixelorama-Linux-64bit\\.tar\\.gz$",
+          "label": "Linux x64 · 压缩包",
+          "platform": "Linux",
+          "portable": true
+        },
+        {
+          "match": "^Pixelorama\\.apk$",
+          "label": "Android · APK",
+          "platform": "Android",
+          "portable": false
+        }
+      ]
+    },
+    "icon": "/static/icons/pixelorama.png"
+  },
+  {
+    "slug": "aegis-authenticator",
+    "name": "Aegis Authenticator",
+    "abbr": "AE",
+    "category": "android",
+    "tags": [
+      "两步验证",
+      "TOTP",
+      "开源"
+    ],
+    "summary": "开源的 Android 两步验证器，可替代 Google Authenticator，支持加密备份。",
+    "intro": "Aegis Authenticator 是免费开源的 Android 两步验证（2FA）应用，支持 TOTP 与 HOTP，令牌库加密保存，并可导入导出多种验证器的数据。",
+    "features": [
+      "支持 TOTP、HOTP 令牌",
+      "令牌库加密存储，可用密码或生物识别解锁",
+      "加密备份与恢复",
+      "可从 Google Authenticator 等应用导入",
+      "无广告、无需联网"
+    ],
+    "tips": [
+      "务必开启加密并定期导出备份，换手机时才能恢复令牌。"
+    ],
+    "license": "GPL-3.0",
+    "mirror_allowed": true,
+    "homepage": "https://getaegis.app",
+    "source": {
+      "type": "github",
+      "repo": "beemdevelopment/Aegis",
+      "assets": [
+        {
+          "match": "^aegis-v[0-9.]+\\.apk$",
+          "label": "Android · APK",
+          "platform": "Android",
+          "portable": false
+        }
+      ]
+    },
+    "icon": "/static/icons/aegis-authenticator.png"
   }
 ]
