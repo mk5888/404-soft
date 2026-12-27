@@ -7497,20 +7497,20 @@
     "mirrored": false
   },
   "stats": {
-    "version": "3.1.5",
-    "released": "2026-12-20",
+    "version": "3.1.6",
+    "released": "2026-12-27",
     "verified": "2026-12-27",
-    "release_url": "https://github.com/exelban/stats/releases/tag/v3.1.5",
-    "changelog": "## Bug fixes\r\n- fix: hid the uninstall button when the fan helper is missing (#3811)\r\n- fix: replaced global keyboard monitoring with RegisterEventHotKey\r\n- fix: fixed memory usage calculation for top processes in the RAM module (#3809)\r\n- fix: fixed APFS Fusion Drive I/O showing zero by combining activity from all storage drivers (#3808)\r\n\r\n## New features\r\n- feat: added persistent history with selectable time ranges to the preview (#1194)\r\n- feat: unified process execution and cleaned up top process readers across modules (#3793)\r\n\r\n## Localization\r\n- lang: removed unused translations\r\n- lang: added missing translations",
+    "release_url": "https://github.com/exelban/stats/releases/tag/v3.1.6",
+    "changelog": "## Bug fixes\r\n- fix: fixed Remote reconnection state and popup open\r\n- fix: fixed Network popup ignoring fixed scale changes (#3832)\r\n- fix: fixed reverse order for the main Disk chart (#3834)\r\n- fix: fixed overlapping variables in the text widget (#3831)\r\n- fix: restored Read and Write columns in the Disk popup (#3828)\r\n- fix: fixed leaking pipe handles in process readers (#3827)\r\n- fix: fixed missing time format setting for Battery details (#3826)\r\n- fix: fixed missing top processes in the Battery popup (#3825)\r\n- fix: fixed frozen Sensors readings in the combined popup (#3818)\r\n\r\n## New features\r\n- feat: added Preview to the Sensors module\r\n- feat: added a global option to keep threshold notifications after recovery (#3816)\r\n- feat: switched the default Network connectivity check to HTTP (#3791)\r\n\r\n## Localization\r\n- lang: added Belarusian translation (#3803)\r\n- lang: improved Korean translation (#3836)\r\n- lang: clarified the Simplified Chinese uptime label (#3835)",
     "downloads": [
       {
         "label": "macOS · DMG",
         "platform": "macOS",
         "portable": false,
         "file": "Stats.dmg",
-        "size": 8888133,
-        "sha256": "b4fb5f7a64ecb3e990d7b3158eb274acd113f0644c81babbb596b3a371cd6990",
-        "official": "https://github.com/exelban/stats/releases/download/v3.1.5/Stats.dmg",
+        "size": 9013507,
+        "sha256": "a6de60051f0d17b01f270c7813c9f2e79942e1dbf272b67c7a2504ba5dfd7026",
+        "official": "https://github.com/exelban/stats/releases/download/v3.1.6/Stats.dmg",
         "mirrors": []
       }
     ],
