@@ -790,7 +790,7 @@
   "edge": {
     "version": "159.0.4402.70",
     "released": "",
-    "verified": "2026-12-27",
+    "verified": "2026-12-28",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/Edge/159.0.4402.70",
     "changelog": "",
     "downloads": [
@@ -984,7 +984,7 @@
   "baidu-netdisk": {
     "version": "8.11.7",
     "released": "2026-12-20",
-    "verified": "2026-12-27",
+    "verified": "2026-12-28",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Baidu/BaiduNetdisk/8.11.7",
     "changelog": "",
     "downloads": [
@@ -1107,7 +1107,7 @@
   "parsec": {
     "version": "150.104.1.0",
     "released": "",
-    "verified": "2026-12-27",
+    "verified": "2026-12-28",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Parsec/Parsec/150.104.1.0",
     "changelog": "",
     "downloads": [
@@ -1170,7 +1170,7 @@
   "hwinfo": {
     "version": "8.70",
     "released": "2026-12-22",
-    "verified": "2026-12-27",
+    "verified": "2026-12-28",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/r/REALiX/HWiNFO/8.70",
     "changelog": "",
     "downloads": [
@@ -1345,7 +1345,7 @@
   "bandizip": {
     "version": "8.03",
     "released": "2026-12-20",
-    "verified": "2026-12-27",
+    "verified": "2026-12-28",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Bandisoft/Bandizip/8.03",
     "changelog": "",
     "downloads": [
@@ -1407,7 +1407,7 @@
   "bcuninstaller": {
     "version": "6.3.0.0",
     "released": "2026-09-07",
-    "verified": "2026-12-27",
+    "verified": "2026-12-28",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/Klocman/BulkCrapUninstaller/6.3.0.0",
     "changelog": "",
     "downloads": [
@@ -1540,7 +1540,7 @@
   "veracrypt": {
     "version": "1.26.31",
     "released": "2026-11-02",
-    "verified": "2026-12-27",
+    "verified": "2026-12-28",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/IDRIX/VeraCrypt/1.26.31",
     "changelog": "",
     "downloads": [
@@ -1603,7 +1603,7 @@
   "vlc": {
     "version": "3.0.24",
     "released": "2026-09-21",
-    "verified": "2026-12-27",
+    "verified": "2026-12-28",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/v/VideoLAN/VLC/3.0.24",
     "changelog": "",
     "downloads": [
@@ -1695,7 +1695,7 @@
   "netease-music": {
     "version": "3.1.46.205697",
     "released": "",
-    "verified": "2026-12-27",
+    "verified": "2026-12-28",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/NetEase/CloudMusic/3.1.46.205697",
     "changelog": "",
     "downloads": [
@@ -1716,7 +1716,7 @@
   "qq-music": {
     "version": "22.22",
     "released": "",
-    "verified": "2026-12-27",
+    "verified": "2026-12-28",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/QQMusic/22.22",
     "changelog": "【播放器】新增 AI 特效播放器\n【皮肤中心】个性主题增加特效广场",
     "downloads": [
@@ -2587,7 +2587,7 @@
   "sogou-input": {
     "version": "16.11.0.6387",
     "released": "2026-11-26",
-    "verified": "2026-12-27",
+    "verified": "2026-12-28",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Sogou/SogouInput/16.11.0.6387",
     "changelog": "",
     "downloads": [
@@ -4976,7 +4976,7 @@
   "retroarch": {
     "version": "1.22.2",
     "released": "",
-    "verified": "2026-12-27",
+    "verified": "2026-12-28",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/l/Libretro/RetroArch/1.22.2",
     "changelog": "",
     "downloads": [
@@ -5572,7 +5572,7 @@
   "google-japanese-input": {
     "version": "3.35.6350.0",
     "released": "2026-11-02",
-    "verified": "2026-12-27",
+    "verified": "2026-12-28",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/JapaneseIME/3.35.6350.0",
     "changelog": "",
     "downloads": [
@@ -6151,50 +6151,50 @@
     "mirrored": false
   },
   "sing-box": {
-    "version": "1.14.11",
-    "released": "2026-12-23",
+    "version": "1.14.12",
+    "released": "2026-12-28",
     "verified": "2026-12-28",
-    "release_url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.11",
+    "release_url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.12",
     "changelog": "## :memo: Release Notes\n\n* Fixes and improvements\n",
     "downloads": [
       {
         "label": "Windows x64 · 图形客户端 SFW",
         "platform": "Windows",
         "portable": false,
-        "file": "SFW-1.14.11-x64.exe",
-        "size": 132413456,
-        "sha256": "d40caf4c618223e154386027fa8ad7ba66c4ce0ec80d1cdc8fa0c9782f2f32bf",
-        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.11/SFW-1.14.11-x64.exe",
+        "file": "SFW-1.14.12-x64.exe",
+        "size": 132423080,
+        "sha256": "815a82d61e2bbf190203854c95036c508c36d7223bed5d0d44172096d5973620",
+        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/SFW-1.14.12-x64.exe",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 命令行 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "sing-box-1.14.11-windows-amd64.zip",
-        "size": 31399608,
-        "sha256": "8cccfc8e6c8f1fe5c52095f62140b86c0b507a94b94010db4281b7dec7c27405",
-        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.11/sing-box-1.14.11-windows-amd64.zip",
+        "file": "sing-box-1.14.12-windows-amd64.zip",
+        "size": 31405525,
+        "sha256": "9ac21f14aa2b5e7c9f93109959403fcdbce16932af774e134c34f0ee0da89a47",
+        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/sing-box-1.14.12-windows-amd64.zip",
         "mirrors": []
       },
       {
         "label": "Android · SFA 通用 APK",
         "platform": "Android",
         "portable": false,
-        "file": "SFA-1.14.11-universal.apk",
-        "size": 130553253,
-        "sha256": "e1941799fbb81df54fb20f4feb625997032c6bed3355753c9666d35278efb3a2",
-        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.11/SFA-1.14.11-universal.apk",
+        "file": "SFA-1.14.12-universal.apk",
+        "size": 130554985,
+        "sha256": "58f69f0ee8bc638b5fea0e480f24a4c1da12016781b8a6f64079b334bd90e635",
+        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/SFA-1.14.12-universal.apk",
         "mirrors": []
       },
       {
         "label": "macOS · 图形客户端 SFM（通用 PKG）",
         "platform": "macOS",
         "portable": false,
-        "file": "SFM-1.14.11-Universal.pkg",
-        "size": 104592637,
-        "sha256": "7fe1bd5bd3e535b3479a86fe6ed9b773dfe8c35cf7929ae8784351a9b06d10f8",
-        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.11/SFM-1.14.11-Universal.pkg",
+        "file": "SFM-1.14.12-Universal.pkg",
+        "size": 104586556,
+        "sha256": "4c5d2ee37104ddc9f7927db04fce4c18240904a8d49c00f85b839d720378e4a1",
+        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/SFM-1.14.12-Universal.pkg",
         "mirrors": []
       }
     ],
@@ -7037,7 +7037,7 @@
   "wireguard": {
     "version": "1.1.1",
     "released": "2026-09-20",
-    "verified": "2026-12-27",
+    "verified": "2026-12-28",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/w/WireGuard/WireGuard/1.1.1",
     "changelog": "",
     "downloads": [
@@ -7272,7 +7272,7 @@
   "element": {
     "version": "1.12.38",
     "released": "2026-12-17",
-    "verified": "2026-12-27",
+    "verified": "2026-12-28",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/Element/Element/1.12.38",
     "changelog": "",
     "downloads": [
