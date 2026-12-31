@@ -1672,20 +1672,20 @@
     "mirrored": false
   },
   "foobar2000": {
-    "version": "2.26.5",
-    "released": "2026-12-22",
+    "version": "2.26.6",
+    "released": "2026-12-31",
     "verified": "2026-12-31",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/PeterPawlowski/foobar2000/2.26.5",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/PeterPawlowski/foobar2000/2.26.6",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "foobar2000-x64_v2.26.5.exe",
+        "file": "foobar2000-x64_v2.26.6.exe",
         "size": null,
-        "sha256": "96a88d75997dc5649e5396d14c314c2462d9df518c00334ba8b39aaaf2bd7d7d",
-        "official": "https://www.foobar2000.org/files/foobar2000-x64_v2.26.5.exe",
+        "sha256": "28c49bcb26dd4ade3d25252837fe1cb8e91a47dc765fa4465df9a89382adcd31",
+        "official": "https://www.foobar2000.org/files/foobar2000-x64_v2.26.6.exe",
         "mirrors": []
       }
     ],
@@ -4188,20 +4188,20 @@
     "mirrored": false
   },
   "rainmeter": {
-    "version": "5.0.3.5430",
-    "released": "2026-12-28",
+    "version": "5.0.4.5450",
+    "released": "2026-12-31",
     "verified": "2026-12-31",
-    "release_url": "https://github.com/rainmeter/rainmeter/releases/tag/v5.0.3.5430",
-    "changelog": "December 28, 2026 release of Rainmeter 5.0.3\r\n\r\n[Release Notes](https://www.rainmeter.net/changes-5.0/) · [Version History](https://docs.rainmeter.net/history/) · [Manual](https://docs.rainmeter.net/manual/)\r\n\r\n**Rainmeter 5.0 requires Windows 11 or 64-bit Windows 10 version 1903+.** For older versions of Windows or 32-bit Windows, [download Rainmeter 4.5.28](https://www.rainmeter.net/legacy/).",
+    "release_url": "https://github.com/rainmeter/rainmeter/releases/tag/v5.0.4.5450",
+    "changelog": "[Version History](https://docs.rainmeter.net/history/) · [Release Notes](https://www.rainmeter.net/changes-5.0/) · [Manual](https://docs.rainmeter.net/manual/)\r\n\r\n**Rainmeter 5.0 requires Windows 11 or 64-bit Windows 10 version 1903+.** For older versions of Windows or 32-bit Windows, [download Rainmeter 4.5.28](https://www.rainmeter.net/legacy/).",
     "downloads": [
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Rainmeter-5.0.3.exe",
-        "size": 1595664,
-        "sha256": "345e43af764ce81d743894d0e9f6e618810cf4cd4b3879ec44f77268e7b42a5f",
-        "official": "https://github.com/rainmeter/rainmeter/releases/download/v5.0.3.5430/Rainmeter-5.0.3.exe",
+        "file": "Rainmeter-5.0.4.exe",
+        "size": 1597704,
+        "sha256": "6dcc250db7574573df73db71b90a003868b0ea9ece03cb70d803e1d7be19b012",
+        "official": "https://github.com/rainmeter/rainmeter/releases/download/v5.0.4.5450/Rainmeter-5.0.4.exe",
         "mirrors": []
       }
     ],
