@@ -3606,30 +3606,30 @@
     "mirrored": false
   },
   "trilium": {
-    "version": "0.109.0",
-    "released": "2026-12-25",
+    "version": "0.109.1",
+    "released": "2026-12-31",
     "verified": "2026-12-31",
-    "release_url": "https://github.com/TriliumNext/Trilium/releases/tag/v0.109.0",
-    "changelog": "# v0.109.0\n> [!NOTE]\n> If you enjoyed this release, consider showing a token of appreciation by:\n> \n> *   Pressing the “Star” button on [GitHub](https://github.com/TriliumNext/Trilium) (top-right).\n> *   Considering a one-time or recurrent donation to the [lead developer](https://github.com/eliandoran) via [GitHub Sponsors](https://github.com/sponsors/eliandoran) or [PayPal](https://paypal.me/eliandoran).\n\n> [!WARNING]\n> **Docker users: check your volume path before pulling this image.** If your volume is mounted at `/home/node/.local/share/trilium-data` and you have run v0.106 to v0.108, those versions did not use your volume: they stored the notes you wrote since that upgrade inside the container, and pulling a new image deletes them. Before pulling, stop the container (without removing it) and copy its whole data directory out with `docker stop <container>` and `docker cp <container>:/home/node/trilium-data ./trilium-data-recent`, then change the path after the colon in your volume mount to `/home/node/trilium-data`. Since v0.108.1, Trilium refuses to start when your notes are at the old path and there are none at the new one, instead of opening an empty document.\n\nYou can now manage tasks in Trilium, set reminders on your notes and get notifications. The new Task List collection, in beta, groups tasks by due date or by priority, and tasks can repeat. Trilium shows a notification for a reminder or a task that is due, and can also forward it by email or to your phone.\n\nCode blocks in text notes have the color schemes and code folding of code notes, and syntax highlighting for 48 more languages. Canvas notes have a new toolbar, which also fits on phones, and large note maps are much faster.\n\nFor e-paper screens, a new E-ink mode shows a plain white theme without animations. On Onyx Boox tablets, writing by hand has as little delay as in the tablet's own notes app. You can also import your notes from Samsung Notes, including the handwritten ones, and link to a note from other applications on the desktop.\n\nThis release also has many security fixes, in sync, sign-in, shared pages and the display of notes that come from others. Updating is recommended for everyone.\n\n## 💡 Key highlights\n\n### Notifications\n\nTrilium now has [notifications](https://docs.triliumnotes.org/user-guide/concepts/notifications), listed under a bell in the tab bar, or in the launch bar on a phone. They come from Trilium and from your scripts, and sync between your devices. Clicking one opens its note.\n\nImportant notifications can be forwarded by email, to a webhook (such as a push service for your phone) or to a script. Forwarding is set up on the new _Notifications_ page of the settings.\n\n### Reminders\n\nYou can now set [reminders](https://docs.triliumnotes.org/user-guide/concepts/notifications/reminders) on any note, with _Set reminder..._ in the note menu. Calendar events can have reminders before they start or when they end. Reminders can repeat.\n\nA reminder shows a notification that you can snooze or dismiss, and that can be forwarded to your phone. _Reminders_ in the global menu lists the reminders of all your notes.\n\nReminders also work offline. Dismissing or snoozing one on a device does the same on the others after a sync.\n\n### Import from Samsung Notes\n\nNotes saved from Samsung Notes as `.sdocx` files can now be [imported](https://docs.triliumnotes.org/user-guide/concepts/import-export/import-from-apps/samsung-notes), one at a time or many at once. Typed notes become text notes with their formatting, images and voice recordings. Notes with handwriting become handwriting notes, with their strokes and the PDF pages they were written on.\n\n### E-ink screens and Boox tablets\n\nThe [Appearance settings](https://docs.triliumnotes.org/user-guide/concepts/themes) have a new _E-ink mode_, with a plain white theme, black edges, and no animations or shadows. The setting applies only to the current device.\n\nOn Onyx Boox tablets, the mobile app turns this mode on by default. Writing in a [handwriting note](https://docs.triliumnotes.org/user-guide/note-types/handwriting) has as little delay as in the tablet's own notes app, and the page-turn buttons change the page of the note.\n\n### Links to notes from other applications\n\nThe desktop application now opens [`trilium://` links](https://docs.triliumnotes.org/user-guide/advanced-usage/app-links), so you can link to a note from other applications, such as a task manager or an email. To get a link, select _Copy link to note_ in the note menu, in a tab's menu or in the note tree.\n\nLinks can also open a search, today's journal note, or a place inside a note, such as a heading or a PDF page.\n\n### Task List (beta)\n\n[Task List](https://docs.triliumnotes.org/user-guide/collections/task-list) is a new collection that shows its notes as a list of tasks, grouped by due date or by priority. Each task is a note, so it can contain text, links and attachments. You can edit it in a pane beside the list.\n\nTasks can repeat, for example every Tuesday and Friday. Trilium shows a notification when a task is due. You can also switch an existing collection or a saved search to a task list.\n\n### New code blocks\n\n[Code blocks](https://docs.triliumnotes.org/user-guide/note-types/text/developer-formatting/code-blocks) in text notes now use the same editor as code notes, with its color schemes and code folding. They support syntax highlighting for 48 more languages, and editing large blocks is faster.\n\n![A JavaScript code block with line numbers, a fold arrow and the name of its language](https://raw.githubusercontent.com/TriliumNext/Trilium/37a65b59d5e2e6f8f1c2353895fc8dd8bad43311/docs/User%20Guide/User%20Guide/Note%20Types/Text/Developer-specific%20formatting/Code%20blocks_image.png)\n\nWord wrap, line numbers and tab width can be set for each block. A block can also be made read-only, or shown in a resizable box beside the text.\n\nThis was previously an experimental feature called _Extended code blocks_.\n\n#",
+    "release_url": "https://github.com/TriliumNext/Trilium/releases/tag/v0.109.1",
+    "changelog": "# v0.109.1\n> [!NOTE]\n> If you enjoyed this release, consider showing a token of appreciation by:\n> \n> *   Pressing the “Star” button on [GitHub](https://github.com/TriliumNext/Trilium) (top-right).\n> *   Considering a one-time or recurrent donation to the [lead developer](https://github.com/eliandoran) via [GitHub Sponsors](https://github.com/sponsors/eliandoran) or [PayPal](https://paypal.me/eliandoran).\n\nThis is a hotfix of 0.109.0, addressing two sync issues.\n\nIf you use the Android app with a server on your local network, sync did not work at all on Android 17. After updating, the app will ask for access to nearby devices, which you need to allow.\n\nThe other one is the \"Content hash mismatch in note_embeddings\" error, for those who used the old AI features.\n\n## 📱 Mobile improvements\n\n1.  [On Android 17, syncing with a server on the local network failed with a timeout. The app now asks for the permission that Android requires, and says so when it is missing.](https://github.com/TriliumNext/Trilium/issues/13374) by @mizuikki\n\n## 🐞 Bugfixes\n\n1.  Sync failed with a \"Content hash mismatch in note_embeddings\" error on databases that had used the old AI features.\n2.  Interface: On a phone, an error during setup ran under the status bar, with its close button hidden there.\n\n## ✨ Improvements\n\n1.  Sync: When setting up sync from a server, the button shows a spinner while Trilium connects.",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "TriliumNotes-v0.109.0-windows-x64.zip",
-        "size": 230373840,
-        "sha256": "e50645e7cbe94db4976f5cefd9582ab43a9d6490686b1766f314763be9517b10",
-        "official": "https://github.com/TriliumNext/Trilium/releases/download/v0.109.0/TriliumNotes-v0.109.0-windows-x64.zip",
+        "file": "TriliumNotes-v0.109.1-windows-x64.zip",
+        "size": 230370790,
+        "sha256": "d6ec993671c1d1709923031f543de023c700de35216ef9c18d339594dde42ac0",
+        "official": "https://github.com/TriliumNext/Trilium/releases/download/v0.109.1/TriliumNotes-v0.109.1-windows-x64.zip",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "TriliumNotes-v0.109.0-windows-x64.exe",
-        "size": 225989280,
-        "sha256": "ee69133a8072791bb41ac3b44432acc1a9aaf141b8758ab6c0c90dbdb43c233c",
-        "official": "https://github.com/TriliumNext/Trilium/releases/download/v0.109.0/TriliumNotes-v0.109.0-windows-x64.exe",
+        "file": "TriliumNotes-v0.109.1-windows-x64.exe",
+        "size": 225990304,
+        "sha256": "f47c0f02b339781ae22a4f85373ef57a50f0aece1c66daaca08100ec02556391",
+        "official": "https://github.com/TriliumNext/Trilium/releases/download/v0.109.1/TriliumNotes-v0.109.1-windows-x64.exe",
         "mirrors": []
       }
     ],
@@ -6151,50 +6151,50 @@
     "mirrored": false
   },
   "sing-box": {
-    "version": "1.14.12",
-    "released": "2026-12-28",
+    "version": "1.14.13",
+    "released": "2026-12-31",
     "verified": "2026-12-31",
-    "release_url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.12",
+    "release_url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.13",
     "changelog": "## :memo: Release Notes\n\n* Fixes and improvements\n",
     "downloads": [
       {
         "label": "Windows x64 · 图形客户端 SFW",
         "platform": "Windows",
         "portable": false,
-        "file": "SFW-1.14.12-x64.exe",
-        "size": 132423080,
-        "sha256": "815a82d61e2bbf190203854c95036c508c36d7223bed5d0d44172096d5973620",
-        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/SFW-1.14.12-x64.exe",
+        "file": "SFW-1.14.13-x64.exe",
+        "size": 132426160,
+        "sha256": "226fc821a47fd7ff17aa1992af9420117110d1d672f0a6038e9617ce15106a6e",
+        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFW-1.14.13-x64.exe",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 命令行 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "sing-box-1.14.12-windows-amd64.zip",
-        "size": 31405525,
-        "sha256": "9ac21f14aa2b5e7c9f93109959403fcdbce16932af774e134c34f0ee0da89a47",
-        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/sing-box-1.14.12-windows-amd64.zip",
+        "file": "sing-box-1.14.13-windows-amd64.zip",
+        "size": 31412280,
+        "sha256": "1f26cda2c91e9b295ca9d19d593bfa31cc42265638c36df7c0d24400d22eab11",
+        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-windows-amd64.zip",
         "mirrors": []
       },
       {
         "label": "Android · SFA 通用 APK",
         "platform": "Android",
         "portable": false,
-        "file": "SFA-1.14.12-universal.apk",
-        "size": 130554985,
-        "sha256": "58f69f0ee8bc638b5fea0e480f24a4c1da12016781b8a6f64079b334bd90e635",
-        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/SFA-1.14.12-universal.apk",
+        "file": "SFA-1.14.13-universal.apk",
+        "size": 130581753,
+        "sha256": "192eab7b6378b6c7ae1872c732772f731f439393e9a86a50b71caf2accb66d37",
+        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFA-1.14.13-universal.apk",
         "mirrors": []
       },
       {
         "label": "macOS · 图形客户端 SFM（通用 PKG）",
         "platform": "macOS",
         "portable": false,
-        "file": "SFM-1.14.12-Universal.pkg",
-        "size": 104586556,
-        "sha256": "4c5d2ee37104ddc9f7927db04fce4c18240904a8d49c00f85b839d720378e4a1",
-        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/SFM-1.14.12-Universal.pkg",
+        "file": "SFM-1.14.13-Universal.pkg",
+        "size": 104575667,
+        "sha256": "7f42fdab765157ec2196b534a1a075295027df5a7b9981c4c91106266f3ce316",
+        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFM-1.14.13-Universal.pkg",
         "mirrors": []
       }
     ],
@@ -6421,50 +6421,50 @@
     "mirrored": false
   },
   "sparkle": {
-    "version": "1.26.11",
-    "released": "2026-11-30",
+    "version": "1.26.12",
+    "released": "2026-12-31",
     "verified": "2026-12-31",
-    "release_url": "https://github.com/xishang0128/sparkle/releases/tag/1.26.11",
-    "changelog": "# 更新日志\n\n- 避免轻量级唤醒过程发生阻塞。\n\n### 下载地址：\n\n#### Windows10/11：\n\n- 安装版：[64 位](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-windows-1.26.11-x64-setup.exe) | [ARM64](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-windows-1.26.11-arm64-setup.exe)\n\n\n#### macOS 13+:\n\n- PKG：[Intel](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-macos-1.26.11-x64.pkg) | [Apple Silicon](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-macos-1.26.11-arm64.pkg)\n\n\n#### Linux:\n\n- DEB：[64 位](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-amd64.deb) | [ARM64](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-arm64.deb) | [loong64](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-loong64.deb)\n\n- RPM：[64 位](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-x86_64.rpm) | [ARM64](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-aarch64.rpm) | [loong64](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-loongarch64.rpm)\n\n- PACMAN：[64 位](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-x64.pkg.tar.zst) | [ARM64](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-aarch64.pkg.tar.zst) | [loong64](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-loong64.pkg.tar.zst)",
+    "release_url": "https://github.com/xishang0128/sparkle/releases/tag/1.26.12",
+    "changelog": "# 更新日志\n\n- 优化自动连接重排，使调整过程更平滑。\n- 修复 Twemoji 字体下载问题。\n- 修复 WebDAV 备份列表中路径末尾斜杠的问题。\n\n### 下载地址：\n\n#### Windows10/11：\n\n- 安装版：[64 位](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-windows-1.26.12-x64-setup.exe) | [ARM64](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-windows-1.26.12-arm64-setup.exe)\n\n\n#### macOS 13+:\n\n- PKG：[Intel](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-macos-1.26.12-x64.pkg) | [Apple Silicon](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-macos-1.26.12-arm64.pkg)\n\n\n#### Linux:\n\n- DEB：[64 位](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-linux-1.26.12-amd64.deb) | [ARM64](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-linux-1.26.12-arm64.deb) | [loong64](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-linux-1.26.12-loong64.deb)\n\n- RPM：[64 位](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-linux-1.26.12-x86_64.rpm) | [ARM64](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-linux-1.26.12-aarch64.rpm) | [loong64](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-linux-1.26.12-loongarch64.rpm)\n\n- PACMAN：[64 位](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-linux-1.26.12-x64.pkg.tar.zst) | [ARM64](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-linux-1.26.12-aarch64.pkg.tar.zst) | [loong64](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-linux-1.26.12-loong64.pkg.tar.zst)",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 7z",
         "platform": "Windows",
         "portable": true,
-        "file": "sparkle-windows-1.26.11-x64-portable.7z",
-        "size": 151919896,
-        "sha256": "bdd0dc2b96dde5ac311808ae0a7b1ba0b5ee70593d2e3c8b6a1e7bbd2671c2f9",
-        "official": "https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-windows-1.26.11-x64-portable.7z",
+        "file": "sparkle-windows-1.26.12-x64-portable.7z",
+        "size": 156197890,
+        "sha256": "8dfa68ed57eac1073fd8bc0cd255a7d9c8bd92093faa1ea155d621a30940df98",
+        "official": "https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-windows-1.26.12-x64-portable.7z",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "sparkle-windows-1.26.11-x64-setup.exe",
-        "size": 191087719,
-        "sha256": "b354771290724c99854b5ce66b0cc6e20b0d41602616cc4d407aa44e7c9458fa",
-        "official": "https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-windows-1.26.11-x64-setup.exe",
+        "file": "sparkle-windows-1.26.12-x64-setup.exe",
+        "size": 195993308,
+        "sha256": "19846decc09a67aa2afa836ef5885c17be0c78bc45903958101632f3f26b430c",
+        "official": "https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-windows-1.26.12-x64-setup.exe",
         "mirrors": []
       },
       {
         "label": "macOS Apple 芯片 · PKG",
         "platform": "macOS",
         "portable": false,
-        "file": "sparkle-macos-1.26.11-arm64.pkg",
-        "size": 207989228,
-        "sha256": "ac1278aedacc706bb1ec3b79440762ff74c7f6b2a11814d3691e0e873a980f8c",
-        "official": "https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-macos-1.26.11-arm64.pkg",
+        "file": "sparkle-macos-1.26.12-arm64.pkg",
+        "size": 213816773,
+        "sha256": "b82a3a1800d388964aa5a3fb9f75493408297e0e08fb9eb05dd42d03fc08f2a1",
+        "official": "https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-macos-1.26.12-arm64.pkg",
         "mirrors": []
       },
       {
         "label": "macOS Intel · PKG",
         "platform": "macOS",
         "portable": false,
-        "file": "sparkle-macos-1.26.11-x64.pkg",
-        "size": 215602029,
-        "sha256": "81c03c435d95705f30029121edcc8e51fc439f4956415fd442d29727e0952e04",
-        "official": "https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-macos-1.26.11-x64.pkg",
+        "file": "sparkle-macos-1.26.12-x64.pkg",
+        "size": 221825950,
+        "sha256": "eea2733e60696d5f2bc01c1e53bd0caa2b261bf6fcfd026a1d6e328fe06b6a8c",
+        "official": "https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-macos-1.26.12-x64.pkg",
         "mirrors": []
       }
     ],
@@ -6845,30 +6845,30 @@
     "source": "winget"
   },
   "lazpaint": {
-    "version": "7.3",
-    "released": "2025-05-24",
+    "version": "7.4",
+    "released": "2026-12-31",
     "verified": "2026-12-31",
-    "release_url": "https://github.com/bgrabitmap/lazpaint/releases/tag/v7.3",
-    "changelog": "- fixes for high DPI\r\n- binding keys (digits) to colors #566\r\n- compilation fix for newer FPC / LCL\r\n- runtime fix for Qt #529\r\n- improve safety of Python scripts\r\n- enable or disable preview in filter windows #554\r\n- Turkish translation\r\n- add hypocycloid in Render menu #557\r\n- increase maximum shape per layer #578 \r\n- auto-switch between selection tools\r\n- fixed deformation grid error #586\r\n- fixed blank print error #376\r\n- adapt print UI on Linux #584\r\n- fix selection with vertical text alignment\r\n- fix euro symbol with AltGr #536\r\n- add superformula layer #563\r\n- easy of use for beginners #543\r\n- aliasing option for shapes #111\r\n- increase canvas size when pasting #577\r\n- increase max shape count #578\r\n- complete translations",
+    "release_url": "https://github.com/bgrabitmap/lazpaint/releases/tag/v7.4",
+    "changelog": "New features and improvements\r\n\r\n- Nearest-neighbor resizing: a new option keeps pixel edges sharp, which is especially useful for pixel art.\r\n- Annotation-ready layer: an option in the File menu automatically adds an empty layer when you open a single-layer image. It is off by default, and multi-layer documents are left unchanged.\r\n- Clone stamp: the source point marker can now stay visible between brush strokes. LazPaint remembers this choice.\r\n- Print preview: arrow buttons let you move the image. You can also drag the image with the mouse when it extends beyond the page.\r\n- User interface: dark themes are detected more reliably, and menu labels and hints are clearer. On multi-monitor setups, information windows now open on the screen where LazPaint is.\r\n\r\nNew scripts (Script menu)\r\n\r\n- Render: square, rectangular, isometric and hexagonal grids, checkerboard (plain or textured), stripes, halftone and spiral. Grids and patterns are computed in one step, whatever their size.\r\n- Guides: rule of thirds and golden ratio, as vector lines that can be edited afterwards.\r\n- Photo: vignette, sepia, duotone, and a frame in plain color or with a texture such as wood.\r\n- Layer effects: outer glow and bevel.\r\n- Image list: resize or convert the checked images. If some result files already exist, LazPaint asks once whether to replace them.\r\n- Animation: turn an animated GIF into a sprite sheet, or a sprite sheet into an animated GIF.\r\n\r\nFixes\r\n\r\n- Windows: updated the WebP library to version 1.6.0, which fixes a security vulnerability when opening malicious WebP images (CVE-2023-4863).\r\n- Turning off a filter preview now restores the main image correctly, including with offset layers.\r\n- Shortcuts no longer switch tools while a mouse button is held down, which prevents errors while drawing.\r\n- Fixed errors when undoing or redoing while a selection or shape is being created, and when loading a selection.\r\n- Fixed a texture problem in the Shaded map filter that could cause an error when the fill was changed later.\r\n- The print dialog can be used again after a print service error. The palette now correctly receives the Ctrl and Alt keys.\r\n- Linux / GTK2: the Text tool now supports input methods, notably for Chinese, Japanese and Korean characters.\r\n- Qt6: fixed display problems and restoring the height of the main window.\r\n- Animated GIF: semi-transparent pixels are no longer lost in frames added after the first one.\r\n\r\nDownloads\r\n\r\nLazPaint 7.4 is provided for Windows (installer and portable archives, 32 and 64-bit), Linux x86_64 (GTK2 and Qt5, .deb and portable archives; AppImage) and macOS (universal DMG, Intel and Apple Silicon). For other platforms (Linux ARM, Linux 32-bit, FreeBSD, OpenBSD), the 7.3 binaries remain available on the 7.3 release: https://github.com/bgrabitmap/lazpaint/releases/tag/v7.3. Added mirroring en SourceForge.\r\n\r\n\r\n",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "lazpaint7.3_win64_no_install.zip",
-        "size": 10528323,
-        "sha256": "",
-        "official": "https://github.com/bgrabitmap/lazpaint/releases/download/v7.3/lazpaint7.3_win64_no_install.zip",
+        "file": "lazpaint7.4_win64_no_install.zip",
+        "size": 11032177,
+        "sha256": "f30b7fc54e337d62f72ec42ab61cad281303ba0e1a3234970041bdd93ac6adcc",
+        "official": "https://github.com/bgrabitmap/lazpaint/releases/download/v7.4/lazpaint7.4_win64_no_install.zip",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 安裝包",
         "platform": "Windows",
         "portable": false,
-        "file": "lazpaint7.3_setup_win32_win64.exe",
-        "size": 14153628,
-        "sha256": "",
-        "official": "https://github.com/bgrabitmap/lazpaint/releases/download/v7.3/lazpaint7.3_setup_win32_win64.exe",
+        "file": "lazpaint7.4_setup_win32_win64.exe",
+        "size": 14812865,
+        "sha256": "1754b579f8f45e9689bbe882acfa5db1b00c2a27b2b2e324d0092131db992d0b",
+        "official": "https://github.com/bgrabitmap/lazpaint/releases/download/v7.4/lazpaint7.4_setup_win32_win64.exe",
         "mirrors": []
       }
     ],
@@ -7697,20 +7697,20 @@
     "mirrored": false
   },
   "betterdisplay": {
-    "version": "5.4.2",
-    "released": "2026-12-22",
+    "version": "5.4.3",
+    "released": "2026-12-31",
     "verified": "2026-12-31",
-    "release_url": "https://github.com/waydabber/BetterDisplay/releases/tag/v5.4.2",
-    "changelog": "> [!NOTE]\r\n> **BetterDisplay 5 is a free upgrade if you purchased a Pro license on or after January 1, 2025.** See the [BetterDisplay v5 upgrade FAQ](https://betterdisplay.pro/guide/licensing/v5-upgrade-faq/) for details.\r\n>\r\n> **New Pro licenses include two years of free updates.** Your license is perpetual, so you can keep using every version it unlocks for as long as you like.\r\n\r\nThis version introduces **per-display wallpaper and screen saver management**, **automatic Dark Mode** and Night Shift based on ambient light, support for external light sensors and multichannel software audio control. It also brings a **redesigned glass Dynamic Island OSD** for the PROLED MacBook Pro that works alongside system-managed Live Activities without suppressing them, accommodating security changes in **macOS 27.4**. The update also includes new integration features and a number of improvements and fixes.\r\n\r\n### Improvements\r\n\r\n- **Wallpapers and screen savers.** Remember separate wallpapers and screen savers for Light and Dark Mode for each Space, create presets, assign them to individual displays or set a default for newly connected displays. This experimental feature is available under `Settings` > `Displays` > `Overview` > `Wallpaper and Screen Saver`. (#3170)\r\n- **Ambient light automation.** Automatically switch Dark Mode and Night Shift on or off based on ambient light levels. Adjust the target light level, threshold spread and confirmation delay under `System Appearance`. You can also run custom Control Integration actions when macOS switches to Light or Dark Mode. (#4759, #6225)\r\n- **Ambient light sensors.** Choose which displays contribute to the aggregated ambient light level, exclude individual sensors or use them only when preferred sensors are unavailable. Feed readings from an external sensor to the app or individual displays via CLI, HTTP, MCP, DNC or custom URLs. (#6234, #6235)\r\n- **Dynamic Island.** The custom OSD now wraps around existing Live Activities instead of temporarily hiding them on macOS 27.2 and later. Choose between a muted translucent backdrop and an animated glass effect. Updated for macOS 27.4. (#6226, #6228)\r\n- **Software audio.** Added support for volume control, mute and audio tuning on compatible multichannel outputs and aggregate audio devices. (#6238)\r\n- **Integration and MCP.** Put supported displays, TVs and receivers in standby or wake them without putting the Mac to sleep. Target a specific controller when multiple controllers are associated with a display. MCP clients can omit the operation when a feature has a default. (#6243, #6244, #6236)\r\n- **Virtual screens.** Automatically use the diagonal size of an associated physical display as the default size of a virtual screen. (#2130)\r\n- **App menu and Settings.** Clarified menu customization options, made editing custom controls, LUT filters and presets more consistent and improved keyboard navigation in editing sheets. Links to the Guide and other website pages now follow the app's language when available. (#6207, #6247, #6237)\r\n\r\n### Fixes\r\n\r\n- **Brightness and DDC.** Fixed brightness keys getting stuck at 100% after sleep with XDR brightness upscaling, overlay and compositor dimming ignoring the minimum software brightness setting and DDC auto-configuration missing supported features after an invalid reply. (#6245, #6233, #6224)\r\n- **Control Center, Shortcuts and MCP.** Addressed an issue where BetterDisplay controls could disappear from Control Center after an app update. Removed unnecessary \"Change requested.\" messages when running Shortcuts actions and fixed MCP tool discovery with Codex. (#6216, #6204, #6229)\r\n- **App menu.** Fixed spacing and hover highlight issues in Standard and Sidebar modes and an incorrectly pointing app settings hint in right-to-left languages. (#6220, #6246)\r\n\r\n[View all v5.4.2 changes](https://github.com/waydabber/BetterDisplay/milestone/165)\r\n\r\n### Included Localizations\r\n\r\nArabic, Bulgarian, Catalan, Chinese (Simplified), Chinese (Traditional), Croatian, Czech, Danish, Dutch, English, English (British), Finnish, French, German, Greek, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Latvian, Malay, Norwegian Bokmål, Persian, Polish, Portuguese (Brazil), Portuguese (Portugal), Romanian, Russian, Slovak, Slovenian, Spanish, Swedish, Thai, Turkish, Ukrainian, and Vietnamese.\r\n\r\nContributors: @afkeceli, @aldoraibi, @AndryTi, @andrwmai, @BingoKingo, @brzenio, @cfuentea, @chihuahua-experience, @cristianritco, @dimaitre, @dotWee, @DrRoglaa, @dvanzoerlandt, @enormous-rat, @giulianopires, @gpnunes75, @HaiBliss, @hshsilver, @hw0603, @ibrayd, @jacktechstudio, @JulyIghor, @MapleLeaf14, @marcinkardas, @MazlumSerbest, @mickimnet, @mikevic18, @MonolitheMedia, @moriLiu, @Natha, @niklasbogensperger, @old-cookie, @oxeylie, @PatrykM13, @pavlik000-collab, @PuzzledUser, @SakiPapa, @shpokas, @skantek, @stonkol, @sup3rb3ar, @yeager, @waydabber.\r\n\r\nRead the [License Terms and Privacy Policy](https://betterdisplay.pro/license/) for terms.\r\n\r\n<a href=\"https://github.com/waydabber/BetterDisplay/releases/download/v5.4.2/BetterDisplay-v5.4.2.dmg\"><img src=\"https://user-images.githubusercontent.com/37590873/219133640-8b7a0179-20a7-4e02-8887-fbbd2eaad64b.png\" width=\"175\" alt=\"Download for macOS\"/></a>",
+    "release_url": "https://github.com/waydabber/BetterDisplay/releases/tag/v5.4.3",
+    "changelog": "This maintenance update focuses on **performance improvements and bug fixes**. It reduces CPU usage in a number of situations and addresses various reported rare crashes and startup issues.\r\n\r\n### Improvements and fixes\r\n\r\n- **Performance.** Reduced CPU usage when dragging sliders, adjusting brightness and image filters, updating brightness readings in nits and checking for display and keyboard changes. Improved external display detection speed on Apple silicon Macs. (#6261, #6272, #6274, #6280, #6282)\r\n- **App menu.** Fixed several issues that could cause the app to crash when opening the menu or hovering over the menu bar icon. Addressed an issue with tooltips appearing behind the menu. (#6255, #6256, #6284)\r\n- **Displays and virtual screens.** Fixed rare crashes and hangs related to display configuration changes, resolution detection, image filters and virtual screens. Fixed issues where deleting a custom resolution or removing a saved device could also remove an unrelated item. (#6254, #6260, #6267, #6273, #6275, #6277)\r\n- **Wallpapers.** Fixed issues with remembering and restoring wallpapers and screen savers when switching between Light and Dark Mode, especially while the app was not running. (#6283)\r\n- **Startup and reliability.** Addressed several rare startup crashes, improved safe mode and recovery after repeated crashes and fixed issues affecting CLI commands and keyboard detection. (#6257, #6258, #6259, #6262, #6263, #6276)\r\n\r\n[View all v5.4.3 changes](https://github.com/waydabber/BetterDisplay/milestone/166)\r\n\r\n<details>\r\n<summary><b>Included Localizations & Contributors</b></summary>\r\n<br/>\r\n\r\nArabic, Bulgarian, Catalan, Chinese (Simplified), Chinese (Traditional), Croatian, Czech, Danish, Dutch, English, English (British), Finnish, French, German, Greek, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Latvian, Malay, Norwegian Bokmål, Persian, Polish, Portuguese (Brazil), Portuguese (Portugal), Romanian, Russian, Slovak, Slovenian, Spanish, Swedish, Thai, Turkish, Ukrainian, and Vietnamese.\r\n\r\nContributors: @afkeceli, @aldoraibi, @AndryTi, @andrwmai, @BingoKingo, @brzenio, @cfuentea, @chihuahua-experience, @cristianritco, @dimaitre, @dotWee, @DrRoglaa, @dvanzoerlandt, @enormous-rat, @giulianopires, @gpnunes75, @HaiBliss, @hshsilver, @hw0603, @ibrayd, @jacktechstudio, @JulyIghor, @MapleLeaf14, @marcinkardas, @MazlumSerbest, @mickimnet, @mikevic18, @MonolitheMedia, @moriLiu, @Natha, @niklasbogensperger, @old-cookie, @oxeylie, @PatrykM13, @pavlik000-collab, @PuzzledUser, @SakiPapa, @shpokas, @skantek, @stonkol, @sup3rb3ar, @yeager, @waydabber.\r\n\r\n</details>\r\n\r\n<a href=\"https://github.com/waydabber/BetterDisplay/releases/download/v5.4.3/BetterDisplay-v5.4.3.dmg\"><img src=\"https://user-images.githubusercontent.com/37590873/219133640-8b7a0179-20a7-4e02-8887-fbbd2eaad64b.png\" width=\"175\" alt=\"Download for macOS\"/></a>",
     "downloads": [
       {
         "label": "macOS · DMG",
         "platform": "macOS",
         "portable": false,
-        "file": "BetterDisplay-v5.4.2.dmg",
-        "size": 39717615,
-        "sha256": "b2589315a2d38751ec26c68cdc1ffec919c9fd0e3dc4ff5ee5de18f3594d34ba",
-        "official": "https://github.com/waydabber/BetterDisplay/releases/download/v5.4.2/BetterDisplay-v5.4.2.dmg",
+        "file": "BetterDisplay-v5.4.3.dmg",
+        "size": 39832433,
+        "sha256": "ebe1a0106aeb6cd78ad3ceeccdb76db1f0cfeb3e90f5153afa866a24e29a71e4",
+        "official": "https://github.com/waydabber/BetterDisplay/releases/download/v5.4.3/BetterDisplay-v5.4.3.dmg",
         "mirrors": []
       }
     ],
