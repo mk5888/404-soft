@@ -6683,20 +6683,20 @@
     "mirrored": false
   },
   "qownnotes": {
-    "version": "26.12.11",
-    "released": "2026-12-26",
+    "version": "27.1.0",
+    "released": "2027-01-01",
     "verified": "2027-01-01",
-    "release_url": "https://github.com/pbek/QOwnNotes/releases/tag/v26.12.11",
-    "changelog": "## 26.12.11\n\n- Clipboard transfers now require a separate pairing token, shared between exactly\n  two updated QOwnNotes desktops. Existing photo pairing continues to work.\n- The web application integration now asks before inserting an image or replacing the\n  desktop clipboard, and reports whether an image was actually inserted.\n- Removed sensitive payloads from web application logs, restricted unencrypted relay\n  connections to loopback, and bounded incoming WebSocket messages and clipboard images.\n- Fixed the **Fedora 45** package build on the Open Build Service by using\n  Fedora's versioned libgit2 development package\n  (for [#3905](https://github.com/pbek/QOwnNotes/issues/3905)).\n- Fixed HTML-to-Markdown conversion so that a line break before bold text is\n  preserved and only the intended text is formatted\n  (for [#3909](https://github.com/pbek/QOwnNotes/issues/3909)).\n- Fixed HTML-to-Markdown conversion so that links use their own `href` rather\n  than a URL from a `data-href` attribute or a surrounding HTML tag.\n- **Paste HTML as Markdown** and browser web clips now preserve code block\n  indentation and blank lines, and keep angle brackets in code and text\n  (for [#3913](https://github.com/pbek/QOwnNotes/issues/3913), thank you, @Claniel).\n- Blockquotes that start with `[!NOTE]`, `[!TIP]` or `[!WARNING]` are now shown as\n  **callouts** in the note preview and in HTML and PDF exports. Use\n  **Insert → Insert callout…** to add an empty callout or to wrap the selected\n  lines. Callout headers are also highlighted in the note editor, with colors you\n  can change in the color schema. You can turn off the rendering with\n  **Settings → Preview → Render Markdown callouts**\n  (for [#3895](https://github.com/pbek/QOwnNotes/issues/3895)).\n- The note editor now highlights **Nano (XNO) payment links** (`nano:nano_…`).\n  You can open them from the editor if your system has an app registered to\n  handle them (for [#227](https://github.com/pbek/qmarkdowntextedit/pull/227),\n  thank you, @dhyabi2).\n- Repeated links on the same line can now be opened from each occurrence in\n  the note editor.\n\n## Released files\n\n- QOwnNotes-x86_64.AppImage: Portable Linux AppImage build with Qt 6\n- QOwnNotes-x86_64.AppImage.zsync: Metadata for AppImage delta updates\n- QOwnNotes-x86_64.AppImage.sha256sum: SHA-256 checksum for the AppImage\n- QOwnNotes-amd64.snap: Linux Snap build with Qt 6\n- QOwnNotes-amd64.snap.sha256sum: SHA-256 checksum for the Qt 6 Snap package\n- QOwnNotes.zip: Windows ZIP package built with Qt 6\n- QOwnNotes.zip.sha256: SHA-256 checksum for the Qt 6 Windows ZIP package\n- QOwnNotes.zip.sha256sum: Alternative SHA-256 checksum file for the Qt 6 Windows ZIP package\n- QOwnNotes.msi: Windows installer built with Qt 6\n- QOwnNotes.msi.sha256sum: SHA-256 checksum for the Qt 6 Windows installer\n- QOwnNotes.dmg: macOS disk image built with Qt 6\n- QOwnNotesQt5.dmg: macOS disk image built with Qt 5 for older systems",
+    "release_url": "https://github.com/pbek/QOwnNotes/releases/tag/v27.1.0",
+    "changelog": "## 27.1.0\n\n- Fixed a bug that could remove text between links on the same line when\n  moving or copying notes or exporting them as Markdown with attached files.\n  Markdown exports also keep images and attachments with the same filename\n  separate so each link opens the correct file\n  (for [#3915](https://github.com/pbek/QOwnNotes/issues/3915), thank you, @medricz).\n- The note editor’s **List operations** context menu now lets you check (`[x]`),\n  uncheck (`[ ]`), or disable (`[-]`) checkboxes on selected lines. You can also\n  right-click a single checkbox line without selecting it.\n- The macOS Qt 6 build now uses Qt 6.10.3, which fixes a crash when pasting\n  images copied from a browser\n  (for [#3920](https://github.com/pbek/QOwnNotes/issues/3920), thank you, @NivMiz0).\n- Added more Swedish, French, Russian, German, Dutch, Italian, Chinese Simplified,\n  Spanish, Hungarian, Chinese Traditional, Korean, Croatian translation (thank you,\n  yeagersthlm, jd-develop, pbek, VenusGirl, milotype)\n\n## Released files\n\n- QOwnNotes-x86_64.AppImage: Portable Linux AppImage build with Qt 6\n- QOwnNotes-x86_64.AppImage.zsync: Metadata for AppImage delta updates\n- QOwnNotes-x86_64.AppImage.sha256sum: SHA-256 checksum for the AppImage\n- QOwnNotes-amd64.snap: Linux Snap build with Qt 6\n- QOwnNotes-amd64.snap.sha256sum: SHA-256 checksum for the Qt 6 Snap package\n- QOwnNotes.zip: Windows ZIP package built with Qt 6\n- QOwnNotes.zip.sha256: SHA-256 checksum for the Qt 6 Windows ZIP package\n- QOwnNotes.zip.sha256sum: Alternative SHA-256 checksum file for the Qt 6 Windows ZIP package\n- QOwnNotes.msi: Windows installer built with Qt 6\n- QOwnNotes.msi.sha256sum: SHA-256 checksum for the Qt 6 Windows installer\n- QOwnNotes.dmg: macOS disk image built with Qt 6\n- QOwnNotesQt5.dmg: macOS disk image built with Qt 5 for older systems",
     "downloads": [
       {
         "label": "Windows · 安裝包 MSI",
         "platform": "Windows",
         "portable": false,
         "file": "QOwnNotes.msi",
-        "size": 40366080,
-        "sha256": "18905b1cfc42413756c132314e74c249565fa68f6c1e2bb294cdc1e64ebc10f5",
-        "official": "https://github.com/pbek/QOwnNotes/releases/download/v26.12.11/QOwnNotes.msi",
+        "size": 40558592,
+        "sha256": "95ab9d1dcaf5bd699783ed8066f0b9e5817f2ade86e3269cb6be3f569a04e963",
+        "official": "https://github.com/pbek/QOwnNotes/releases/download/v27.1.0/QOwnNotes.msi",
         "mirrors": []
       },
       {
@@ -6704,9 +6704,9 @@
         "platform": "Windows",
         "portable": true,
         "file": "QOwnNotes.zip",
-        "size": 57886103,
-        "sha256": "22e9d49017a8815c29823487c40614c7169b92e28e0d9e918e561b884162c8eb",
-        "official": "https://github.com/pbek/QOwnNotes/releases/download/v26.12.11/QOwnNotes.zip",
+        "size": 59273001,
+        "sha256": "f02961d25699a3be4e8c90d66e1fb8851ddbd22b3fc5576ca47e3043fb10e416",
+        "official": "https://github.com/pbek/QOwnNotes/releases/download/v27.1.0/QOwnNotes.zip",
         "mirrors": []
       }
     ],
