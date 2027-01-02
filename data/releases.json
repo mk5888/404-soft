@@ -9145,5 +9145,145 @@
       }
     ],
     "mirrored": false
+  },
+  "spotube": {
+    "version": "6.3.0",
+    "released": "2026-12-25",
+    "verified": "2027-01-02",
+    "release_url": "https://github.com/team-spotube/spotube/releases/tag/v6.3.0",
+    "changelog": "### Features\r\n\r\n- **plugin**: Add WebView-based plugin configuration API and UI\r\n- **lyrics**: Animated word-synced lyrics view and syllable timing in the plugin API\r\n- **player**: Show animated lyrics in the expanded-player preview card\r\n- **playback**: Add match scoring guardrails, cross-script parallel ISRC & album-art dHash tiebreaker\r\n- **ios**: Implement CoreGraphics album-art dHash decoder for platform parity\r\n- **playback**: Lazy AddToQueue/PlayNext chaining and remote-control scroll paging\r\n- **desktop**: Replace vlcj with Rust audio engine\r\n- **desktop**: Replace vlcj with Rust audio engine\r\n- Cross-platform network connectivity monitor and automatic playback recovery ([#3350](https://github.com/team-spotube/spotube/issues/3350))\r\n- Cache DASH and HLS tracks while they play\r\n- Play and measure MPEG-TS on desktop\r\n- Have the next DASH or HLS track cached and measured before it plays\r\n- Add local logs, crash reports and GitHub issue reporting\r\n\r\n### Bug Fixes\r\n\r\n- **ios**: Replace JVM-only MutableMap.putIfAbsent in RealNewPipeAudioAPI\r\n- **plugin**: Harden plugin id derivation, update identity checks, and HTTP logging\r\n- **desktop**: Pin Rust 1.99.1, fix light titlebar controls, and bundle VLC equalizer plugin\r\n- **desktop**: Reduce GPU memory from Skiko cache and coverflow layers\r\n- **desktop**: Scale GPU cache limit with display size\r\n- **desktop**: Make first play reliable and use native PulseAudio output on Linux\r\n- **desktop**: Address rust audio engine review findings\r\n- **desktop**: Stop idle memory growth from audio polling\r\n- **desktop**: Address audio engine source and retry review findings\r\n- **desktop**: Use low-latency PulseAudio buffer for responsive controls\r\n- **desktop**: Resolve audio engine, streaming, and player review issues\r\n- Resolve 6.2.0 bug triage batch (desktop clipboard, audio, Media3, queue & UI) ([#3349](https://github.com/team-spotube/spotube/issues/3349))\r\n- Play DASH and HLS streams on every platform\r\n- Address DASH review findings\r\n- Encode track ids in proxy urls\r\n- Keep track ids from breaking proxied manifests\r\n- Address segment cache review findings\r\n- Address HLS and WebM review findings\r\n- Load lazy queue batches one at a time ([#3364](https://github.com/team-spotube/spotube/issues/3364))\r\n- Keep a queue started right after launch ([#3365](https://github.com/team-spotube/spotube/issues/3365))\r\n- Hide the sidebar scrollbar when the menu fits ([#3366](https://github.com/team-spotube/spotube/issues/3366))\r\n- Never start a paused queue on Android ([#3367](https://github.com/team-spotube/spotube/issues/3367))\r\n- **android**: Request ACCESS_LOCAL_NETWORK for remote control on Android 17 ([#3352](https://github.com/team-spotube/spotube/issues/3352))\r\n- Keep log redaction fast on iOS\r\n- **ios**: Make the crash report subscriber a class so the app builds\r\n- **test**: Fix JS, JVM, and iOS CI test failures\r\n- **plugin**: Fall back to GitHub web latest release when API rate-limited\r\n- **flatpak**: Sync fork in publish workflow and fix manifest build-commands\r\n\r\n## New Contributors\r\n* @nilscrafthd made their first contribution in https://github.com/team-spotube/spotube/pull/3303\r\n* @jaimeferj made their first contribution in https://github.com/team-spotube/spotube/pull/3352\r\n\r\n**Full Changelog**: https://github.com/team-spotube/spotube/compare/v6.2.0...v6.3.0",
+    "downloads": [
+      {
+        "label": "Windows x64 · 安装版",
+        "platform": "Windows",
+        "portable": false,
+        "file": "Spotube-windows-x86_64-setup.exe",
+        "size": 57511788,
+        "sha256": "9628175f1213b6c6d63387749ce4360fa9eccdba409d51afa58df556593288ce",
+        "official": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-windows-x86_64-setup.exe",
+        "mirrors": []
+      },
+      {
+        "label": "macOS Apple 芯片 · DMG",
+        "platform": "macOS",
+        "portable": false,
+        "file": "Spotube-macos-apple-silicon.dmg",
+        "size": 72055543,
+        "sha256": "e74716cd9936ef6ca4e5775ed9a0ab80fd32f27634bf608897d7805d250eac14",
+        "official": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-macos-apple-silicon.dmg",
+        "mirrors": []
+      },
+      {
+        "label": "macOS Intel · DMG",
+        "platform": "macOS",
+        "portable": false,
+        "file": "Spotube-macos-intel.dmg",
+        "size": 87076620,
+        "sha256": "ade9a09ab3ae59f9b654c511e3188846c15c308dcf4d68b534c42f9bdb5f1bfd",
+        "official": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-macos-intel.dmg",
+        "mirrors": []
+      },
+      {
+        "label": "Linux x64 · AppImage",
+        "platform": "Linux",
+        "portable": true,
+        "file": "Spotube-linux-x86_64.AppImage",
+        "size": 138643950,
+        "sha256": "83729d21ee9d8f8e80f083d43f7f05431cf68a8fad20a7d4f1cac846a3be3caf",
+        "official": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-linux-x86_64.AppImage",
+        "mirrors": []
+      },
+      {
+        "label": "Android · APK",
+        "platform": "Android",
+        "portable": false,
+        "file": "Spotube-android-all-arch.apk",
+        "size": 98132986,
+        "sha256": "7d745aecd99e4a439e5824182c4eb40977b5eb6df2d8f437ed19e4447ad6c091",
+        "official": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-android-all-arch.apk",
+        "mirrors": []
+      },
+      {
+        "label": "iOS · IPA",
+        "platform": "iOS",
+        "portable": false,
+        "file": "Spotube-ios.ipa",
+        "size": 49096748,
+        "sha256": "d29ae30ff4cbb7953b2b8c9a6605fe22e3bb99b33569978e8d685d38dffc47cd",
+        "official": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-ios.ipa",
+        "mirrors": []
+      }
+    ],
+    "mirrored": false
+  },
+  "ghidra": {
+    "version": "12.2_build",
+    "released": "2026-10-22",
+    "verified": "2027-01-02",
+    "release_url": "https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build",
+    "changelog": "* [What's New](https://github.com/NationalSecurityAgency/ghidra/blob/Ghidra_12.2_build/Ghidra/Configurations/Public_Release/src/global/docs/WhatsNew.md)\r\n* [Change History](https://github.com/NationalSecurityAgency/ghidra/blob/Ghidra_12.2_build/Ghidra/Configurations/Public_Release/src/global/docs/ChangeHistory.md)\r\n* [Getting Started](https://github.com/NationalSecurityAgency/ghidra/blob/Ghidra_12.2_build/GhidraDocs/GettingStarted.md)\r\n* SHA-256: `2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67`",
+    "downloads": [
+      {
+        "label": "全平台 · 压缩包（需 JDK）",
+        "platform": "Windows",
+        "portable": true,
+        "file": "ghidra_12.2_PUBLIC_20261016.zip",
+        "size": 569712708,
+        "sha256": "2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67",
+        "official": "https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.2_build/ghidra_12.2_PUBLIC_20261016.zip",
+        "mirrors": []
+      }
+    ],
+    "mirrored": false
+  },
+  "fluent-reader": {
+    "version": "1.3.2",
+    "released": "2026-10-29",
+    "verified": "2027-01-02",
+    "release_url": "https://github.com/yang991178/fluent-reader/releases/tag/v1.3.2",
+    "changelog": "### Features\r\n* Allow resizing the article view for both overlay and list view split pane. #105\r\n* Automatically load more articles when scrolling to the bottom of feeds. #318\r\n* Slovak language support. #778\r\n\r\n### Fixed bugs\r\n* Improve database performance and stability. #807 \r\n* Fixed occasional flickers with article overlay on ProMotion Mac displays.",
+    "downloads": [
+      {
+        "label": "Windows x64 · 安装版",
+        "platform": "Windows",
+        "portable": false,
+        "file": "Fluent.Reader.Setup.1.3.2.x64.exe",
+        "size": 130845362,
+        "sha256": "b63ea1772c56f6c2c2e5bc6bd93b12f9f5e9cd6b1e3e4a8e16fdb097334f2eeb",
+        "official": "https://github.com/yang991178/fluent-reader/releases/download/v1.3.2/Fluent.Reader.Setup.1.3.2.x64.exe",
+        "mirrors": []
+      },
+      {
+        "label": "Windows x64 · 便携版",
+        "platform": "Windows",
+        "portable": true,
+        "file": "Fluent.Reader.Unpacked.1.3.2.x64.zip",
+        "size": 165100443,
+        "sha256": "2db9c743903b4a8028495373b39f1cf01999add38a352bc394aaa0400d1f231e",
+        "official": "https://github.com/yang991178/fluent-reader/releases/download/v1.3.2/Fluent.Reader.Unpacked.1.3.2.x64.zip",
+        "mirrors": []
+      },
+      {
+        "label": "macOS · DMG",
+        "platform": "macOS",
+        "portable": false,
+        "file": "Fluent.Reader.1.3.2.dmg",
+        "size": 228694669,
+        "sha256": "a5088738449c84c2e713ed36e00f6c032d3d15dba0fe4220fe0f560cd46af712",
+        "official": "https://github.com/yang991178/fluent-reader/releases/download/v1.3.2/Fluent.Reader.1.3.2.dmg",
+        "mirrors": []
+      },
+      {
+        "label": "Linux · AppImage",
+        "platform": "Linux",
+        "portable": true,
+        "file": "Fluent.Reader.1.3.2.AppImage",
+        "size": 138216800,
+        "sha256": "555bd609f4131f5f99e89207eaf65ee93683916acade50320835783f7db4eb4a",
+        "official": "https://github.com/yang991178/fluent-reader/releases/download/v1.3.2/Fluent.Reader.1.3.2.AppImage",
+        "mirrors": []
+      }
+    ],
+    "mirrored": false
   }
 }
