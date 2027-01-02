@@ -15634,5 +15634,170 @@
       ]
     },
     "icon": "/static/icons/aegis-authenticator.png"
+  },
+  {
+    "slug": "spotube",
+    "name": "Spotube",
+    "abbr": "SP",
+    "category": "media",
+    "tags": [
+      "音乐播放器",
+      "Spotify 客户端",
+      "开源"
+    ],
+    "summary": "开源的跨平台音乐客户端，用 Spotify 元数据搭配其他音源播放，可替代官方 Spotify 客户端。",
+    "intro": "Spotube 是用 Flutter 开发的开源音乐客户端，读取 Spotify 的歌单与元数据，并通过插件从其他来源获取音频播放，支持桌面与手机多平台。",
+    "features": [
+      "可登录 Spotify 账号同步歌单与收藏",
+      "通过插件获取音源并播放",
+      "支持歌词显示与本地下载",
+      "界面轻量，资源占用低",
+      "Windows、macOS、Linux、Android、iOS 均有版本"
+    ],
+    "tips": [
+      "首次使用需在设置里安装并启用音源插件，否则无法出声。"
+    ],
+    "license": "AGPL-3.0",
+    "mirror_allowed": true,
+    "homepage": "https://spotube.org/",
+    "source": {
+      "type": "github",
+      "repo": "KRTirtho/spotube",
+      "assets": [
+        {
+          "match": "^Spotube-windows-x86_64-setup\\.exe$",
+          "label": "Windows x64 · 安装版",
+          "platform": "Windows",
+          "portable": false
+        },
+        {
+          "match": "^Spotube-macos-apple-silicon\\.dmg$",
+          "label": "macOS Apple 芯片 · DMG",
+          "platform": "macOS",
+          "portable": false
+        },
+        {
+          "match": "^Spotube-macos-intel\\.dmg$",
+          "label": "macOS Intel · DMG",
+          "platform": "macOS",
+          "portable": false
+        },
+        {
+          "match": "^Spotube-linux-x86_64\\.AppImage$",
+          "label": "Linux x64 · AppImage",
+          "platform": "Linux",
+          "portable": true
+        },
+        {
+          "match": "^Spotube-android-all-arch\\.apk$",
+          "label": "Android · APK",
+          "platform": "Android",
+          "portable": false
+        },
+        {
+          "match": "^Spotube-ios\\.ipa$",
+          "label": "iOS · IPA",
+          "platform": "iOS",
+          "portable": false
+        }
+      ]
+    },
+    "icon": "/static/icons/spotube.png"
+  },
+  {
+    "slug": "ghidra",
+    "name": "Ghidra",
+    "abbr": "GH",
+    "category": "dev",
+    "tags": [
+      "逆向工程",
+      "反汇编",
+      "美国国安局"
+    ],
+    "summary": "NSA 开源的逆向工程套件，带反汇编与反编译器，可替代 IDA Pro 做二进制分析。",
+    "intro": "Ghidra 是美国国家安全局发布的开源软件逆向工程框架，内置反汇编器、反编译器与脚本功能，支持多种处理器架构和可执行文件格式，需要 JDK 运行。",
+    "features": [
+      "反汇编与反编译，把二进制还原为类 C 代码",
+      "支持多种处理器架构与文件格式",
+      "可多人协作分析同一项目",
+      "支持 Java、Python 脚本扩展",
+      "Windows、macOS、Linux 通用的压缩包"
+    ],
+    "tips": [
+      "需先安装较新的 JDK，解压后运行 ghidraRun（Windows 为 ghidraRun.bat）。"
+    ],
+    "license": "Apache-2.0",
+    "mirror_allowed": true,
+    "homepage": "https://ghidra-sre.org/",
+    "source": {
+      "type": "github",
+      "repo": "NationalSecurityAgency/ghidra",
+      "assets": [
+        {
+          "match": "^ghidra_[0-9.]+_PUBLIC_[0-9]+\\.zip$",
+          "label": "全平台 · 压缩包（需 JDK）",
+          "platform": "Windows",
+          "portable": true
+        }
+      ]
+    },
+    "icon": "/static/icons/ghidra.png"
+  },
+  {
+    "slug": "fluent-reader",
+    "name": "Fluent Reader",
+    "abbr": "FR",
+    "category": "tools",
+    "tags": [
+      "RSS 阅读器",
+      "订阅",
+      "开源"
+    ],
+    "summary": "界面现代简洁的开源 RSS 阅读器，可替代 Feedly 等订阅服务的客户端。",
+    "intro": "Fluent Reader 是基于 Electron 的开源桌面 RSS 阅读器，界面采用 Fluent Design 风格，支持本地订阅，也能连接 Feedbin、Inoreader 等服务同步。",
+    "features": [
+      "Fluent Design 风格界面，支持深色模式",
+      "本地订阅与 OPML 导入导出",
+      "可接入 Inoreader、Feedbin、Fever 等服务",
+      "内置全文抓取与文章搜索",
+      "Windows、macOS、Linux 均有版本"
+    ],
+    "tips": [
+      "可在设置中导入 OPML，把旧阅读器的订阅源一次迁移过来。"
+    ],
+    "license": "BSD-3-Clause",
+    "mirror_allowed": true,
+    "homepage": "https://hyliu.me/fluent-reader/",
+    "source": {
+      "type": "github",
+      "repo": "yang991178/fluent-reader",
+      "assets": [
+        {
+          "match": "^Fluent\\.Reader\\.Setup\\.[0-9.]+\\.x64\\.exe$",
+          "label": "Windows x64 · 安装版",
+          "platform": "Windows",
+          "portable": false
+        },
+        {
+          "match": "^Fluent\\.Reader\\.Unpacked\\.[0-9.]+\\.x64\\.zip$",
+          "label": "Windows x64 · 便携版",
+          "platform": "Windows",
+          "portable": true
+        },
+        {
+          "match": "^Fluent\\.Reader\\.[0-9.]+\\.dmg$",
+          "label": "macOS · DMG",
+          "platform": "macOS",
+          "portable": false
+        },
+        {
+          "match": "^Fluent\\.Reader\\.[0-9.]+\\.AppImage$",
+          "label": "Linux · AppImage",
+          "platform": "Linux",
+          "portable": true
+        }
+      ]
+    },
+    "icon": "/static/icons/fluent-reader.png"
   }
 ]
